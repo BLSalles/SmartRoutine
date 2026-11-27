@@ -1,0 +1,7 @@
+{"slides":[
+{"kind":"cover","tag":"FLUXI · EXTENSÃO DO CHROME","title":"Você faz uma vez. Ele *repete 120 vezes.*","body":"Conheça o Fluxi: grava uma tarefa repetitiva no navegador e refaz sozinho, linha por linha."},
+{"kind":"steps","tag":"COMO FUNCIONA","title":"Três passos, *sem programar.*","steps":[["Grave","Abra o sistema, clique em Gravar e faça a tarefa como sempre."],["Ajuste","Veja o fluxo em blocos e mude o que precisar no editor visual."],["Execute","Conecte uma planilha e o Fluxi repete para cada linha."]]},
+{"kind":"shot","tag":"EDITOR VISUAL","title":"Cada passo vira um *bloco.*","body":"Abrir página, digitar, clicar. Arraste para mudar a ordem.","image":"assets/fluxi/fluxi-fluxo.png"},
+{"kind":"shot","tag":"PRINT REAL DO FLUXI","title":"Uma planilha, *120 cadastros.*","body":"Teste com 1 linha antes e depois clique em Executar.","image":"assets/fluxi/fluxi-editor.png"},
+{"kind":"cta","title":"Quer ver o Fluxi na *sua rotina?*","body":"Chame no direct e conte qual tarefa você repete todo dia.","button":"Chame no direct","note":"Tarefa mais complexa? Comente ROBÔ."}
+]}

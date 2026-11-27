@@ -174,7 +174,35 @@ def cta(d, s):
         d.text((72, y + 150), s["note"], font=F("Medium", 32), fill=MUTED)
 
 
-KINDS = {"cover": cover, "text": text_slide, "stat": stat, "list": list_slide, "steps": steps, "cta": cta}
+def shot(d, s):
+    # Print real (só redimensionado, sem alterar o conteúdo) numa moldura arredondada.
+    y = 230
+    if s.get("tag"):
+        y = tag(d, 72, y, s["tag"]) + 36
+    y = rich(d, 72, y, s["title"], 58, W - 144) + 16
+    if s.get("body"):
+        y = para(d, 72, y, s["body"], 32) + 10
+    im = d._image
+    shot_img = Image.open(sys.path[0] + "/" + s["image"]).convert("RGB")
+    maxw, maxh = W - 144, H - 150 - y - 30
+    shot_img.thumbnail((maxw, maxh), Image.LANCZOS)
+    sw, sh = shot_img.size
+    x = (W - sw) // 2
+    y = y + 20
+    pad = 10
+    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle([x - pad, y - pad + 18, x + sw + pad, y + sh + pad + 18], 30, fill=(0, 0, 0, 150))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(24))
+    base = im.convert("RGBA")
+    base.alpha_composite(shadow)
+    ImageDraw.Draw(base).rounded_rectangle([x - pad, y - pad, x + sw + pad, y + sh + pad], 28, fill=(52, 74, 110, 255))
+    mask = Image.new("L", (sw, sh), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, sw, sh], 20, fill=255)
+    base.paste(shot_img, (x, y), mask)
+    im.paste(base.convert("RGB"))
+
+
+KINDS = {"cover": cover, "text": text_slide, "stat": stat, "list": list_slide, "steps": steps, "cta": cta, "shot": shot}
 
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1]))
