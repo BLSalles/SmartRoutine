@@ -1,0 +1,7 @@
+{"slides":[
+{"kind":"cover","tag":"AUTOMAÇÃO DE TAREFAS","title":"Quantas horas você perde *copiando e colando?*","body":"Planilha pra sistema, e-mail pra planilha, o mesmo relatório toda segunda..."},
+{"kind":"stat","tag":"O CUSTO INVISÍVEL","number":"40h","title":"por mês jogadas fora em *tarefa manual*","body":"2 horas por dia somam uma semana inteira de trabalho — todo mês."},
+{"kind":"list","tag":"DÁ PRA AUTOMATIZAR","title":"Tarefas que um *robô* faz por você","items":["Baixar e organizar relatórios","Preencher sistemas e formulários","Juntar planilhas e gerar *dashboards*","Enviar e-mails e alertas automáticos"]},
+{"kind":"steps","tag":"COMO FUNCIONA","title":"Do diagnóstico ao *robô rodando*","steps":[["Entendemos sua rotina","Mapeamos o que se repete e quanto tempo custa."],["Criamos o robô sob medida","Python, VBA ou RPA — o que fizer mais sentido."],["Você acompanha o resultado","O robô roda sozinho e você ganha tempo."]]},
+{"kind":"cta","title":"Diagnóstico *gratuito* da sua rotina","body":"Mostramos o que dá pra automatizar no seu caso — sem compromisso.","button":"Comente ROBÔ","note":"ou chame no direct"}
+]}
