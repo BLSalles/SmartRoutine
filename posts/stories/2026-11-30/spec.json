@@ -1,0 +1,18 @@
+{
+ "stories": [
+  {
+   "tag": "POST NOVO NO FEED",
+   "title": "Sua empresa ainda decide no *achismo?*",
+   "image": "posts/2026-11-30-sinais-dashboard/slide_01.jpg",
+   "cta": "Veja no perfil",
+   "size": 76
+  },
+  {
+   "tag": "ME CONTA AQUI",
+   "title": "Onde estão os números da sua empresa *hoje?*",
+   "body": "Planilha, sistema, caderno ou de cabeça? Responda este story que eu te digo o que dá pra acompanhar num dashboard.",
+   "cta": "Responda este story",
+   "y": 620
+  }
+ ]
+}

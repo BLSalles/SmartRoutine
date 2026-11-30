@@ -1,0 +1,15 @@
+Sua empresa ainda decide no achismo? 📊
+
+Quase toda pequena e média empresa já tem os dados de que precisa: estão na planilha de vendas, no sistema, no financeiro. O problema é que eles ficam espalhados, cada um com uma versão, e o número certo só aparece quando já é tarde.
+
+4 sinais de que está na hora de ter um dashboard:
+1. Cada setor tem um número diferente para a mesma coisa.
+2. O relatório leva horas pra ficar pronto e chega depois da decisão.
+3. Estoque acaba (ou sobra) sem ninguém perceber a tempo.
+4. Você não sabe qual cliente ou produto dá mais lucro.
+
+Um dashboard bem montado junta tudo numa tela e se atualiza sozinho, puxando direto das planilhas, do sistema ou do banco de dados. O exemplo do slide 5 é ilustrativo, mas mostra a ideia.
+
+Se você se identificou com 2 ou mais sinais, comente DASH ou chame no direct para um diagnóstico gratuito dos seus dados. A gente mostra quais indicadores dá pra acompanhar com o que você já tem.
+
+#analisededados #dashboard #powerbi #businessintelligence #gestaoempresarial #pequenasempresas #indicadores

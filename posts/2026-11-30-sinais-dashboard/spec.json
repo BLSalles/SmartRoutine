@@ -1,0 +1,84 @@
+{
+ "slides": [
+  {
+   "kind": "cover",
+   "tag": "DADOS & DASHBOARDS",
+   "title": "Sua empresa ainda decide no *achismo?*",
+   "body": "4 sinais de que está na hora de ter um dashboard."
+  },
+  {
+   "kind": "text",
+   "tag": "SINAL 1",
+   "title": "Cada setor tem um *número diferente.*",
+   "body": "Vendas fala uma coisa, o financeiro fala outra. E ninguém sabe qual planilha está certa."
+  },
+  {
+   "kind": "text",
+   "tag": "SINAL 2",
+   "title": "O relatório chega quando *já é tarde.*",
+   "body": "Alguém passa horas montando o mesmo relatório todo mês, e a decisão fica esperando."
+  },
+  {
+   "kind": "list",
+   "tag": "SINAIS 3 E 4",
+   "title": "Você só descobre o problema *no fim do mês.*",
+   "items": [
+    "Estoque acaba (ou sobra) sem aviso",
+    "Não sabe qual cliente dá *mais lucro*",
+    "Meta do mês? Só sabe quando acaba"
+   ]
+  },
+  {
+   "kind": "kpi",
+   "tag": "EXEMPLO ILUSTRATIVO",
+   "title": "Tudo numa tela, *atualizado sozinho.*",
+   "cards": [
+    [
+     "Faturamento do mês",
+     "R$ 84 mil"
+    ],
+    [
+     "Ticket médio",
+     "R$ 312"
+    ],
+    [
+     "Estoque crítico",
+     "7 itens"
+    ],
+    [
+     "Meta atingida",
+     "68%"
+    ]
+   ],
+   "bars": [
+    [
+     "Jul",
+     52
+    ],
+    [
+     "Ago",
+     61
+    ],
+    [
+     "Set",
+     58
+    ],
+    [
+     "Out",
+     70
+    ],
+    [
+     "Nov",
+     84
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "Diagnóstico *gratuito* dos seus dados.",
+   "body": "Mostramos quais indicadores dá pra acompanhar com o que você já tem: planilhas, sistema ou banco de dados.",
+   "button": "Comente DASH",
+   "note": "ou chame no direct"
+  }
+ ]
+}

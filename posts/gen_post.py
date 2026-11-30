@@ -202,7 +202,38 @@ def shot(d, s):
     im.paste(base.convert("RGB"))
 
 
-KINDS = {"cover": cover, "text": text_slide, "stat": stat, "list": list_slide, "steps": steps, "cta": cta, "shot": shot}
+def kpi(d, s):
+    # Painel ilustrativo: cartões de KPI + barras simples (números de exemplo, nunca de cliente).
+    y = 300
+    if s.get("tag"):
+        y = tag(d, 72, y, s["tag"]) + 36
+    y = rich(d, 72, y, s["title"], 60, W - 144) + 30
+    cards = s.get("cards", [])
+    cw = (W - 144 - 30) // 2
+    for i, (lab, val) in enumerate(cards[:4]):
+        cx = 72 + (i % 2) * (cw + 30)
+        cy = y + (i // 2) * 160
+        d.rounded_rectangle([cx, cy, cx + cw, cy + 140], 24, fill=CARD + (230,), outline=(255, 255, 255, 22), width=2)
+        d.text((cx + 28, cy + 24), lab, font=F("Medium", 26), fill=MUTED)
+        d.text((cx + 28, cy + 62), val, font=F("Bold", 52), fill=CYAN)
+    y += ((len(cards[:4]) + 1) // 2) * 160 + 10
+    bars = s.get("bars", [])
+    if bars:
+        ch = 230
+        d.rounded_rectangle([72, y, W - 72, y + ch + 70], 24, fill=CARD + (230,), outline=(255, 255, 255, 22), width=2)
+        mx = max(v for _, v in bars)
+        bw = (W - 144 - 60) // len(bars)
+        for i, (lab, v) in enumerate(bars):
+            bx = 102 + i * bw
+            h = int((ch - 40) * v / mx)
+            d.rounded_rectangle([bx + 14, y + ch - h, bx + bw - 14, y + ch], 10, fill=CYAN if i == len(bars) - 1 else (34, 211, 238, 110))
+            d.text((bx + bw / 2, y + ch + 34), lab, font=F("Medium", 24), fill=MUTED, anchor="mm")
+        y += ch + 70
+    if s.get("note"):
+        d.text((72, y + 24), s["note"], font=F("Medium", 26), fill=MUTED)
+
+
+KINDS = {"cover": cover, "text": text_slide, "stat": stat, "list": list_slide, "steps": steps, "cta": cta, "shot": shot, "kpi": kpi}
 
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1]))
