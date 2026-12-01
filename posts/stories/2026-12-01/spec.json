@@ -1,0 +1,26 @@
+{
+ "stories": [
+  {
+   "tag": "VOCÊ SABIA?",
+   "title": "2h por dia de copia e cola viram *40h por mês.*",
+   "body": "É uma semana inteira de trabalho, todo mês, gasta em tarefa que um robô faz sozinho: lançar dados no sistema, montar o mesmo relatório, baixar nota por nota.",
+   "cta": "Me chama no direct",
+   "y": 560
+  },
+  {
+   "tag": "ME CONTA AQUI",
+   "title": "Qual tarefa você mais odeia fazer *na mão?*",
+   "body": "Responda este story com a tarefa e quanto tempo ela te toma. Eu te digo se dá pra automatizar e como.",
+   "cta": "Responda este story",
+   "y": 620
+  },
+  {
+   "tag": "JÁ VIU O FLUXI?",
+   "title": "Faça a tarefa uma vez. *Ele repete pra você.*",
+   "body": "Extensão do Chrome que grava seus cliques e repete para cada linha da planilha. Print real do editor:",
+   "image": "posts/assets/fluxi/fluxi-editor.png",
+   "cta": "Veja o post no perfil",
+   "size": 76
+  }
+ ]
+}
