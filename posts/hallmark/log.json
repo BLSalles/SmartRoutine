@@ -1,0 +1,17 @@
+[
+ {
+  "date": "2026-12-02",
+  "format": "reel+stories",
+  "shape": "social sequence",
+  "theme": "cobalt",
+  "axes": "light/grotesk-sans/cool",
+  "hero": "hook set large",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "signature": "ASCII field of messy office data resolving into a ruled sheet, keycap tray pressing one task per scene",
+  "prompt": "Reel 5 tarefas de escritório que um robô faz por você",
+  "post": "posts/2026-12-02-5-tarefas-robo",
+  "mode": "build"
+ }
+]

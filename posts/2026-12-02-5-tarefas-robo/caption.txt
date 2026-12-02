@@ -1,0 +1,7 @@
+Cobrar cliente atrasado, conferir nota com pedido, montar o relatório da semana, lançar planilha no sistema, conciliar o extrato. Em muita pequena empresa isso ainda é feito à mão, toda semana, por alguém que podia estar vendendo ou atendendo.
+
+As cinco seguem regras claras, e tarefa com regra clara dá pra passar para um robô feito sob medida (Python, Excel/VBA ou RPA) que usa as ferramentas que você já tem.
+
+Comente ROBÔ e o nome da tarefa que mais toma o seu tempo. A gente faz um diagnóstico gratuito e te diz se dá pra automatizar.
+
+#automação #rpa #produtividade #pequenasempresas #excel #python #rotinadetrabalho #reels

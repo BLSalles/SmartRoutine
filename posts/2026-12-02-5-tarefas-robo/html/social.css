@@ -1,0 +1,54 @@
+/* Hallmark · shape: social sequence (reel 7 scenes + 2 stories) · genre: modern-minimal · theme: Cobalt (deal 2/3, seed reel-tarefas-escrit-rio-f00f·34d410c3·2026-12-02·r0) · job: hire · draw: none (social format, no page draw)
+ * hero: the hook set large · nav: wordmark only · footer: none · imagery: none, the field and keys are the material · signature: an ASCII field of messy office data that resolves into a ruled sheet as each task passes to the robot, with a keycap tray pressing one task per scene
+ * axes: light/grotesk-sans/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R, five task scenes share one composition, so the field and the pressed key change every scene to carry progress */
+/* waive 46a: no number, client or result is claimed; tasks are generic examples */
+/* waive 26b: static frames for video and story images, nothing is pressed or disabled */
+@import url("./tokens.css");
+@import url("./base.css");
+
+@font-face { font-family: "Familjen Grotesk"; font-weight: 500; src: url("fonts/familjen-grotesk-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Familjen Grotesk"; font-weight: 600; src: url("fonts/familjen-grotesk-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 400; src: url("fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 500; src: url("fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 400; src: url("fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 500; src: url("fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2"); }
+
+:root {
+  --frame-w: 1080px; --frame-h: 1920px; --safe-top: 260px; --safe-bottom: 360px; --edge: 88px;
+  --s-display: 136px; --s-head: 100px; --s-count: 128px; --s-lead: 46px; --s-label: 32px; --s-key: 30px; --s-field: 24px;
+}
+
+body { width: var(--frame-w); height: var(--frame-h); background: var(--color-paper); }
+.frame { position: relative; width: var(--frame-w); height: var(--frame-h); padding: var(--safe-top) var(--edge) var(--safe-bottom); display: flex; flex-direction: column; justify-content: center; gap: 44px; overflow: hidden; }
+.frame[hidden] { display: none; }
+.mark { position: absolute; top: 140px; left: var(--edge); display: flex; align-items: center; gap: var(--space-md); font-family: var(--font-display); font-size: var(--s-label); font-weight: 500; color: var(--color-ink-2); }
+.mark img { width: 56px; height: 56px; }
+
+h1.big { font-size: var(--s-display); max-width: 9ch; line-height: 1.0; }
+h2.head { font-size: var(--s-head); max-width: 13ch; line-height: 1.03; }
+.lede { font-size: var(--s-lead); line-height: 1.35; color: var(--color-ink-2); max-width: 23ch; }
+.count { font-family: var(--font-display); font-weight: 600; font-size: var(--s-count); letter-spacing: var(--tracking-display); line-height: 1; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.count small { font-size: 56px; font-weight: 500; color: var(--color-muted); letter-spacing: 0; }
+.note { font-family: var(--font-display); font-size: var(--s-label); font-weight: 500; color: var(--color-muted); }
+
+/* keycap tray: one task per key */
+.tray { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-md); padding: var(--space-md); background: var(--color-paper-3); border: var(--rule-hair) solid var(--color-rule-2); border-radius: var(--radius-card); }
+.key { display: flex; flex-direction: column; gap: var(--space-xs); padding: var(--space-md) var(--space-sm); min-height: 120px; border: var(--rule-hair) solid var(--color-rule-2); border-radius: var(--radius-input); background: var(--color-key-face); color: var(--color-muted); box-shadow: var(--shadow-key); font-family: var(--font-display); font-weight: 500; font-size: var(--s-key); line-height: 1.1; }
+.key b { font-weight: 600; font-size: 40px; color: var(--color-ink-2); font-variant-numeric: tabular-nums; }
+.key.done { color: var(--color-accent); }
+.key.done b { color: var(--color-accent); }
+.key.now { transform: translateY(3px); box-shadow: var(--shadow-key-press); background: var(--color-accent-wash); border-color: var(--color-accent); color: var(--color-ink); }
+.key.now b { color: var(--color-accent); }
+
+/* the field: messy data on the left, a ruled sheet on the right */
+.field { margin: var(--space-md) 0 0; font-family: var(--font-outlier); font-size: var(--s-field); line-height: 28px; white-space: pre; color: var(--color-glyph-2); border-top: var(--rule-hair) solid var(--color-rule); padding-top: 20px; }
+.field .g1 { color: var(--color-glyph-1); } .field .g2 { color: var(--color-glyph-2); } .field .g3 { color: var(--color-glyph-3); } .field .g4 { color: var(--color-glyph-4); } .field .gd { color: var(--color-accent-deep); }
+.field .s { color: var(--color-glyph-3); } .field .sr { color: var(--color-accent); }
+
+.cta-key { align-self: flex-start; font-family: var(--font-display); font-weight: 600; font-size: 64px; padding: 32px 56px; border-radius: var(--radius-input); background: var(--color-accent); color: var(--color-accent-ink); border: var(--rule-hair) solid var(--color-accent-edge); box-shadow: var(--shadow-key-accent); }
+.cta-key--plain { background: var(--color-key-face); color: var(--color-ink); border-color: var(--color-rule-2); box-shadow: var(--shadow-key); font-size: 50px; padding: var(--space-lg) 44px; }
+.cta-key:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+#hook .lede, #cta .lede { max-width: 21ch; }
+#hook .field { max-height: 250px; overflow: hidden; }
