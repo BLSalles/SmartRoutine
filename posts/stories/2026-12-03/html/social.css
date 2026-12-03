@@ -1,0 +1,57 @@
+/* Hallmark · shape: social sequence (2 stories) · genre: modern-minimal · theme: Coral (deal 1/3, seed stories-quanto-voc-vendeu-390a·34d410c3·2026-12-03·r0) · job: hire · draw: none (social format, no page draw)
+ * hero: the question set large · nav: wordmark only · footer: none · imagery: none, built stationery is the material · signature: three loose spreadsheet sheets on a felt desk beside one cotton card that answers, with "atualizado às 7h" pressed into it in coral
+ * axes: light/grotesk-sans/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, story 2 is a list, so the signals are built as offset index cards on the desk instead of plain lines */
+/* waive 46a: the only figure is a sales number marked "exemplo" on screen; no client, result or count is claimed */
+/* waive 26b: static story images, nothing is pressed or disabled */
+/* waive fonts: General Sans (Fontshare) is unreachable from the render box, Hanken Grotesk stands in at the same weights */
+@import url("./tokens.css");
+@import url("./base.css");
+
+@font-face { font-family: "Hanken Grotesk"; font-weight: 400; src: url("fonts/hanken-grotesk-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 500; src: url("fonts/hanken-grotesk-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 600; src: url("fonts/hanken-grotesk-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Geist Mono"; font-weight: 400; src: url("fonts/geist-mono-latin-400-normal.woff2") format("woff2"); }
+
+:root {
+  --font-display: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display);
+  --frame-w: 1080px; --frame-h: 1920px; --safe-top: 270px; --safe-bottom: 370px; --edge: 88px;
+  --s-head: 104px; --s-lead: 44px; --s-label: 32px; --s-card: 40px; --s-fig: 84px; --s-sheet: 26px; --s-btn: 40px; --s-stamp: 38px;
+}
+
+body { width: var(--frame-w); height: var(--frame-h); background: var(--color-desk); }
+.frame { position: relative; width: var(--frame-w); height: var(--frame-h); padding: var(--safe-top) var(--edge) var(--safe-bottom); display: flex; flex-direction: column; justify-content: center; gap: 40px; overflow: hidden;
+  background-color: var(--color-desk); background-image: radial-gradient(90% 70% at 0% 35%, var(--color-cotton), transparent 62%), var(--tex-desk); }
+.frame[hidden] { display: none; }
+.mark { display: flex; align-items: center; gap: var(--space-md); font-size: var(--s-label); font-weight: 500; color: var(--color-ink-2); }
+.mark img { width: 56px; height: 56px; }
+
+h2.head { font-size: var(--s-head); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); line-height: 1.02; max-width: 11ch; color: var(--color-ink); overflow-wrap: break-word; min-width: 0; }
+.lede { font-size: var(--s-lead); line-height: 1.32; color: var(--color-ink-2); max-width: 27ch; }
+
+.stock { background-color: var(--color-cotton); background-image: linear-gradient(100deg, var(--color-cotton), transparent 45%), var(--tex-cotton); color: var(--color-print); border-radius: var(--radius-stock); box-shadow: var(--edge-stock), var(--cast-stock); }
+
+/* story 1: the loose sheets and the answer card */
+.desk { position: relative; height: 560px; margin-bottom: 30px; }
+.sheet { position: absolute; width: 420px; height: 260px; padding: 26px 28px; font-family: var(--font-outlier); font-size: var(--s-sheet); color: var(--color-muted); }
+.sheet b { display: block; font-weight: 400; color: var(--color-ink-2); margin-bottom: 18px; }
+.sheet i { display: block; height: 14px; margin: 16px 0; border-radius: 3px; background: var(--color-paper-3); font-style: normal; }
+.sheet i:nth-of-type(2) { width: 70%; } .sheet i:nth-of-type(3) { width: 85%; } .sheet i:nth-of-type(4) { width: 55%; }
+.sheet--a { left: 0; top: 0; transform: rotate(-5deg); }
+.sheet--b { left: 30px; top: 110px; transform: rotate(3deg); }
+.sheet--c { left: 6px; top: 215px; transform: rotate(-2deg); }
+.answer { position: absolute; right: -20px; top: 30px; width: 540px; padding: 40px 44px 44px; display: flex; flex-direction: column; gap: 14px; box-shadow: var(--edge-stock), var(--cast-stock-lift); }
+.answer .lbl { font-size: var(--s-card); font-weight: 500; color: var(--color-ink-2); }
+.answer .fig { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; font-size: var(--s-fig); letter-spacing: -0.04em; line-height: 1; white-space: nowrap; color: var(--color-print); }
+.answer .note { font-size: var(--s-label); color: var(--color-muted); }
+.stamp { align-self: flex-start; margin-top: 18px; padding: 8px 18px; border: 3px solid var(--color-paid); border-radius: var(--radius-input); font-size: var(--s-stamp); font-weight: 600; color: var(--color-paid); transform: rotate(-4deg); filter: url(#press); }
+
+/* story 2: index cards */
+.cards { display: flex; flex-direction: column; gap: 22px; }
+.card { display: flex; align-items: center; gap: 28px; padding: 28px 36px; font-size: var(--s-card); font-weight: 500; line-height: 1.2; }
+.card:nth-child(2) { margin-left: 36px; } .card:nth-child(3) { margin-left: 12px; } .card:nth-child(4) { margin-left: 48px; }
+.card .n { font-family: var(--font-outlier); font-weight: 400; color: var(--color-muted); }
+
+.btn { align-self: flex-start; min-height: 112px; padding: 0 48px; display: inline-flex; align-items: center; border: 0; border-radius: var(--radius-stock); font-family: var(--font-body); font-size: var(--s-btn); font-weight: 500;
+  background: var(--color-board); color: var(--color-board-type); text-shadow: 0 -0.75px 0 var(--color-ink); box-shadow: var(--cast-stock-lift); }
+.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }

@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-03",
+  "format": "stories",
+  "shape": "social sequence",
+  "theme": "coral",
+  "axes": "light/grotesk-sans/warm",
+  "hero": "question set large",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "signature": "loose spreadsheet sheets on felt beside a cotton answer card stamped atualizado às 7h in coral",
+  "prompt": "Stories quanto você vendeu ontem + 4 sinais dashboard",
+  "post": "posts/stories/2026-12-03",
+  "mode": "build"
+ },
+ {
   "date": "2026-12-02",
   "format": "reel+stories",
   "shape": "social sequence",

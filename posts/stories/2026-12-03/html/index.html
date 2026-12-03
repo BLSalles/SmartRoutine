@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, stories de 03/12</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="press"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="4" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.5" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter></svg>
+
+<section class="frame" id="story1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2 class="head">Quanto você vendeu ontem?</h2>
+  <p class="lede">Se a resposta leva mais de um minuto para aparecer, falta um dashboard.</p>
+  <div class="desk" aria-hidden="true">
+    <div class="sheet stock sheet--a"><b>vendas.xlsx</b><i></i><i></i><i></i><i></i></div>
+    <div class="sheet stock sheet--b"><b>vendas_final.xlsx</b><i></i><i></i><i></i><i></i></div>
+    <div class="sheet stock sheet--c"><b>vendas_final_v2.xlsx</b><i></i><i></i><i></i><i></i></div>
+    <div class="answer stock">
+      <span class="lbl">Vendas de ontem</span>
+      <span class="fig">R$ 12.480</span>
+      <span class="note">exemplo</span>
+      <span class="stamp">atualizado às 7h</span>
+    </div>
+  </div>
+  <button class="btn">Responda DASH neste story</button>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2 class="head">Sua empresa precisa de um dashboard?</h2>
+  <div class="cards">
+    <div class="card stock"><span class="n">1</span>Cada setor tem um número diferente</div>
+    <div class="card stock"><span class="n">2</span>O relatório chega depois da decisão</div>
+    <div class="card stock"><span class="n">3</span>O estoque acaba sem ninguém ver</div>
+    <div class="card stock"><span class="n">4</span>Ninguém sabe qual produto dá lucro</div>
+  </div>
+  <p class="lede">Quantos você reconhece aí? Os 4 sinais estão no post do perfil.</p>
+  <button class="btn">Responda este story</button>
+</section>
+
+<script>
+function show(id, t) { document.querySelectorAll('.frame').forEach((f) => { f.hidden = f.id !== id; }); }
+</script>
+</body>
+</html>
