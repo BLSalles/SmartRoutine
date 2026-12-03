@@ -4,3 +4,5 @@ Assinatura: três planilhas soltas (vendas.xlsx, vendas_final.xlsx, vendas_final
 - story_01: "Quanto você vendeu ontem?" Se a resposta leva mais de um minuto, falta um dashboard. CTA "Responda DASH neste story".
 - story_02: puxa o carrossel de 30/11 (4 sinais de que precisa de um dashboard) em fichas. CTA "Responda este story".
 HTML: html/ (cenas story1, story2).
+
+Publicado em 03/12/2026: story_01 media id 17973250829965816; story_02 media id 18005617395042936.
