@@ -6,3 +6,5 @@ Assinatura: leitura de instrumento à noite. Cada pergunta é respondida por uma
 Todos os números e nomes marcados "exemplo" na tela. Sem cases inventados.
 Stories do dia em posts/stories/2026-12-04/ (mesmo html, cenas story1 e story2).
 Legenda: caption.txt.
+
+Publicado em 04/12/2026: Reel media id 18085227197348505 (URL raw aceita). Stories: 17918921121556739, 18126738844729116.
