@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-04",
+  "format": "reel+stories",
+  "shape": "social sequence",
+  "theme": "rim",
+  "axes": "dark/grotesk-sans/warm",
+  "hero": "question set large",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "signature": "night instrument readout, each business question answered by one lit orange row, stamped atualizado 07:00 BRT",
+  "prompt": "Reel perguntas que os dados da sua empresa já respondem",
+  "post": "posts/2026-12-04-perguntas-dados",
+  "mode": "build"
+ },
+ {
   "date": "2026-12-03",
   "format": "stories",
   "shape": "social sequence",

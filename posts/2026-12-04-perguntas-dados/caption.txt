@@ -1,0 +1,7 @@
+Qual cliente parou de comprar de você? Se a resposta depende de abrir três planilhas e fazer conta, ela chega tarde.
+
+Os dados para responder isso (e também qual produto dá mais lucro, em que dia você mais vende e quando o estoque acaba) quase sempre já estão na planilha de vendas, no sistema ou no banco de dados. Um dashboard junta essas fontes numa tela e se atualiza sozinho. Os números do vídeo são só exemplo.
+
+Comente DASH e a pergunta que você queria responder hoje. A gente faz um diagnóstico gratuito dos seus dados.
+
+#analisededados #dashboard #powerbi #businessintelligence #gestaoempresarial #pequenasempresas #reels
