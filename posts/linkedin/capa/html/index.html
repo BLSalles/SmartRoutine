@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1128">
+<title>SmartRoutine, capa do LinkedIn</title>
+<meta name="description" content="Capa da página da SmartRoutine no LinkedIn.">
+<style>
+/* Hallmark · shape: social banner · genre: modern-minimal · theme: Vantage (deal 3/3, seed capa-linkedin-smartroutine-automa-58f4·34d410c3·2026-12-07·r0) · job: hire · draw: none (single frame)
+ * hero: head left, cloud right · nav: none · footer: none · imagery: the product drawn as a point field · signature: scattered points settling into the rising bars of the SmartRoutine mark, the tallest crowned by a cyan check · vantage: object/steel
+ * axes: dark/grotesk-sans/chromatic-cyan · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: H, the head sits on plain ground right of the logo's overlap zone */
+/* waive 44b: a banner has no action; waive 14: fixed 1128 canvas, not a page; waive 26b: static image, no controls */
+@import url("./tokens.css");
+@import url("./base.css");
+
+@font-face { font-family: "Geologica"; src: url("./fonts/geologica-latin-full-normal.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "Geologica"; src: url("./fonts/geologica-latin-ext-full-normal.woff2") format("woff2"); font-weight: 100 900; font-display: block; unicode-range: U+0100-024F; }
+
+:root {
+  --color-paper: oklch(15.5% 0.028 258); --color-paper-2: oklch(19% 0.03 258);
+  --color-accent: oklch(82.8% 0.139 205); --color-accent-hi: oklch(88% 0.12 205); --color-accent-ink: oklch(19% 0.04 230); --color-focus: oklch(82.8% 0.139 205);
+  --point-lo: oklch(40% 0.05 250); --point-mid: oklch(66% 0.05 235); --point-hi: oklch(95% 0.02 215);
+}
+html, body { margin: 0; overflow-x: clip; background: var(--color-paper); }
+.frame { position: relative; width: 1128px; height: 191px; overflow: clip; background:
+  radial-gradient(60% 140% at 82% 55%, var(--color-paper-2), var(--color-paper) 70%); }
+canvas { position: absolute; inset: 0; width: 1128px; height: 191px; }
+.head { position: absolute; left: 296px; top: 46px; width: 470px; min-width: 0; }
+h1 { margin: 0; font-family: var(--font-display); font-weight: 300; font-variation-settings: "SHRP" 100; font-size: 37px; line-height: 1.04; letter-spacing: -0.035em; color: var(--color-ink); overflow-wrap: break-word; }
+p { margin: var(--space-md) 0 0; font-family: var(--font-body); font-weight: 300; font-size: 15px; line-height: 1.5; color: var(--color-ink-2); }
+.callout { position: absolute; left: 846px; top: 16px; text-align: right; width: 128px; white-space: nowrap; font-family: var(--font-body); }
+.callout b { display: block; font-weight: 400; font-size: 12px; color: var(--color-ink); }
+.callout span { display: block; font-weight: 300; font-size: 11px; color: var(--color-muted); }
+</style>
+</head>
+<body>
+<section class="frame" id="capa">
+  <canvas id="cloud" width="2256" height="382" aria-hidden="true"></canvas>
+  <div class="head">
+    <h1>Inteligência que move negócios.</h1>
+    <p>Automação de processos, sistemas sob medida e dashboards.</p>
+  </div>
+  <div class="callout"><b>Rotina concluída</b><span>no automático</span></div>
+</section>
+<script>
+(function () {
+  const cs = getComputedStyle(document.documentElement);
+  const tok = (n) => cs.getPropertyValue(n).trim();
+  const c = document.getElementById('cloud'), x = c.getContext('2d');
+  x.scale(2, 2);
+  let s = 20261207; const r = () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296;
+  const lo = tok('--point-lo'), mid = tok('--point-mid'), hi = tok('--point-hi'), ac = tok('--color-accent'), rule = tok('--color-rule-2');
+  const dot = (px, py, rad, col, a) => { x.globalAlpha = a; x.fillStyle = col; x.beginPath(); x.arc(px, py, rad, 0, 6.2832); x.fill(); };
+  // oblique projection of a ground plane
+  const P = (gx, gy, gz) => [690 + gx * 1.0 + gy * 0.55, 168 - gy * 0.32 - gz];
+  const sweep = 905;
+  // ground
+  for (let i = 0; i < 2600; i++) {
+    const gx = r() * 470, gy = r() * 200; const [px, py] = P(gx, gy, (r() - 0.5) * 1.5);
+    if (px > 1128 || py < 0) continue;
+    const fade = Math.min(1, (px - 640) / 160) * (0.35 + 0.5 * (1 - gy / 200));
+    const lit = Math.max(0, 1 - Math.abs(px - sweep) / 22);
+    dot(px, py, 0.6, lit > 0.2 ? hi : (gy > 120 ? lo : mid), Math.max(0, fade) * (0.75 + lit * 0.25));
+  }
+  // five rising columns, echoing the mark's bars
+  const cols = [[60, 22], [120, 38], [180, 56], [240, 76], [300, 98]];
+  cols.forEach(([gx, h], k) => {
+    const n = 380 + h * 9;
+    for (let i = 0; i < n; i++) {
+      const fx = gx + r() * 30, fy = 70 + r() * 30, fz = Math.pow(r(), 0.9) * h;
+      const [px, py] = P(fx, fy, fz);
+      const lit = Math.max(0, 1 - Math.abs(px - sweep) / 22);
+      const top = fz > h - 5;
+      dot(px, py, 0.65, lit > 0.3 || top ? hi : (fz / h > 0.45 ? mid : lo), 0.6 + 0.35 * (fz / h) + lit * 0.2);
+    }
+  });
+  // scattered points still on their way in, left of the columns
+  for (let i = 0; i < 500; i++) {
+    const gx = r() * 60, gy = 40 + r() * 90, gz = r() * 110; const [px, py] = P(gx, gy, gz);
+    dot(px, py, 0.5, mid, 0.18 + r() * 0.25 * Math.min(1, (px - 650) / 80));
+  }
+  // cyan check crowning the tallest column: what was finished
+  const [bx, by] = P(315, 85, 98);
+  const ck = [[-10, -12], [-3, -5], [13, -25]];
+  for (let seg = 0; seg < 2; seg++) {
+    const [ax, ay] = ck[seg], [ex, ey] = ck[seg + 1];
+    for (let i = 0; i < 120; i++) { const t = r(); dot(bx + ax + (ex - ax) * t + (r() - 0.5) * 2.4, by + ay + (ey - ay) * t + (r() - 0.5) * 2.4, 0.75, ac, 0.85); }
+  }
+  // leader from the check to its label
+  x.globalAlpha = 1; x.strokeStyle = rule; x.lineWidth = 0.5; x.beginPath(); x.moveTo(bx - 10, by - 12); x.lineTo(bx - 34, by - 12); x.lineTo(978, 27); x.stroke();
+  dot(bx - 10, by - 12, 1.5, ac, 1);
+  window.show = () => {};
+})();
+</script>
+</body>
+</html>

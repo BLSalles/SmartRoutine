@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-07",
+  "format": "linkedin cover 1128x191",
+  "shape": "social banner",
+  "theme": "vantage",
+  "axes": "dark/grotesk-sans/chromatic-cyan",
+  "hero": "head left, cloud right",
+  "nav": "none",
+  "footer": "none",
+  "imagery": "product drawn as point field",
+  "signature": "scattered points settling into the rising bars of the SmartRoutine mark, the tallest crowned by a cyan check",
+  "prompt": "Capa do LinkedIn da SmartRoutine",
+  "post": "posts/linkedin/capa",
+  "mode": "build"
+ },
+ {
   "date": "2026-12-04",
   "format": "reel+stories",
   "shape": "social sequence",
