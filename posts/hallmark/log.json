@@ -1,6 +1,21 @@
 [
  {
   "date": "2026-12-07",
+  "format": "carousel+stories",
+  "shape": "social sequence",
+  "theme": "terrazzo",
+  "axes": "light/geometric-sans/warm",
+  "hero": "service and process set large over XML card",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "signature": "spec sheet mapping each NF-e XML tag to the accounts payable field it fills",
+  "prompt": "Carrossel lançamento de NF-e de entrada no contas a pagar sem digitar",
+  "post": "posts/2026-12-07-nfe-contas-a-pagar",
+  "mode": "build"
+ },
+ {
+  "date": "2026-12-07",
   "format": "linkedin logo 400x400",
   "shape": "social avatar",
   "theme": "vantage",

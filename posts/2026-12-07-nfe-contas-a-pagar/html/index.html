@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080">
+<title>Lançamento de NF-e</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+
+<section class="frame" id="s1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">1/7</span>
+  <h1>NF-e de entrada lançada sem digitar</h1>
+  <p class="lede">Como montamos o robô que lê o XML da nota e cria o título no contas a pagar.</p>
+  <div class="card push">
+    <div class="card-head"><span>Trecho do XML da NF-e</span><span class="tag">exemplo</span></div>
+<div class="xml">&lt;dup&gt;
+  &lt;nDup&gt;<span class="v">001</span>&lt;/nDup&gt;
+  &lt;dVenc&gt;<span class="v">2026-12-18</span>&lt;/dVenc&gt;
+  &lt;vDup&gt;<span class="v">4250.00</span>&lt;/vDup&gt;
+&lt;/dup&gt;</div>
+    <div class="result"><span class="k">Parcela 001, vence 18/12</span><span class="code">R$ 4.250,00</span></div>
+  </div>
+</section>
+
+<section class="frame" id="s2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">2/7</span>
+  <h2>Como a nota é lançada hoje</h2>
+  <ol class="steps">
+    <li><span class="n">1</span><span class="s"><b>Baixar o XML ou o PDF</b> do e-mail do fornecedor</span></li>
+    <li><span class="n">2</span><span class="s"><b>Digitar no ERP</b> fornecedor, valor e cada vencimento</span></li>
+    <li><span class="n">3</span><span class="s"><b>Conferir com o pedido</b> de compra</span></li>
+    <li><span class="n">4</span><span class="s"><b>Escolher o centro de custo</b></span></li>
+    <li><span class="n">5</span><span class="s"><b>Arquivar a nota</b> na pasta do mês</span></li>
+  </ol>
+  <p class="note push"><b>Onde o erro entra:</b> vencimento digitado trocado, parcela esquecida, a mesma nota lançada duas vezes.</p>
+</section>
+
+<section class="frame" id="s3" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">3/7</span>
+  <h2>O robô lê o XML campo a campo</h2>
+  <table class="spec">
+    <thead><tr><th>Tag no XML</th><th>Vira no contas a pagar</th></tr></thead>
+    <tbody>
+      <tr><td class="code">emit/CNPJ</td><td>Fornecedor</td></tr>
+      <tr><td class="code">ide/nNF</td><td>Número do documento</td></tr>
+      <tr><td class="code">dup/dVenc</td><td>Vencimento de cada parcela</td></tr>
+      <tr><td class="code">dup/vDup</td><td>Valor de cada parcela</td></tr>
+      <tr><td class="code">chave de acesso</td><td>Trava contra lançamento em dobro</td></tr>
+    </tbody>
+  </table>
+  <p class="note push">Ele busca as notas na caixa de e-mail ou numa pasta, em horário agendado, e grava no ERP por API, banco ou arquivo de importação.</p>
+</section>
+
+<section class="frame" id="s4" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">4/7</span>
+  <h2>Antes de lançar, ele confere</h2>
+  <table class="spec">
+    <thead><tr><th>Conferência</th><th style="text-align:right">Se falhar</th></tr></thead>
+    <tbody>
+      <tr><td>A chave já foi lançada?</td><td class="out ex">exceção</td></tr>
+      <tr><td>O CNPJ está cadastrado?</td><td class="out ex">exceção</td></tr>
+      <tr><td>Valor e quantidade batem com o pedido, dentro da tolerância?</td><td class="out ex">exceção</td></tr>
+      <tr><td>Centro de custo pela regra do pedido ou do fornecedor</td><td class="out">automático</td></tr>
+    </tbody>
+  </table>
+  <p class="note push"><b>Exceção não trava o resto.</b> A nota vai para uma fila com o motivo e o financeiro decide. Cada nota fica registrada em log.</p>
+</section>
+
+<section class="frame band" id="s5" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">5/7</span>
+  <h2>O tempo que isso ocupa</h2>
+  <div class="figure">22<small> h/mês</small></div>
+  <ul class="formula">
+    <li><span>15 notas por dia × 4 min</span><span class="code">1 h por dia</span></li>
+    <li><span>1 h × 22 dias úteis</span><span class="code">22 h no mês</span></li>
+  </ul>
+  <p class="note push">Conta de exemplo. Troque pelo seu volume de notas e pelo tempo que cada uma leva.</p>
+</section>
+
+<section class="frame" id="s6" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">6/7</span>
+  <h2>O que entregamos</h2>
+  <ol class="steps">
+    <li><span class="n">1</span><span class="s"><b>Diagnóstico</b><span>suas notas, seu ERP, quem lança e como</span></span></li>
+    <li><span class="n">2</span><span class="s"><b>Regras escritas com o financeiro</b><span>tolerâncias, centros de custo, exceções</span></span></li>
+    <li><span class="n">3</span><span class="s"><b>Testes com as notas reais</b><span>um mês inteiro, antes de ligar</span></span></li>
+    <li><span class="n">4</span><span class="s"><b>Implantação</b><span>log de cada nota e relatório diário de exceções</span></span></li>
+    <li><span class="n">5</span><span class="s"><b>Suporte mensal</b><span>fornecedor novo, regra nova, ERP atualizado</span></span></li>
+  </ol>
+</section>
+
+<section class="frame" id="s7" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">7/7</span>
+  <h2>Quantas notas de entrada vocês lançam por mês?</h2>
+  <p class="lede">Comente ROBÔ e o nome da tarefa que mais toma o seu tempo. Ou chame no direct para um diagnóstico gratuito.</p>
+  <button class="btn push">Comente ROBÔ</button>
+  <p class="note">Automação e dashboards sob medida para pequenas e médias empresas. Preço sob consulta, após o diagnóstico.</p>
+</section>
+
+<section class="frame tall" id="story1" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2>Post novo no perfil</h2>
+  <p class="lede">Como um robô lança a NF-e de entrada no contas a pagar, campo a campo.</p>
+  <table class="spec">
+    <tbody>
+      <tr><td class="code">emit/CNPJ</td><td>Fornecedor</td></tr>
+      <tr><td class="code">dup/dVenc</td><td>Vencimento</td></tr>
+      <tr><td class="code">dup/vDup</td><td>Valor da parcela</td></tr>
+    </tbody>
+  </table>
+  <button class="btn btn--secondary push">Ver o post</button>
+</section>
+
+<section class="frame tall" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2>Quantas notas de entrada vocês lançam por mês?</h2>
+  <div class="options"><span>até 100</span><span>100 a 500</span><span>mais de 500</span></div>
+  <p class="lede">Me responde aqui que eu te digo se dá pra automatizar o lançamento.</p>
+  <button class="btn push">Responda este story</button>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

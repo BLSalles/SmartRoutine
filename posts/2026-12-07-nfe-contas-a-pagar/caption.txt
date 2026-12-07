@@ -1,0 +1,11 @@
+Quanto tempo o seu financeiro gasta digitando nota fiscal de fornecedor no ERP?
+
+O XML da NF-e já traz tudo o que o contas a pagar precisa: o CNPJ do emitente, o número da nota e, no grupo de cobrança, cada parcela com vencimento e valor. Mesmo assim, em muita empresa alguém baixa o arquivo do e-mail e redigita tudo, nota por nota. É aí que entram o vencimento trocado, a parcela esquecida e a nota lançada duas vezes.
+
+Num projeto de lançamento automático, o robô busca as notas na caixa de e-mail ou numa pasta em horário agendado, lê o XML campo a campo e, antes de lançar, confere: se a chave de acesso já foi usada, se o fornecedor está cadastrado e se valor e quantidade batem com o pedido de compra dentro da tolerância. O que passa vira título no ERP (por API, banco ou arquivo de importação) com o centro de custo pela regra. O que não passa vai para uma fila de exceções com o motivo, e cada nota fica registrada em log.
+
+A conta do slide 5 é exemplo. Faça com o seu volume.
+
+Comente ROBÔ e o nome da tarefa que mais toma o seu tempo, ou chame no direct para um diagnóstico gratuito. Preço sob consulta, após o diagnóstico.
+
+#automacao #rpa #financeiro #contasapagar #notafiscal #pme #produtividade
