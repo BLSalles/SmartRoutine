@@ -8,3 +8,4 @@ Assinatura: extrato de aging em papel algodão sobre a mesa, com "batido com o E
 Todos os valores marcados "exemplo". Sem cases inventados.
 Próxima quarta (09/12): vídeo, linha de serviço diferente de dados (sugestão: BPM/Lecom ou automação que não seja conciliação bancária).
 Legenda: caption.txt.
+Publicado: urn:li:ugcPost:7535547143487668224 (document post).

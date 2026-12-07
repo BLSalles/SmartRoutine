@@ -8,3 +8,5 @@ Valores do XML e a conta (15 notas × 4 min × 22 dias) marcados "exemplo" na te
 Stories do dia em posts/stories/2026-12-07/ (mesmo html, cenas story1 e story2).
 Ponte com a pesquisa de concorrência de hoje: a Omie mostra o fluxo de contas a pagar dentro do próprio ERP; a SmartRoutine se posiciona como quem automatiza no ERP que o cliente já usa.
 Legenda: caption.txt.
+
+Publicado: carrossel media id 18117513455157600; stories 18137588410828746 e 18030345530867281.
