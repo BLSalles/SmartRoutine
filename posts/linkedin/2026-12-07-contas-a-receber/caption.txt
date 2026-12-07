@@ -1,0 +1,11 @@
+Quanto a sua empresa tem para receber vencido há mais de 30 dias? Se a resposta depende de filtrar a planilha de carteira, ela chega tarde.
+
+A planilha engana por três motivos: a baixa do retorno do banco entra com atraso e cliente que já pagou aparece como vencido; cada pessoa corta a data de um jeito (vencimento original ou prorrogado); e ninguém olha quanto entra nas próximas quatro semanas.
+
+Num projeto de painel de contas a receber, a gente lê os títulos em aberto direto do ERP (API ou banco de dados), cruza com as baixas do retorno CNAB ou do extrato OFX numa carga incremental antes do expediente. No topo ficam quatro números, cada um com a fórmula escrita: inadimplência, prazo médio de recebimento, o que entra em quatro semanas e a concentração nos dez maiores clientes. Antes de publicar, o saldo do painel tem que bater com o do ERP. Acesso por perfil: a diretoria vê tudo, o vendedor vê a carteira dele.
+
+Um ponto para aplicar hoje: escreva com o financeiro, numa frase, o que conta como inadimplente na sua empresa. Sem essa regra, nenhum número fecha.
+
+Valores do carrossel são exemplo. Quer um diagnóstico gratuito? Mande uma mensagem para a página ou chame no WhatsApp: https://wa.me/5511956996426. Preço sob consulta, após o diagnóstico.
+
+#analisededados #powerbi #financeiro #contasareceber #pme

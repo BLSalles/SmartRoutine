@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080">
+<title>Painel de contas a receber</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="press"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.25"/><feComposite in="SourceGraphic" operator="in"/></filter>
+</svg>
+
+<section class="frame desk" id="p1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">1/7</span>
+  <h1>Contas a receber num painel que se atualiza sozinho</h1>
+  <p class="lede">O que entregamos num dashboard de carteira e inadimplência para pequenas e médias empresas.</p>
+  <div class="stock push">
+    <div class="sheet-head"><span>Carteira por faixa de atraso, R$ mil</span><span class="tag">exemplo</span></div>
+    <div class="aging">
+      <div class="r"><span>A vencer</span><div class="bar" style="width:100%"></div><span class="fig">412</span></div>
+      <div class="r"><span>1 a 30 dias</span><div class="bar" style="width:23%"></div><span class="fig">96</span></div>
+      <div class="r late"><span>31 a 60</span><div class="bar" style="width:9%"></div><span class="fig">38</span></div>
+      <div class="r late"><span>61 a 90</span><div class="bar" style="width:5%"></div><span class="fig">21</span></div>
+      <div class="r late"><span>Mais de 90</span><div class="bar" style="width:4%"></div><span class="fig">17</span></div>
+    </div>
+    <span class="press">batido com o ERP</span>
+  </div>
+</section>
+
+<section class="frame" id="p2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">2/7</span>
+  <h2>Por que a planilha de carteira engana</h2>
+  <ul class="points">
+    <li><b>A baixa chega atrasada</b><span>Cliente que já pagou aparece como vencido até alguém lançar o retorno do banco.</span></li>
+    <li><b>Cada um corta a data de um jeito</b><span>Vencimento original ou prorrogado, com ou sem juros: o total muda conforme quem montou.</span></li>
+    <li><b>Ninguém olha para frente</b><span>A planilha mostra o que atrasou, mas não quanto entra nas próximas quatro semanas.</span></li>
+  </ul>
+</section>
+
+<section class="frame" id="p3" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">3/7</span>
+  <h2>A primeira tela: a carteira por faixa de atraso</h2>
+  <div class="stock">
+    <div class="sheet-head"><span>Aging, R$ mil</span><span class="tag">exemplo</span></div>
+    <div class="aging">
+      <div class="r"><span>A vencer</span><div class="bar" style="width:100%"></div><span class="fig">412</span></div>
+      <div class="r"><span>1 a 30 dias</span><div class="bar" style="width:23%"></div><span class="fig">96</span></div>
+      <div class="r late"><span>31 a 60</span><div class="bar" style="width:9%"></div><span class="fig">38</span></div>
+      <div class="r late"><span>61 a 90</span><div class="bar" style="width:5%"></div><span class="fig">21</span></div>
+      <div class="r late"><span>Mais de 90</span><div class="bar" style="width:4%"></div><span class="fig">17</span></div>
+    </div>
+  </div>
+  <p class="lede push">Um clique na faixa abre os clientes e os títulos que estão nela, com vendedor e data do último contato de cobrança.</p>
+</section>
+
+<section class="frame" id="p4" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">4/7</span>
+  <h2>Quatro números no topo, cada um com a sua fórmula</h2>
+  <div class="cards">
+    <div class="stock"><span class="k">Inadimplência</span><span class="v fig">13%</span><span class="f">vencido há mais de 30 dias ÷ carteira total</span></div>
+    <div class="stock"><span class="k">Prazo médio de recebimento</span><span class="v fig">38 d</span><span class="f">média ponderada pelo valor, venda até a baixa</span></div>
+    <div class="stock"><span class="k">Entra em 4 semanas</span><span class="v fig">236</span><span class="f">R$ mil a vencer nas próximas 4 semanas</span></div>
+    <div class="stock"><span class="k">Concentração</span><span class="v fig">41%</span><span class="f">peso dos 10 maiores clientes na carteira</span></div>
+  </div>
+  <p class="note push">Todos os valores desta página são exemplo.</p>
+</section>
+
+<section class="frame" id="p5" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">5/7</span>
+  <h2>De onde vem cada número</h2>
+  <table class="src">
+    <thead><tr><th>Dado</th><th>Origem</th></tr></thead>
+    <tbody>
+      <tr><td>Títulos em aberto</td><td>Contas a receber do ERP, lido por API ou direto do banco de dados</td></tr>
+      <tr><td>Baixas</td><td>Retorno de cobrança do banco (CNAB) ou extrato OFX</td></tr>
+      <tr><td>Clientes e vendedores</td><td>Cadastro do ERP</td></tr>
+      <tr><td>Atualização</td><td>Carga incremental agendada, todo dia antes do expediente</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="frame" id="p6" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">6/7</span>
+  <h2>Como fazemos</h2>
+  <ol class="steps">
+    <li><span class="n">01</span><span><b>Diagnóstico das fontes</b><span class="d">ERP, planilhas, banco, quem usa o quê</span></span></li>
+    <li><span class="n">02</span><span><b>Regras escritas com o financeiro</b><span class="d">o que conta como inadimplente, qual data vale</span></span></li>
+    <li><span class="n">03</span><span><b>Limpeza e modelagem dos dados</b><span class="d">cliente duplicado, título sem vendedor</span></span></li>
+    <li><span class="n">04</span><span><b>Validação</b><span class="d">o saldo do painel tem que bater com o do ERP</span></span></li>
+    <li><span class="n">05</span><span><b>Publicação com acesso por perfil</b><span class="d">diretoria vê tudo, vendedor vê a carteira dele</span></span></li>
+    <li><span class="n">06</span><span><b>Manutenção mensal</b><span class="d">indicador novo, fonte nova, ajuste de regra</span></span></li>
+  </ol>
+</section>
+
+<section class="frame board" id="p7" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">7/7</span>
+  <h2>Quer esse painel com os dados da sua empresa?</h2>
+  <p class="lede">Fazemos um diagnóstico gratuito: olhamos suas fontes e dizemos quais indicadores dá para montar com o que você já tem. Preço sob consulta, após o diagnóstico.</p>
+  <button class="btn push">Mande uma mensagem para a página</button>
+  <p class="contact">WhatsApp (11) 95699-6426</p>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

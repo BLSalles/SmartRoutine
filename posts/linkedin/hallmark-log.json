@@ -1,0 +1,17 @@
+[
+ {
+  "date": "2026-12-07",
+  "format": "linkedin document carousel",
+  "shape": "social sequence",
+  "theme": "coral",
+  "axes": "light/grotesk-sans/warm",
+  "hero": "service and process set large over aging statement",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "signature": "aging statement on cotton stock with batido com o ERP pressed in coral",
+  "prompt": "Carrossel LinkedIn dashboard de contas a receber e inadimplência",
+  "post": "posts/linkedin/2026-12-07-contas-a-receber",
+  "mode": "build"
+ }
+]
