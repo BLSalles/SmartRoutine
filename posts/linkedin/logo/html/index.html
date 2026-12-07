@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, logo do LinkedIn</title>
+<meta name="description" content="Logo da página da SmartRoutine no LinkedIn.">
+<style>
+/* Hallmark · shape: social avatar · genre: modern-minimal · theme: Vantage (deal 3/3, seed capa-linkedin-smartroutine-automa-58f4·34d410c3·2026-12-07·r0) · job: hire · draw: none (single frame)
+ * hero: the official mark centred · nav: none · footer: none · imagery: the official logo · signature: the official mark standing on a faint measured point floor that matches the cover · vantage: object/steel
+ * axes: dark/grotesk-sans/chromatic-cyan · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, kept the floor faint so the mark reads at 48px */
+/* waive 44b: an avatar has no action; waive 14: fixed 400 canvas, not a page; waive 26b: static image, no controls */
+@import url("./tokens.css");
+@import url("./base.css");
+:root {
+  --color-paper: oklch(15.5% 0.028 258); --color-paper-2: oklch(21% 0.034 252);
+  --color-accent: oklch(82.8% 0.139 205);
+  --point-lo: oklch(40% 0.05 250); --point-mid: oklch(66% 0.05 235);
+}
+html, body { margin: 0; overflow-x: clip; background: var(--color-paper); }
+.frame { position: relative; width: 400px; height: 400px; overflow: clip;
+  background: radial-gradient(55% 55% at 50% 46%, var(--color-paper-2), var(--color-paper) 72%); }
+canvas { position: absolute; inset: 0; width: 400px; height: 400px; }
+.mark { position: absolute; left: 50%; top: 45%; width: 184px; transform: translate(-50%, -50%); min-width: 0; }
+.mark img { display: block; width: 100%; height: auto; }
+</style>
+</head>
+<body>
+<section class="frame" id="logo">
+  <canvas id="floor" width="800" height="800" aria-hidden="true"></canvas>
+  <div class="mark"><img src="./logo-mark.png" alt="SmartRoutine"></div>
+</section>
+<script>
+(function () {
+  const cs = getComputedStyle(document.documentElement), tok = (n) => cs.getPropertyValue(n).trim();
+  const c = document.getElementById('floor'), x = c.getContext('2d'); x.scale(2, 2);
+  let s = 7120626; const r = () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296;
+  const lo = tok('--point-lo'), mid = tok('--point-mid');
+  for (let i = 0; i < 1500; i++) {
+    const gx = (r() - 0.5) * 520, gy = r() * 120;
+    const px = 200 + gx * (0.45 + gy / 300), py = 304 + gy * 0.45;
+    const d = Math.hypot(px - 200, (py - 304) * 2.4) / 190;
+    if (d > 1) continue;
+    x.globalAlpha = (1 - d) * 0.55; x.fillStyle = gy < 50 ? mid : lo;
+    x.beginPath(); x.arc(px, py, 0.6, 0, 6.2832); x.fill();
+  }
+  window.show = () => {};
+})();
+</script>
+</body>
+</html>

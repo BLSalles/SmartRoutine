@@ -1,6 +1,21 @@
 [
  {
   "date": "2026-12-07",
+  "format": "linkedin logo 400x400",
+  "shape": "social avatar",
+  "theme": "vantage",
+  "axes": "dark/grotesk-sans/chromatic-cyan",
+  "hero": "official mark centred",
+  "nav": "none",
+  "footer": "none",
+  "imagery": "official logo",
+  "signature": "the official mark standing on a faint point floor matching the cover",
+  "prompt": "Logo do LinkedIn da SmartRoutine",
+  "post": "posts/linkedin/logo",
+  "mode": "build"
+ },
+ {
+  "date": "2026-12-07",
   "format": "linkedin cover 1128x191",
   "shape": "social banner",
   "theme": "vantage",
