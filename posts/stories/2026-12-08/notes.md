@@ -8,3 +8,6 @@ Assinatura: o processo de contas a pagar desenhado como rota num mapa de levanta
 - story_02: "Cada pessoa lança a nota de um jeito?" caderno "Contas a pagar hoje" (exemplo): centro de custo com 3 critérios, conferência feita duas vezes, aprovação por e-mail sem registro. CTA "Responda este story".
 - story_03: puxa o carrossel de 07/12: tabela tag do XML → campo do contas a pagar. CTA "Veja o post no perfil".
 HTML: html/ (cenas story1, story2, story3).
+
+Publicado em 08/12/2026: story_01 18509141233097506; story_02 18080197463760444; story_03 18423742453154708.
+Comentários: nenhum nos últimos 14 dias. DMs: leitura bloqueada (Windsor sem permissão de mensagens do Instagram).
