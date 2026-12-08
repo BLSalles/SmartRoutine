@@ -1,0 +1,66 @@
+/* Hallmark · shape: social sequence (3 stories) · genre: modern-minimal · theme: Furrow (deal 3/3, seed stories-metodo-mapear-padronizar-5adb·34d410c3·2026-12-08·r0) · job: hire · draw: none (social format, no page draw)
+ * hero: the claim set large · nav: wordmark only · footer: none · imagery: none, the generated survey map is the material · signature: the contas a pagar process drawn as a survey route, four pins in order with the third (Automatizar) the only tangerine one, inside a tangerine-edged holding
+ * axes: light/grotesk-sans/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, story 2 could read as a form, so its findings sit in one notebook card with an ink head instead of loose lines */
+/* waive 46a: the three findings in story 2 are marked "exemplo" on screen; no client, result or count is claimed */
+/* waive 26b: static story images, nothing is pressed or disabled */
+@import url("./tokens.css");
+@import url("./base.css");
+
+@font-face { font-family: "Red Hat Display"; font-weight: 600; src: url("fonts/red-hat-display-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Red Hat Display"; font-weight: 600; src: url("fonts/red-hat-display-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Red Hat Text"; font-weight: 400; src: url("fonts/red-hat-text-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Red Hat Text"; font-weight: 400; src: url("fonts/red-hat-text-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Red Hat Text"; font-weight: 500; src: url("fonts/red-hat-text-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Red Hat Text"; font-weight: 500; src: url("fonts/red-hat-text-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Red Hat Mono"; font-weight: 400; src: url("fonts/red-hat-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Red Hat Mono"; font-weight: 500; src: url("fonts/red-hat-mono-latin-500-normal.woff2") format("woff2"); }
+
+:root {
+  --frame-w: 1080px; --frame-h: 1920px; --safe-top: 270px; --safe-bottom: 370px; --edge: 88px;
+  --s-head: 100px; --s-lead: 42px; --s-label: 32px; --s-tag: 30px; --s-cell: 40px; --s-btn: 40px;
+}
+
+html, body { overflow-x: clip; }
+body { width: var(--frame-w); height: var(--frame-h); background: var(--color-paper); font-family: var(--font-body); color: var(--color-ink); }
+.frame { position: relative; width: var(--frame-w); height: var(--frame-h); padding: var(--safe-top) var(--edge) var(--safe-bottom); display: flex; flex-direction: column; justify-content: center; gap: 44px; overflow: hidden; background: var(--color-paper); }
+.frame[hidden] { display: none; }
+.mark { display: flex; align-items: center; gap: var(--space-md); font-size: var(--s-label); font-weight: 500; color: var(--color-ink-2); }
+.mark img { width: 56px; height: 56px; }
+
+h2.head { font-family: var(--font-display); font-size: var(--s-head); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); line-height: 1.0; max-width: 12ch; color: var(--color-ink); overflow-wrap: break-word; min-width: 0; }
+.lede { font-size: var(--s-lead); line-height: 1.35; color: var(--color-ink-2); max-width: 28ch; }
+
+/* story 1: the survey map */
+.map { position: relative; width: 904px; height: 600px; border-radius: var(--radius-card); overflow: hidden; box-shadow: 0 0 0 1px var(--color-ink); }
+.map canvas { display: block; width: 904px; height: 600px; }
+.pin { position: absolute; width: 0; height: 0; }
+.pin i { position: absolute; left: -18px; top: -18px; width: 36px; height: 36px; background: var(--color-ink); box-shadow: 0 0 0 4px var(--color-paper-2); }
+.pin--disc i { border-radius: 50%; }
+.pin--diamond i { transform: rotate(45deg) scale(0.85); }
+.pin--tri i { clip-path: polygon(50% 0, 100% 100%, 0 100%); box-shadow: none; }
+.pin--open i { border-radius: 50%; background: var(--color-accent); box-shadow: 0 0 0 4px var(--color-ink); width: 44px; height: 44px; left: -22px; top: -22px; }
+.tag { position: absolute; left: 34px; top: -26px; white-space: nowrap; padding: 6px 14px; border-radius: var(--radius-pill); background: var(--color-ink); color: var(--color-paper-2); font-size: var(--s-tag); font-weight: 500; }
+.pin--open .tag { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: 0 0 0 2px var(--color-ink); }
+.tag--left { left: auto; right: 34px; }
+
+/* story 2: the notebook card */
+.entry { border-radius: var(--radius-entry); background: var(--color-paper-2); box-shadow: 0 0 0 1px var(--color-ink), var(--shadow-lift); overflow: hidden; }
+.entry-head { display: flex; justify-content: space-between; align-items: baseline; padding: 22px 32px; background: var(--color-ink); color: var(--color-paper-2); font-size: var(--s-label); font-weight: 500; }
+.entry-head .ex { color: var(--color-accent-soft); font-weight: 400; }
+.notebook { background: linear-gradient(var(--color-grid) 1px, transparent 1px) 0 0 / 8px 8px, linear-gradient(90deg, var(--color-grid) 1px, transparent 1px) 0 0 / 8px 8px, var(--color-paper-2); }
+.cell { display: flex; flex-direction: column; gap: 6px; padding: 26px 32px; border-top: 1px solid var(--color-ink); }
+.cell:first-child { border-top: 0; }
+.cell .k { font-size: var(--s-tag); font-weight: 500; color: var(--color-muted); }
+.cell .v { font-size: var(--s-cell); font-weight: 500; color: var(--color-ink); }
+
+/* story 3: the exported sheet */
+.sheet { background: var(--color-sheet); border-radius: 3px; padding: 32px 36px; box-shadow: var(--shadow-card); }
+.ruled { border-top: 2px solid var(--color-ink); }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; padding: 22px 0; border-bottom: 1px solid var(--color-rule); font-size: var(--s-cell); font-weight: 500; color: var(--color-ink); }
+.row--head { font-size: var(--s-tag); color: var(--color-muted); border-bottom-color: var(--color-ink); }
+.num { font-family: var(--font-outlier); font-weight: 400; font-size: 36px; font-variant-numeric: tabular-nums; color: var(--color-ink-2); }
+
+.btn { align-self: flex-start; min-height: 108px; padding: 0 48px; display: inline-flex; align-items: center; border: 1px solid var(--color-rule); border-radius: var(--radius-pill); font-family: var(--font-body); font-size: var(--s-btn); font-weight: 500; background: var(--color-paper-2); color: var(--color-ink); box-shadow: inset 0 1px 0 var(--color-sheet), 0 1px 1px var(--color-rule); }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); border-color: color-mix(in oklab, var(--color-accent) 78%, var(--color-ink)); box-shadow: inset 0 2px 0 color-mix(in oklab, var(--color-sheet) 32%, transparent), inset 0 -2px 0 color-mix(in oklab, var(--color-ink) 10%, transparent); }
+.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }

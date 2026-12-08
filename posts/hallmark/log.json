@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-08",
+  "format": "stories",
+  "shape": "social sequence",
+  "theme": "furrow",
+  "axes": "light/grotesk-sans/warm",
+  "hero": "claim set large",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "signature": "contas a pagar drawn as a survey route, four pins in order, only Automatizar in tangerine",
+  "prompt": "Stories metodo mapear padronizar automatizar medir no contas a pagar",
+  "post": "posts/stories/2026-12-08",
+  "mode": "build"
+ },
+ {
   "date": "2026-12-07",
   "format": "carousel+stories",
   "shape": "social sequence",

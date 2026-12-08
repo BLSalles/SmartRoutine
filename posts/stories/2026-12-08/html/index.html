@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, stories de 08/12</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+
+<section class="frame" id="story1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2 class="head">O robô entra na terceira etapa</h2>
+  <p class="lede">No contas a pagar, a gente mapeia e padroniza o processo antes de automatizar. Depois mede.</p>
+  <div class="map" aria-hidden="true">
+    <canvas id="land" width="904" height="600"></canvas>
+    <div class="pin pin--disc" style="left:118px;top:430px"><i></i><span class="tag">1 Mapear</span></div>
+    <div class="pin pin--diamond" style="left:330px;top:250px"><i></i><span class="tag">2 Padronizar</span></div>
+    <div class="pin pin--open" style="left:560px;top:380px"><i></i><span class="tag">3 Automatizar</span></div>
+    <div class="pin pin--tri" style="left:770px;top:150px"><i></i><span class="tag tag--left">4 Medir</span></div>
+  </div>
+  <button class="btn btn--primary">Me chama no direct</button>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2 class="head">Cada pessoa lança a nota de um jeito?</h2>
+  <div class="entry">
+    <div class="entry-head"><span>Contas a pagar hoje</span><span class="ex">exemplo</span></div>
+    <div class="notebook">
+      <div class="cell"><span class="k">Centro de custo</span><span class="v">3 critérios diferentes</span></div>
+      <div class="cell"><span class="k">Conferência com o pedido</span><span class="v">feita duas vezes</span></div>
+      <div class="cell"><span class="k">Aprovação</span><span class="v">por e-mail, sem registro</span></div>
+    </div>
+  </div>
+  <p class="lede">Com três jeitos, o robô não sabe qual é o certo. Por isso a gente padroniza primeiro.</p>
+  <button class="btn btn--primary">Responda este story</button>
+</section>
+
+<section class="frame" id="story3" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2 class="head">A NF-e lançada sem digitar</h2>
+  <div class="sheet">
+    <div class="ruled">
+      <div class="row row--head"><span>No XML da NF-e</span><span>Vira no contas a pagar</span></div>
+      <div class="row"><span class="num">emit/CNPJ</span><span>Fornecedor</span></div>
+      <div class="row"><span class="num">ide/nNF</span><span>Número do título</span></div>
+      <div class="row"><span class="num">dup/dVenc</span><span>Vencimento</span></div>
+      <div class="row"><span class="num">dup/vDup</span><span>Valor da parcela</span></div>
+    </div>
+  </div>
+  <p class="lede">O passo a passo, com as conferências antes de lançar, está no post de ontem.</p>
+  <button class="btn">Veja o post no perfil</button>
+</section>
+
+<script>
+function rnd(i, j) { let h = (i * 374761393 + j * 668265263 + 1442695041) | 0; h = (h ^ (h >>> 13)) * 1274126177; h = h ^ (h >>> 16); return (h >>> 0) / 4294967295; }
+function smooth(t) { return t * t * (3 - 2 * t); }
+function noise(x, y) { const i = Math.floor(x), j = Math.floor(y), fx = smooth(x - i), fy = smooth(y - j);
+  const a = rnd(i, j), b = rnd(i + 1, j), c = rnd(i, j + 1), d = rnd(i + 1, j + 1);
+  return a + (b - a) * fx + (c - a) * fy + (a - b - c + d) * fx * fy; }
+function field(x, y) { return noise(x / 210, y / 210) * 0.65 + noise(x / 90 + 7, y / 90 + 3) * 0.35; }
+function css(n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); }
+function drawLand() {
+  const cv = document.getElementById('land'); if (!cv) return; const g = cv.getContext('2d'); const W = cv.width, H = cv.height, s = 8;
+  g.fillStyle = css('--color-paper-3'); g.fillRect(0, 0, W, H);
+  const cols = W / s + 1, rows = H / s + 1, v = [];
+  for (let j = 0; j < rows; j++) { v[j] = []; for (let i = 0; i < cols; i++) v[j][i] = field(i * s, j * s); }
+  for (let k = 1; k < 16; k++) {
+    const lv = 0.2 + k * 0.04; g.strokeStyle = css('--color-contour'); g.lineWidth = k % 5 === 0 ? 2.2 : 1; g.globalAlpha = k % 5 === 0 ? 0.9 : 0.6; g.beginPath();
+    for (let j = 0; j < rows - 1; j++) for (let i = 0; i < cols - 1; i++) {
+      const a = v[j][i], b = v[j][i + 1], c = v[j + 1][i + 1], d = v[j + 1][i]; const x = i * s, y = j * s;
+      const pts = []; const e = (p, q, x1, y1, x2, y2) => { if ((p < lv) !== (q < lv)) { const t = (lv - p) / (q - p); pts.push([x1 + (x2 - x1) * t, y1 + (y2 - y1) * t]); } };
+      e(a, b, x, y, x + s, y); e(b, c, x + s, y, x + s, y + s); e(c, d, x + s, y + s, x, y + s); e(d, a, x, y + s, x, y);
+      if (pts.length >= 2) { g.moveTo(pts[0][0], pts[0][1]); g.lineTo(pts[1][0], pts[1][1]); }
+      if (pts.length === 4) { g.moveTo(pts[2][0], pts[2][1]); g.lineTo(pts[3][0], pts[3][1]); }
+    }
+    g.stroke();
+  }
+  g.globalAlpha = 1;
+  g.strokeStyle = css('--color-water'); g.lineWidth = 5; g.beginPath(); g.moveTo(0, 540); g.bezierCurveTo(240, 500, 420, 590, 904, 520); g.stroke();
+  g.strokeStyle = css('--color-hedge'); g.lineWidth = 4; g.setLineDash([2, 9]); g.lineCap = 'round'; g.beginPath(); g.moveTo(40, 80); g.lineTo(420, 60); g.lineTo(460, 200); g.stroke(); g.beginPath(); g.moveTo(640, 560); g.lineTo(700, 300); g.lineTo(880, 280); g.stroke();
+  g.setLineDash([]); g.strokeStyle = css('--color-ink'); g.lineWidth = 2; g.beginPath(); g.moveTo(20, 300); g.lineTo(220, 330); g.stroke();
+  g.strokeStyle = css('--color-accent'); g.lineWidth = 6; g.beginPath(); g.moveTo(470, 300); g.lineTo(690, 290); g.lineTo(700, 470); g.lineTo(460, 480); g.closePath(); g.stroke();
+  g.strokeStyle = css('--color-ink'); g.lineWidth = 3; g.setLineDash([14, 10]); g.beginPath(); g.moveTo(118, 430); g.bezierCurveTo(180, 330, 260, 270, 330, 250); g.bezierCurveTo(420, 230, 500, 330, 560, 380); g.bezierCurveTo(640, 430, 720, 260, 770, 150); g.stroke(); g.setLineDash([]);
+}
+function show(id, t) { document.querySelectorAll('.frame').forEach((f) => { f.hidden = f.id !== id; }); }
+drawLand();
+</script>
+</body>
+</html>
