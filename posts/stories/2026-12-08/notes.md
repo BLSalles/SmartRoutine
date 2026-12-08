@@ -15,3 +15,5 @@ Comentários: nenhum nos últimos 14 dias. DMs: leitura bloqueada (Windsor sem p
 Revisão de texto em 08/12 a pedido do Bruno (tom informal, "a gente"): textos reescritos em linguagem corporativa e imagens renderizadas de novo. As versões publicadas de manhã são as antigas.
 Republicado com o texto revisado (o Bruno apagou os antigos): story_01 18082479116478119; story_02 18380253490210338; story_03 18361243177173217.
 story_01 revisado republicado (o primeiro saiu antes de o Bruno apagar os antigos e provavelmente foi apagado junto): 18130202542911546.
+
+Rodada adicional de 08/12: stories do dia já publicados (limite de 3 atingido), nada novo publicado. Comentários: nenhum (0 nos posts de 02, 04 e 07/12). DMs: leitura continua bloqueada no Windsor.
