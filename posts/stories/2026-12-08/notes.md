@@ -11,3 +11,5 @@ HTML: html/ (cenas story1, story2, story3).
 
 Publicado em 08/12/2026: story_01 18509141233097506; story_02 18080197463760444; story_03 18423742453154708.
 Comentários: nenhum nos últimos 14 dias. DMs: leitura bloqueada (Windsor sem permissão de mensagens do Instagram).
+
+Revisão de texto em 08/12 a pedido do Bruno (tom informal, "a gente"): textos reescritos em linguagem corporativa e imagens renderizadas de novo. As versões publicadas de manhã são as antigas.

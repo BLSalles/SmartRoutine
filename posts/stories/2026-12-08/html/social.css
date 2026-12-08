@@ -18,7 +18,7 @@
 
 :root {
   --frame-w: 1080px; --frame-h: 1920px; --safe-top: 270px; --safe-bottom: 370px; --edge: 88px;
-  --s-head: 100px; --s-lead: 42px; --s-label: 32px; --s-tag: 30px; --s-cell: 40px; --s-btn: 40px;
+  --s-head: 92px; --s-lead: 42px; --s-label: 32px; --s-tag: 30px; --s-cell: 40px; --s-btn: 40px;
 }
 
 html, body { overflow-x: clip; }
@@ -28,7 +28,7 @@ body { width: var(--frame-w); height: var(--frame-h); background: var(--color-pa
 .mark { display: flex; align-items: center; gap: var(--space-md); font-size: var(--s-label); font-weight: 500; color: var(--color-ink-2); }
 .mark img { width: 56px; height: 56px; }
 
-h2.head { font-family: var(--font-display); font-size: var(--s-head); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); line-height: 1.0; max-width: 12ch; color: var(--color-ink); overflow-wrap: break-word; min-width: 0; }
+h2.head { font-family: var(--font-display); font-size: var(--s-head); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); line-height: 1.0; max-width: 15ch; color: var(--color-ink); overflow-wrap: break-word; min-width: 0; }
 .lede { font-size: var(--s-lead); line-height: 1.35; color: var(--color-ink-2); max-width: 28ch; }
 
 /* story 1: the survey map */
@@ -49,7 +49,7 @@ h2.head { font-family: var(--font-display); font-size: var(--s-head); font-weigh
 .entry-head { display: flex; justify-content: space-between; align-items: baseline; padding: 22px 32px; background: var(--color-ink); color: var(--color-paper-2); font-size: var(--s-label); font-weight: 500; }
 .entry-head .ex { color: var(--color-accent-soft); font-weight: 400; }
 .notebook { background: linear-gradient(var(--color-grid) 1px, transparent 1px) 0 0 / 8px 8px, linear-gradient(90deg, var(--color-grid) 1px, transparent 1px) 0 0 / 8px 8px, var(--color-paper-2); }
-.cell { display: flex; flex-direction: column; gap: 6px; padding: 26px 32px; border-top: 1px solid var(--color-ink); }
+.cell { display: flex; flex-direction: column; gap: 4px; padding: 22px 32px; border-top: 1px solid var(--color-ink); }
 .cell:first-child { border-top: 0; }
 .cell .k { font-size: var(--s-tag); font-weight: 500; color: var(--color-muted); }
 .cell .v { font-size: var(--s-cell); font-weight: 500; color: var(--color-ink); }
@@ -64,3 +64,6 @@ h2.head { font-family: var(--font-display); font-size: var(--s-head); font-weigh
 .btn { align-self: flex-start; min-height: 108px; padding: 0 48px; display: inline-flex; align-items: center; border: 1px solid var(--color-rule); border-radius: var(--radius-pill); font-family: var(--font-body); font-size: var(--s-btn); font-weight: 500; background: var(--color-paper-2); color: var(--color-ink); box-shadow: inset 0 1px 0 var(--color-sheet), 0 1px 1px var(--color-rule); }
 .btn--primary { background: var(--color-accent); color: var(--color-accent-ink); border-color: color-mix(in oklab, var(--color-accent) 78%, var(--color-ink)); box-shadow: inset 0 2px 0 color-mix(in oklab, var(--color-sheet) 32%, transparent), inset 0 -2px 0 color-mix(in oklab, var(--color-ink) 10%, transparent); }
 .btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.frame > * { flex-shrink: 0; }
+#story2 { gap: 34px; }
+#story2 h2.head { font-size: 84px; max-width: 18ch; }
