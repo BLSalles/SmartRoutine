@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-09",
+  "format": "linkedin video 1080x1350",
+  "shape": "social sequence",
+  "theme": "rim",
+  "axes": "dark/grotesk-sans/warm",
+  "hero": "claim set large over the method axis",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "signature": "four method stages as an instrument axis across every scene, current stage lit orange",
+  "prompt": "Vídeo LinkedIn método mapear padronizar automatizar medir no contas a pagar",
+  "post": "posts/linkedin/2026-12-09-metodo-contas-a-pagar",
+  "mode": "build"
+ },
+ {
   "date": "2026-12-07",
   "format": "linkedin document carousel",
   "shape": "social sequence",

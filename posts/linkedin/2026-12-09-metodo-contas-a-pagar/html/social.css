@@ -1,0 +1,86 @@
+/* Hallmark · shape: social sequence (LinkedIn video, 7 scenes, 1080x1350) · genre: modern-minimal · theme: Rim (deal 1/3, seed deo-linkedin-todo-mapear-4eff·5b24ed80·2026-12-09·r0) · job: hire · draw: none (social format, no page draw)
+ * hero: the claim set large over the method axis · nav: wordmark only · footer: none · imagery: none, the method axis is the material · signature: the four stages of the method as an instrument axis that runs across every scene, the current stage lit orange, finished stages in ink, the rest muted · rim: night
+ * axes: dark/grotesk-sans/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, four stage scenes share one layout, so the axis advances and each scene ends on its own deliverable line */
+/* waive 46a: the three indicators and the time calculation are marked "exemplo" on screen; no client, result or count is claimed */
+/* waive 26b: rendered video, nothing is pressed or disabled */
+/* note: Switzer is not reachable offline; Instrument Sans 400/500 stands in at the same medium weight */
+@import url("./tokens.css");
+@import url("./base.css");
+
+@font-face { font-family: "Instrument Sans"; font-weight: 400; src: url("fonts/instrument-sans-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Instrument Sans"; font-weight: 400; src: url("fonts/instrument-sans-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Instrument Sans"; font-weight: 500; src: url("fonts/instrument-sans-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Instrument Sans"; font-weight: 500; src: url("fonts/instrument-sans-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Geist Mono"; font-weight: 400; src: url("fonts/geist-mono-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Geist Mono"; font-weight: 400; src: url("fonts/geist-mono-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+
+:root {
+  --font-display: "Instrument Sans", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display);
+  --frame-w: 1080px; --frame-h: 1350px; --edge: 88px;
+  --s-head: 84px; --s-lead: 36px; --s-label: 28px; --s-row: 36px; --s-fig: 120px; --s-btn: 36px;
+}
+
+html, body { overflow-x: clip; }
+body { width: var(--frame-w); height: var(--frame-h); background: var(--color-paper); font-family: var(--font-body); color: var(--color-ink); }
+.frame { position: relative; width: var(--frame-w); height: var(--frame-h); padding: 84px var(--edge) 88px; display: flex; flex-direction: column; gap: 40px; overflow: hidden; background: var(--color-paper); }
+.frame[hidden] { display: none; }
+.frame > * { flex-shrink: 0; }
+.top { display: flex; justify-content: space-between; align-items: center; }
+.mark { display: flex; align-items: center; gap: var(--space-md); font-size: var(--s-label); font-weight: 500; color: var(--color-ink-2); }
+.mark img { width: 52px; height: 52px; }
+.ex { font-size: var(--s-label); color: var(--color-muted); }
+
+/* the method axis */
+.axis { position: relative; height: 112px; margin-top: 8px; }
+.axis .line { position: absolute; left: 0; right: 0; top: 20px; height: var(--rule-hair); background: var(--color-rule); }
+.axis .fill { position: absolute; left: 0; right: 0; top: 19px; height: 3px; background: var(--color-ink-2); transform-origin: left center; }
+.axis .st { position: absolute; top: 0; width: 0; }
+.axis .st i { position: absolute; left: -9px; top: 11px; width: 18px; height: 18px; background: var(--color-paper); border: var(--rule-hair) solid var(--color-muted-2); }
+.axis .st b { position: absolute; top: 48px; white-space: nowrap; font-size: var(--s-label); font-weight: 500; color: var(--color-muted-2); }
+.axis .st:nth-child(3) b { left: 0; }
+.axis .st:nth-child(4) b, .axis .st:nth-child(5) b { transform: translateX(-50%); }
+.axis .st:nth-child(6) b { right: 0; }
+.axis .st.done i { background: var(--color-ink-2); border-color: var(--color-ink-2); }
+.axis .st.done b { color: var(--color-ink-2); }
+.axis .st.now i { background: var(--color-accent); border-color: var(--color-accent); width: 26px; height: 26px; left: -13px; top: 7px; }
+.axis .st.now b { color: var(--color-accent); }
+
+h2.head { font-family: var(--font-display); font-size: var(--s-head); font-weight: var(--display-weight); letter-spacing: -0.03em; line-height: 1.02; max-width: 17ch; color: var(--color-ink); overflow-wrap: break-word; min-width: 0; }
+h2.head--xl { font-size: 96px; letter-spacing: var(--tracking-display); max-width: 15ch; }
+.lede { font-size: var(--s-lead); line-height: 1.4; color: var(--color-ink-2); max-width: 36ch; }
+
+.rows { border-top: var(--rule-hair) solid var(--color-rule); }
+.row { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 16px; align-items: baseline; padding: 26px 0; border-bottom: var(--rule-hair) solid var(--color-rule-2); font-size: var(--s-row); font-weight: 500; color: var(--color-ink); }
+.row .n { font-family: var(--font-outlier); font-size: 28px; color: var(--color-muted); }
+.deliv { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 16px; align-items: baseline; padding: 26px 30px; background: var(--color-paper-2); border-left: 3px solid var(--color-accent); font-size: var(--s-row); }
+.deliv .k { font-size: var(--s-label); font-weight: 500; color: var(--color-muted); }
+
+/* measurements */
+.measures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: var(--rule-hair) solid var(--color-rule); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.m { padding: 30px 24px 30px 0; border-left: var(--rule-hair) solid var(--color-rule); padding-left: 24px; }
+.m:first-child { border-left: 0; padding-left: 0; }
+.m .val { font-family: var(--font-outlier); font-size: 76px; letter-spacing: -0.03em; line-height: 1; color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.m .val small { font-size: 38px; color: var(--color-muted); letter-spacing: 0; }
+.m .k { display: block; margin-top: 14px; font-size: var(--s-label); font-weight: 500; color: var(--color-muted); line-height: 1.3; }
+
+.calc { background: var(--color-paper-2); padding: 40px 36px; position: relative; }
+.calc .eq { font-family: var(--font-outlier); font-size: 40px; color: var(--color-ink-2); font-variant-numeric: tabular-nums; }
+.calc .res { font-family: var(--font-outlier); font-size: var(--s-fig); letter-spacing: -0.03em; line-height: 1; margin-top: 24px; color: var(--color-ink); }
+.calc .res small { font-size: 52px; color: var(--color-muted); letter-spacing: 0; }
+.ticks::before, .ticks::after { content: ""; position: absolute; width: 14px; height: 14px; border: 0 solid var(--color-muted); }
+.ticks::before { top: -8px; left: -8px; border-width: 1px 0 0 1px; }
+.ticks::after { right: -8px; bottom: -8px; border-width: 0 1px 1px 0; }
+
+.btn { align-self: flex-start; min-height: 96px; padding: 0 44px; display: inline-flex; align-items: center; border: var(--rule-hair) solid var(--color-rule); border-radius: 0; font-family: var(--font-body); font-size: var(--s-btn); font-weight: 500; background: none; color: var(--color-ink); }
+.btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.small { font-size: var(--s-label); color: var(--color-muted); }
+.spacer { flex: 1 1 auto; }
+
+.anim { will-change: opacity, transform; }
+@media (prefers-reduced-motion: reduce) { .anim { opacity: 1 !important; transform: none !important; } }
+/* stage scenes fill the 4:5 frame */
+.row { font-size: 42px; padding: 36px 0; }
+.deliv { font-size: 38px; padding: 32px 30px; }
+#mapear h2.head, #padronizar h2.head, #automatizar h2.head, #medir h2.head { font-size: 92px; margin-top: 12px; }

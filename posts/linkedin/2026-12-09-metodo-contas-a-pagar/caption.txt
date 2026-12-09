@@ -1,0 +1,16 @@
+Automatizar um processo desorganizado apenas acelera o erro. No contas a pagar, isso aparece como nota lançada duas vezes e aprovação perdida no e-mail.
+
+Por isso, trabalhamos em quatro etapas, e o robô entra somente na terceira.
+
+1. Mapear: levantamos quem lança cada nota, em quais sistemas e onde há retrabalho. Entregamos o fluxo atual desenhado e a lista de gargalos.
+2. Padronizar: definimos um critério único de centro de custo, um ponto único de conferência com o pedido e a alçada de aprovação com registro.
+3. Automatizar: o robô lê o XML da NF-e, confere chave, fornecedor e pedido, lança o título no ERP e envia as exceções para uma fila, com log.
+4. Medir: tempo de ciclo, taxa de exceção e volume lançado em um painel que se atualiza sozinho.
+
+O ganho é tempo e controle. Em um exemplo com 15 notas por dia, 4 minutos por nota e 22 dias úteis, são 22 horas por mês que voltam para análise e negociação.
+
+Para aplicar hoje: peça a duas pessoas da equipe que classifiquem a mesma nota. Se o centro de custo for diferente, a padronização vem antes de qualquer automação.
+
+Deseja um diagnóstico gratuito? Envie uma mensagem para a página ou fale conosco pelo WhatsApp: https://wa.me/5511956996426. Preço sob consulta, após o diagnóstico.
+
+#automacao #gestaodeprocessos #contasapagar #financeiro #pme

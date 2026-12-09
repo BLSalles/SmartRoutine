@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-09",
+  "format": "reel+stories",
+  "shape": "social sequence",
+  "theme": "blueprint",
+  "axes": "mid/geometric-sans/neutral",
+  "hero": "question set large over purchase slip",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "signature": "purchase order routing slip receiving each approval as a keylined stamp with time and owner, measured end to end by a dimension string",
+  "prompt": "Reel fluxo de aprovação de compras com trilha de auditoria",
+  "post": "posts/2026-12-09-aprovacao-compras",
+  "mode": "build"
+ },
+ {
   "date": "2026-12-08",
   "format": "stories",
   "shape": "social sequence",

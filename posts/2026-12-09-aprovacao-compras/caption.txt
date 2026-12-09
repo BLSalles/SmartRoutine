@@ -1,0 +1,7 @@
+Quem aprovou esta compra? Quando a aprovação acontece por e-mail, a resposta exige uma busca na caixa de entrada, e a auditoria fica sem trilha.
+
+Em um projeto de fluxo de aprovação de compras, primeiro mapeamos e padronizamos as alçadas e os campos obrigatórios. Em seguida, automatizamos o fluxo, integrado ao ERP: cada aprovação fica registrada com responsável, data e hora. Por fim, medimos o tempo de ciclo. Os valores do vídeo são exemplos.
+
+Fale conosco pelo direct para um diagnóstico gratuito.
+
+#gestaodeprocessos #bpm #compras #automacao #pme #reels

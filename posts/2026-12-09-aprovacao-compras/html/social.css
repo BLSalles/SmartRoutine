@@ -1,0 +1,86 @@
+/* Hallmark · shape: social sequence (Reel 7 scenes + 2 stories) · genre: modern-minimal · theme: Blueprint (deal 2/3, seed reel-fluxo-aprova-compras-13c1·34d410c3·2026-12-09·r0) · job: hire · draw: none (social format, no page draw)
+ * hero: the question set large over the purchase slip · nav: wordmark only · footer: none · imagery: none, the routing slip is the material · signature: the purchase order routing slip receiving each approval as a keylined stamp with time and owner, then measured end to end by a dimension string · blueprint: cyanotype
+ * axes: mid/geometric-sans/neutral · posture: drenched · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, the method scenes risked reading as text slides, so each carries one drawn register or slip and at most eight words of head */
+/* waive 46a: every amount, time and order number is marked "exemplo" on screen; no client, result or count is claimed */
+/* waive 26b: rendered video and still images, nothing is pressed or disabled */
+@import url("./tokens.css");
+@import url("./base.css");
+
+@font-face { font-family: "Chakra Petch"; font-weight: 600; src: url("fonts/chakra-petch-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "Chakra Petch"; font-weight: 600; src: url("fonts/chakra-petch-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 400; src: url("fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 400; src: url("fonts/ibm-plex-sans-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 500; src: url("fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 500; src: url("fonts/ibm-plex-sans-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 500; src: url("fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF; }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 500; src: url("fonts/ibm-plex-mono-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-024F; }
+
+:root {
+  --frame-w: 1080px; --frame-h: 1920px; --safe-top: 290px; --safe-bottom: 390px; --edge: 84px;
+  --s-head: 96px; --s-lead: 40px; --s-label: 32px; --s-cell: 38px; --s-num: 34px; --s-btn: 40px; --s-fig: 150px;
+}
+
+html, body { overflow-x: clip; }
+body { width: var(--frame-w); height: var(--frame-h); background: var(--color-paper); font-family: var(--font-body); color: var(--color-ink); }
+.frame { position: relative; width: var(--frame-w); height: var(--frame-h); padding: var(--safe-top) var(--edge) var(--safe-bottom); display: flex; flex-direction: column; justify-content: center; gap: 48px; overflow: hidden; background: var(--color-paper);
+  background-image: linear-gradient(var(--color-grid) 1px, transparent 1px), linear-gradient(90deg, var(--color-grid) 1px, transparent 1px), linear-gradient(var(--color-grid-2) 1px, transparent 1px), linear-gradient(90deg, var(--color-grid-2) 1px, transparent 1px);
+  background-size: 24px 24px, 24px 24px, 120px 120px, 120px 120px; background-position: 20px 20px; }
+.frame[hidden] { display: none; }
+.frame > * { flex-shrink: 0; }
+.mark { display: flex; align-items: center; gap: var(--space-md); font-size: var(--s-label); font-weight: 500; color: var(--color-ink-2); }
+.mark img { width: 56px; height: 56px; }
+.stage { font-family: var(--font-outlier); font-weight: 500; font-size: var(--s-num); color: var(--color-muted); }
+
+h2.head { font-family: var(--font-display); font-size: var(--s-head); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); line-height: 1.02; text-transform: uppercase; max-width: 15ch; color: var(--color-ink); overflow-wrap: break-word; min-width: 0; }
+.lede { font-size: var(--s-lead); line-height: 1.35; color: var(--color-ink-2); max-width: 30ch; }
+
+/* keylined figure with the inner second line */
+.fig { position: relative; border: var(--rule-hair) solid var(--color-rule); background: var(--color-paper-2); }
+.fig::after { content: ""; position: absolute; inset: 5px; border: var(--rule-hair) solid var(--color-rule-2); pointer-events: none; }
+.fig-head { display: flex; justify-content: space-between; align-items: baseline; padding: 22px 30px; border-bottom: var(--rule-heavy) solid var(--color-rule); font-size: var(--s-label); font-weight: 500; color: var(--color-ink); }
+.fig-head .ex { color: var(--color-muted); font-weight: 400; }
+
+/* register rows */
+.reg { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 20px; align-items: baseline; padding: 24px 30px; border-top: var(--rule-hair) solid var(--color-rule-2); font-size: var(--s-cell); font-weight: 500; color: var(--color-ink); }
+.reg:first-of-type { border-top: 0; }
+.reg .num { font-family: var(--font-outlier); font-size: var(--s-num); color: var(--color-muted); }
+.reg .v { display: block; font-size: 30px; font-weight: 400; color: var(--color-muted); margin-top: 4px; }
+.reg--3 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 150px; }
+.reg--3.head { font-size: 28px; color: var(--color-muted); padding-top: 18px; padding-bottom: 18px; }
+
+/* the routing slip */
+.slip-field { display: grid; grid-template-columns: 300px minmax(0, 1fr); padding: 22px 30px; border-top: var(--rule-hair) solid var(--color-rule-2); font-size: var(--s-cell); }
+.slip-field:first-of-type { border-top: 0; }
+.slip-field .k { font-size: 30px; font-weight: 500; color: var(--color-muted); }
+.slip-field .val { font-weight: 500; }
+.slip-field .num { font-family: var(--font-outlier); font-size: var(--s-num); }
+.void { display: inline-block; padding: 4px 16px; border: var(--rule-heavy) solid var(--color-ink); font-weight: 500; }
+.stamp { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 20px; align-items: baseline; padding: 20px 30px; border-top: var(--rule-hair) solid var(--color-rule-2); }
+.stamp:first-of-type { border-top: 0; }
+.stamp .time { font-family: var(--font-outlier); font-size: var(--s-num); font-weight: 500; color: var(--color-ink); }
+.stamp .what { font-size: var(--s-cell); font-weight: 500; }
+.stamp .who { display: block; font-size: 30px; font-weight: 400; color: var(--color-muted); margin-top: 2px; }
+.stamp--erp .what { display: inline-block; padding: 2px 14px; background: var(--color-ink); color: var(--color-accent-ink); }
+
+/* dimension string */
+.dimfig { padding: 36px 30px 40px; }
+.dim-value { font-family: var(--font-display); font-weight: 600; font-size: var(--s-fig); letter-spacing: var(--tracking-display); line-height: 1; text-align: center; color: var(--color-ink); margin-bottom: 28px; }
+.dim-wrap { position: relative; height: 70px; }
+.dim-wrap .ext { position: absolute; top: 0; width: var(--rule-hair); height: 70px; background: var(--color-rule); }
+.dim-wrap .ext--l { left: 0; } .dim-wrap .ext--r { right: 0; }
+.dim { position: absolute; left: 0; right: 0; top: 35px; height: var(--rule-hair); background: var(--color-rule); transform-origin: left center; }
+.dim::before, .dim::after { content: ""; position: absolute; top: calc(var(--tick) / -2); width: var(--rule-hair); height: var(--tick); background: var(--color-rule); transform: rotate(45deg); }
+.dim::before { left: 0; } .dim::after { right: 0; }
+.dim-ends { display: flex; justify-content: space-between; margin-top: 18px; font-size: 30px; color: var(--color-muted); }
+.dim-ends .num { font-family: var(--font-outlier); font-weight: 500; color: var(--color-ink); display: block; font-size: var(--s-num); }
+.dim-ends div:last-child { text-align: right; }
+
+.btn { align-self: flex-start; min-height: 108px; padding: 0 48px; display: inline-flex; align-items: center; border: var(--rule-hair) solid var(--color-rule); border-radius: 0; font-family: var(--font-body); font-size: var(--s-btn); font-weight: 500; background: transparent; color: var(--color-ink); }
+.btn--primary { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-accent-ink); }
+.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.small { font-size: 30px; color: var(--color-muted); }
+
+.anim { will-change: opacity, transform; }
+@media (prefers-reduced-motion: reduce) { .anim { opacity: 1 !important; transform: none !important; } }
+#story2 { gap: 36px; }
