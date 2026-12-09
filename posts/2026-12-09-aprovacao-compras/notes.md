@@ -9,3 +9,6 @@ Assinatura: a ficha de tramitação do pedido de compra recebendo cada aprovaç�
 Pedido 0418, valores, alçadas e horários marcados "exemplo" na tela. Sem cases inventados.
 Stories do dia em posts/stories/2026-12-09/ (mesmo html, cenas story1 e story2).
 Legenda: caption.txt.
+
+Publicado em 09/12/2026: Reel media id 17918142711286172 (URL raw aceita).
+Comentários: nenhum nos posts dos últimos 30 dias. DMs: leitura continua bloqueada no Windsor (sem permissão de mensagens do Instagram).

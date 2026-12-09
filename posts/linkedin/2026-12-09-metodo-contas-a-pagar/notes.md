@@ -9,3 +9,7 @@ Hallmark: tema Rim, colourway night (deal 1/3, seed deo-linkedin-todo-mapear-4ef
 Assinatura: as quatro etapas como um eixo de instrumento que atravessa todas as cenas, a etapa atual em laranja, as concluídas em tinta, as seguintes apagadas.
 Indicadores e conta marcados "exemplo". Sem cases inventados.
 Legenda: caption.txt.
+
+Publicado em 09/12/2026: urn:li:ugcPost:7536382874065887234 (video post, URL raw aceita).
+LinkedIn antes da publicação: 17 seguidores; post de 07/12 com 47 impressões, 3 reações, 1 comentário, 19 cliques. O carrossel de conciliação bancária não aparece entre os posts da página.
+Próxima quarta (16/12): carrossel em PDF, linha de serviço diferente (sugestão: automação de relatório de vendas ou BPM/Lecom).
