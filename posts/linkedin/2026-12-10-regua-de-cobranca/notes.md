@@ -11,3 +11,5 @@ Assinatura: a régua de cobrança como ficha de especificação pautada, código
 Régua, horários e conta marcados "exemplo". Sem cases inventados, sem Lecom, sem IA.
 Legenda: caption.txt.
 Próximos: 14/12 (segunda) vídeo de RH (admissão ou ponto e horas extras); 16/12 carrossel de CSC e fluxos de aprovação; 17/12 vídeo de dados/dashboards.
+
+Publicado em 10/12/2026: urn:li:ugcPost:7536744003032129536 (document post, URL raw aceita).

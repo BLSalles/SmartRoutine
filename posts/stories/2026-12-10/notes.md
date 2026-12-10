@@ -9,3 +9,5 @@ Assinatura: o checklist de admissão como etiqueta, cada documento recebido cari
 - story_02: "Admissão sem cobrança manual de documentos": 1 Mapear, 2 Padronizar, 3 Automatizar, 4 Medir. CTA "Fale conosco pelo direct."
 HTML: html/ (cenas story1, story2).
 Comentários: nenhum nos últimos 30 dias. DMs: leitura continua bloqueada no Windsor (sem permissão de mensagens do Instagram).
+
+Publicado em 10/12/2026: story_01 17901167508654660; story_02 18084689012733011.
