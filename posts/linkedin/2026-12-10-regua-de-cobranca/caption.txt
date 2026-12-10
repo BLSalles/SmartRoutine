@@ -1,0 +1,16 @@
+Quando a cobrança depende da memória de alguém, um analista cobra no terceiro dia e outro, no décimo quinto. Às vezes, quem já pagou também recebe a mensagem.
+
+A régua de cobrança define o que acontece em cada dia do ciclo do título. Para automatizá-la, trabalhamos em quatro etapas:
+
+1. Mapear: onde estão os títulos em aberto, como chega a baixa (retorno CNAB ou extrato OFX), quem cobra, por qual canal e quais exceções existem.
+2. Padronizar: régua com etapa, ação e responsável, mensagens aprovadas e regra de exceção para título em disputa ou com acordo.
+3. Automatizar: o robô lê os títulos no ERP, confere as baixas, envia a mensagem da etapa e registra o envio no histórico do cliente. As exceções seguem para o financeiro, com o motivo.
+4. Medir: inadimplência, prazo médio de recebimento e recuperação por etapa, em um dashboard que se atualiza sozinho.
+
+O ganho é tempo e controle: 40 títulos por dia a 3 minutos cada somam 44 horas por mês de uma pessoa do financeiro (exemplo), que passam a ser dedicadas às negociações.
+
+Para aplicar hoje: escreva a sua régua atual em uma tabela com dia, ação e responsável. Onde o responsável ficar em branco, está o primeiro gargalo.
+
+Deseja um diagnóstico gratuito? Envie uma mensagem para a página ou fale conosco pelo WhatsApp: https://wa.me/5511956996426. Preço sob consulta, após o diagnóstico.
+
+#automacao #contasareceber #financeiro #gestaodeprocessos #pme

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080">
+<title>Admissão sem pendência</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+
+<section class="frame" id="story1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h1>Quantos documentos ainda faltam na próxima admissão?</h1>
+  <div class="label">
+    <div class="label-head"><b>Checklist de admissão</b><span class="tag">exemplo</span></div>
+    <div class="doc"><span class="name">Documento de identidade e CPF</span><span class="stamp mono">recebido 09:14</span></div>
+    <div class="doc"><span class="name">Carteira de Trabalho Digital</span><span class="stamp mono">recebido 09:16</span></div>
+    <div class="doc"><span class="name">Comprovante de residência</span><span class="stamp wait mono">pendente</span></div>
+    <div class="doc"><span class="name">Exame admissional (ASO)</span><span class="stamp wait mono">pendente</span></div>
+    <div class="doc"><span class="name">Dados bancários</span><span class="stamp mono">recebido 10:02</span></div>
+  </div>
+  <p class="cta push">Responda este story.</p>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2>Admissão sem cobrança manual de documentos</h2>
+  <div class="bands">
+    <div class="band b1"><span class="num">1</span><div><b>Mapear</b><span>Quem solicita cada documento e em que ordem.</span></div></div>
+    <div class="band b2"><span class="num">2</span><div><b>Padronizar</b><span>Um checklist por cargo, com prazo definido.</span></div></div>
+    <div class="band b3"><span class="num">3</span><div><b>Automatizar</b><span>Link único para o candidato e lembrete do que falta.</span></div></div>
+    <div class="band b4"><span class="num">4</span><div><b>Medir</b><span>Dias até a admissão completa, por cargo.</span></div></div>
+  </div>
+  <p class="lede">O RH deixa de cobrar documentos por mensagem e conclui a admissão sem pendências.</p>
+  <p class="cta push">Fale conosco pelo direct.</p>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-10",
+  "format": "linkedin document carousel",
+  "shape": "social sequence",
+  "theme": "terrazzo",
+  "axes": "light/geometric-sans/warm",
+  "hero": "service and process set large over the collection schedule spec sheet",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "signature": "régua de cobrança as a ruled spec sheet, day codes in mono, the running step in rust",
+  "prompt": "Carrossel LinkedIn régua de cobrança automática no contas a receber",
+  "post": "posts/linkedin/2026-12-10-regua-de-cobranca",
+  "mode": "build"
+ },
+ {
   "date": "2026-12-09",
   "format": "linkedin video 1080x1350",
   "shape": "social sequence",

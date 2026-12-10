@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080">
+<title>Régua de cobrança automática</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+
+<section class="frame" id="p1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">1/8</span>
+  <h1>Régua de cobrança automática</h1>
+  <p class="lede">Como mapeamos, padronizamos e automatizamos a cobrança do contas a receber.</p>
+  <div class="card push">
+    <div class="card-head"><span>Régua de cobrança</span><span class="tag">exemplo</span></div>
+    <table class="spec">
+      <tr><td class="code">D-3</td><td>Lembrete por e-mail, com o boleto</td></tr>
+      <tr><td class="code">D0</td><td>Aviso de vencimento</td></tr>
+      <tr class="now"><td class="code">D+3</td><td>Segundo aviso, com a segunda via</td></tr>
+      <tr><td class="code">D+10</td><td>Contato do analista financeiro</td></tr>
+      <tr><td class="code">D+30</td><td>Decisão da diretoria sobre o cliente</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="frame" id="p2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">2/8</span>
+  <h2>Quando a cobrança depende de memória</h2>
+  <ul class="points push">
+    <li><b>O prazo muda conforme quem cobra</b><span>Um analista cobra no terceiro dia; outro, apenas no décimo quinto.</span></li>
+    <li><b>Quem já pagou recebe cobrança</b><span>A mensagem sai antes de a baixa do retorno bancário ser lançada.</span></li>
+    <li><b>Não há registro do contato</b><span>Ninguém sabe quem foi cobrado, quando e por qual canal.</span></li>
+  </ul>
+</section>
+
+<section class="frame" id="p3" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">3/8</span>
+  <div class="head"><span class="n">1</span><h2>Mapear a cobrança como ela acontece</h2></div>
+  <ul class="points">
+    <li><span>Onde estão os títulos em aberto: ERP, planilha ou ambos.</span></li>
+    <li><span>Como chega a baixa: retorno bancário (CNAB) ou extrato OFX.</span></li>
+    <li><span>Quem cobra, por qual canal e em que dia.</span></li>
+    <li><span>Quais exceções existem: acordo, título em disputa, prorrogação.</span></li>
+  </ul>
+  <p class="deliver push"><b>Entregável:</b> o fluxo atual desenhado e a lista de gargalos e riscos.</p>
+</section>
+
+<section class="frame" id="p4" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">4/8</span>
+  <div class="head"><span class="n">2</span><h2>Padronizar a régua</h2></div>
+  <div class="card">
+    <div class="card-head"><span>Etapa, ação e responsável</span><span class="tag">exemplo</span></div>
+    <table class="spec">
+      <tr><td class="code">D-3</td><td>E-mail com o boleto</td><td class="who">Automático</td></tr>
+      <tr><td class="code">D0</td><td>Aviso de vencimento</td><td class="who">Automático</td></tr>
+      <tr><td class="code">D+3</td><td>Segunda via</td><td class="who">Automático</td></tr>
+      <tr><td class="code">D+10</td><td>Ligação e proposta de acordo</td><td class="who">Analista</td></tr>
+      <tr><td class="code">D+30</td><td>Bloqueio ou negociação</td><td class="who">Diretoria</td></tr>
+    </table>
+  </div>
+  <p class="deliver push"><b>Regra de exceção:</b> título em disputa ou com acordo registrado sai da régua. <b>Entregável:</b> régua documentada e mensagens aprovadas.</p>
+</section>
+
+<section class="frame" id="p5" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">5/8</span>
+  <div class="head"><span class="n">3</span><h2>Automatizar a execução diária</h2></div>
+  <ol class="run">
+    <li><span class="code">07:00</span><span>O robô lê os títulos em aberto no ERP.</span></li>
+    <li><span class="code">07:05</span><span>Confere as baixas do retorno bancário, para não cobrar quem já pagou.</span></li>
+    <li><span class="code">07:10</span><span>Envia a mensagem da etapa, com o boleto ou a segunda via.</span></li>
+    <li><span class="code">07:15</span><span>Registra o envio no histórico do cliente.</span></li>
+    <li class="exc"><span class="code">fila</span><span>Exceções seguem para o financeiro, com o motivo, e tudo fica em log.</span></li>
+  </ol>
+  <p class="note push">Horários de exemplo.</p>
+</section>
+
+<section class="frame ink" id="p6" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">6/8</span>
+  <h2>O tempo que a régua devolve à equipe</h2>
+  <span class="fig push">44 h</span>
+  <p class="lede">por mês de uma pessoa do financeiro, que passa a tratar as exceções e as negociações.</p>
+  <ul class="sum">
+    <li><span>40 títulos por dia × 3 min</span><span class="code">2 h por dia</span></li>
+    <li><span>2 h × 22 dias úteis</span><span class="code">44 h no mês</span></li>
+  </ul>
+  <p class="note">Exemplo. Faça a conta com o volume da sua empresa.</p>
+</section>
+
+<section class="frame" id="p7" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">7/8</span>
+  <div class="head"><span class="n">4</span><h2>Medir toda segunda-feira</h2></div>
+  <div class="kpis">
+    <div class="card"><b>Inadimplência acima de 30 dias</b><span>Vencido há mais de 30 dias dividido pela carteira total.</span></div>
+    <div class="card"><b>Prazo médio de recebimento</b><span>Dias entre a venda e a baixa, ponderados pelo valor.</span></div>
+    <div class="card"><b>Recuperação por etapa</b><span>Quanto foi pago depois de cada mensagem da régua.</span></div>
+    <div class="card"><b>Títulos em exceção</b><span>Quantos saíram da régua e por qual motivo.</span></div>
+  </div>
+  <p class="lede push">O dashboard é atualizado sozinho, a partir do log da régua e das baixas.</p>
+</section>
+
+<section class="frame ink" id="p8" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="pager">8/8</span>
+  <h2>A sua cobrança segue uma régua única?</h2>
+  <p class="lede">Fazemos um diagnóstico gratuito do seu contas a receber. Preço sob consulta, após o diagnóstico.</p>
+  <span class="btn push">Envie uma mensagem para a página</span>
+  <p class="contact">WhatsApp (11) 95699-6426</p>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

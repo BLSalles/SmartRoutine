@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-10",
+  "format": "instagram stories 1080x1920",
+  "shape": "social sequence",
+  "theme": "dose",
+  "axes": "light/grotesk-sans/chromatic-green",
+  "hero": "question set large over the admission checklist label",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "signature": "admission checklist as a pharmacy-style label, received documents stamped green with the time, pending in grey",
+  "prompt": "Stories admissão de colaboradores no RH",
+  "post": "posts/stories/2026-12-10",
+  "mode": "build"
+ },
+ {
   "date": "2026-12-09",
   "format": "reel+stories",
   "shape": "social sequence",
