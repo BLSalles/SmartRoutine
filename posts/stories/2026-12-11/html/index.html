@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080">
+<title>Régua de cobrança</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+
+<section class="frame" id="story1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h1>Em que dia o cliente em atraso recebe a primeira cobrança?</h1>
+  <div class="card">
+    <div class="card-head"><span>Régua de cobrança</span><span class="tag">exemplo</span></div>
+    <ol class="regua">
+      <li><span class="code">D-3</span><span>Lembrete do vencimento, com o boleto</span></li>
+      <li><span class="code">D0</span><span>Aviso no dia do vencimento</span></li>
+      <li class="hot"><span class="code">D+3</span><span><b>Primeira cobrança</b>, só para quem não pagou</span></li>
+      <li><span class="code">D+10</span><span>Contato do analista</span></li>
+      <li><span class="code">D+30</span><span>Proposta de negociação</span></li>
+    </ol>
+  </div>
+  <p class="lede">Sem uma régua única, cada cliente é cobrado de forma diferente.</p>
+  <p class="cta">Responda este story.</p>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2>Cobrança no dia certo, para o cliente certo</h2>
+  <ol class="steps">
+    <li><span class="n">1</span><div><b>Mapear</b><span>Como a cobrança é feita hoje e por quem.</span></div></li>
+    <li><span class="n">2</span><div><b>Padronizar</b><span>Uma régua única, com dias, canais e mensagens.</span></div></li>
+    <li><span class="n">3</span><div><b>Automatizar</b><span>A baixa do banco é conferida antes de cada envio.</span></div></li>
+    <li><span class="n">4</span><div><b>Medir</b><span>Inadimplência e prazo médio de recebimento.</span></div></li>
+  </ol>
+  <p class="gain">O financeiro deixa de cobrar à mão, e quem já pagou não recebe cobrança.</p>
+  <p class="cta">Fale conosco pelo direct.</p>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>
