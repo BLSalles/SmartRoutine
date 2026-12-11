@@ -1,0 +1,70 @@
+/* Hallmark · v2.0.0 · shape: social sequence (1 story, vídeo 6 cenas) · genre: modern-minimal · theme: Ink (manual pick) · hero: question set large over ruled list · nav: wordmark with real logo · footer: none · imagery: none, the ruled list is the material · signature: o fluxo de atendimento do CSC como lista pautada, com a aprovação no Lecom integrada ao ERP */
+/* Hallmark · pre-emit critique: text reviewed for formal tone and grammar; no mention of IA; the time account is marked as an example; safe areas respected (top 270, bottom 370); Lecom only as approval flow integrated with ERP, per context */
+@import url("./tokens.css");
+@import url("./base.css");
+
+:root {
+  --frame-w: 1080px; --frame-h: 1920px; --safe-top: 270px; --safe-bottom: 370px; --edge: 88px;
+  --s-head: 84px; --s-lead: 38px; --s-label: 30px; --s-tag: 28px; --s-cell: 38px; --s-btn: 38px; --s-num: 34px; --s-ex: 26px;
+}
+
+html, body { overflow-x: clip; }
+body { width: var(--frame-w); height: var(--frame-h); background: var(--color-paper); font-family: var(--font-body); color: var(--color-ink); }
+.frame { position: relative; width: var(--frame-w); height: var(--frame-h); padding: var(--safe-top) var(--edge) var(--safe-bottom); display: flex; flex-direction: column; justify-content: center; gap: 24px; overflow: hidden; background: var(--color-paper); }
+.frame[hidden] { display: none; }
+.frame > * { flex-shrink: 0; }
+
+.markrow { display: flex; justify-content: space-between; align-items: center; }
+.mark { display: flex; align-items: center; gap: 16px; font-size: var(--s-label); font-weight: 500; color: var(--color-ink-2); }
+.mark-square { width: 40px; height: 40px; background: var(--color-ink); border-radius: 8px; }
+.logo-img { width: 54px; height: 44px; object-fit: contain; }
+.scene-label { font-size: var(--s-label); color: var(--color-muted); margin: 0; }
+.lede--big { font-size: 44px; }
+.gain--big { font-size: 44px; }
+.process-label { font-size: var(--s-label); font-weight: 400; color: var(--color-muted); }
+
+h2.head { font-family: var(--font-display); font-size: var(--s-head); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); line-height: 1.15; max-width: 15ch; color: var(--color-ink); overflow-wrap: break-word; min-width: 0; margin: 0; }
+.lede { font-size: var(--s-lead); line-height: 1.4; color: var(--color-ink-2); margin: 0; }
+
+.steps { display: flex; align-items: center; gap: 12px; list-style: none; margin: 0; padding: 0; }
+.steps li { font-size: var(--s-tag); font-weight: 500; color: var(--color-ink); white-space: nowrap; }
+.steps .arr { color: var(--color-muted); font-weight: 400; }
+.steps .tag--in { background: var(--color-accent-soft); color: var(--color-accent-soft-ink); border-radius: var(--radius-pill); padding: 8px 18px; }
+
+.ruled { border-top: 2px solid var(--color-ink); }
+.ruled-head { display: flex; justify-content: space-between; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--color-ink); font-size: var(--s-tag); color: var(--color-muted); }
+.tag { display: inline-flex; padding: 6px 16px; border-radius: var(--radius-pill); font-size: var(--s-tag); font-weight: 500; background: var(--color-paper-3); color: var(--color-muted); }
+.tag--in { background: var(--color-accent-soft); color: var(--color-accent-soft-ink); }
+.tag--out { background: transparent; box-shadow: inset 0 0 0 1px var(--color-rule); color: var(--color-muted); }
+.row { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 20px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--color-rule); font-size: var(--s-cell); font-weight: 500; color: var(--color-ink); }
+.row .num { font-family: var(--font-outlier); font-weight: 400; font-size: var(--s-num); font-variant-numeric: tabular-nums; color: var(--color-ink-2); }
+
+.gain { font-size: var(--s-lead); line-height: 1.4; color: var(--color-ink); margin: 0; }
+.gain strong { font-weight: 600; }
+.example { font-family: var(--font-outlier); font-size: var(--s-ex); color: var(--color-ink-2); margin: 0; }
+
+.btn { align-self: flex-start; min-height: 96px; padding: 0 48px; display: inline-flex; align-items: center; border: 1px solid var(--color-rule); border-radius: 10px; font-family: var(--font-body); font-size: var(--s-btn); font-weight: 600; background: var(--color-paper-2); color: var(--color-ink); }
+.btn--primary { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-paper); }
+.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.diag { font-size: var(--s-tag); color: var(--color-muted); margin: 0; }
+
+.chart { border: 1px solid var(--color-rule); border-radius: 12px; background: var(--color-paper-2); padding: 28px 32px 24px; }
+.chart-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--color-rule); font-size: var(--s-tag); color: var(--color-muted); }
+.bars { display: flex; align-items: stretch; gap: 48px; height: 430px; padding-top: 28px; }
+.bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 12px; min-width: 0; }
+.bar-val { font-family: var(--font-outlier); font-size: 30px; color: var(--color-ink); }
+.bar { width: 100%; height: var(--h); background: var(--color-ink); border-radius: 6px 6px 0 0; }
+.bar--accent { background: var(--color-accent-soft-ink); }
+.bar-lab { font-size: 28px; color: var(--color-muted); white-space: nowrap; }
+.chart-note { font-family: var(--font-outlier); font-size: var(--s-ex); color: var(--color-ink-2); margin: 20px 0 0; line-height: 1.4; }
+
+/* Gráfico de ganhos Antes x Depois (v5) */
+.gain-rows { display: flex; flex-direction: column; gap: 28px; padding-top: 24px; }
+.gain-row-label { font-size: 28px; font-weight: 600; color: var(--color-ink); margin: 0 0 12px; }
+.gain-bar-line { display: grid; grid-template-columns: 96px 1fr 88px; align-items: center; gap: 14px; margin-bottom: 10px; }
+.gain-bar-line:last-child { margin-bottom: 0; }
+.gain-bar-lab { font-size: 26px; color: var(--color-muted); }
+.gain-bar { height: 30px; width: var(--w); border-radius: 4px; }
+.gain-bar--before { background: var(--color-ink); }
+.gain-bar--after { background: var(--color-accent-soft-ink); }
+.gain-bar-val { font-family: var(--font-outlier); font-size: 28px; color: var(--color-ink); }

@@ -1,0 +1,8 @@
+/* Hallmark · v2.0.0 · base: floor rules shared by every frame · theme: Ink (manual pick) */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { margin: 0; }
+:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}

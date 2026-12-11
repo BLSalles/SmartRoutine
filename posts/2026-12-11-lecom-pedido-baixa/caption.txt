@@ -1,0 +1,7 @@
+Do pedido à baixa, sem procurar a aprovação no e-mail.
+
+Em um fluxo de aprovação de solicitações internas, primeiro mapeamos quem pede, quem aprova e em qual ordem. Depois, padronizamos um critério único de aprovação e um responsável por etapa. Em seguida, automatizamos o fluxo na plataforma de BPM, integrada ao ERP: cada aprovação fica registrada com responsável, data e hora, até a baixa. Por fim, medimos o tempo de ciclo e o cumprimento do prazo. Os valores do vídeo são exemplos.
+
+Fale conosco pelo direct para um diagnóstico gratuito.
+
+#gestaodeprocessos #bpm #automacao #pme #reels
