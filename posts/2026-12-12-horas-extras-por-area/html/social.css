@@ -1,0 +1,95 @@
+/* Hallmark · shape: social sequence (carrossel 7 slides 4:5 + 2 stories 9:16) · genre: modern-minimal · theme: Wayfind (deal 1/3, seed carrossel-horas-extras-acompanhadas-b06e·34d410c3·2026-12-12·r0) · job: hire · draw: none (social format, no page draw)
+ * hero: the hook set large over a board of hours by area · nav: wordmark only · footer: none · imagery: none, the board and the route built in HTML · signature: an overtime board by area, amber figures on ink, read like a departure board on Monday morning · wayfind: platform
+ * axes: light/mono/cool · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, the hours on the board are illustrative, so every board and the arithmetic carry "exemplo" on screen */
+/* waive 46a: all figures are labelled "exemplo" on screen; no client, case or result is claimed */
+/* waive 64: mono is the material in Wayfind */
+@import url("./tokens.css");
+@import url("./base.css");
+
+@font-face { font-family: "Chivo Mono"; font-weight: 400; src: url("fonts/chivo-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Chivo Mono"; font-weight: 500; src: url("fonts/chivo-mono-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Chivo Mono"; font-weight: 800; src: url("fonts/chivo-mono-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "Chivo Mono"; font-weight: 400; src: url("fonts/chivo-mono-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-024F, U+1E00-1EFF; }
+@font-face { font-family: "Chivo Mono"; font-weight: 500; src: url("fonts/chivo-mono-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-024F, U+1E00-1EFF; }
+@font-face { font-family: "Chivo Mono"; font-weight: 800; src: url("fonts/chivo-mono-latin-ext-800-normal.woff2") format("woff2"); unicode-range: U+0100-024F, U+1E00-1EFF; }
+
+:root {
+  --frame-w: 1080px; --frame-h: 1350px; --pad-top: 150px; --pad-bottom: 96px; --edge: 80px;
+  --s-display: 76px; --s-head: 60px; --s-lead: 32px; --s-label: 26px; --s-row: 30px; --s-fig: 52px; --s-big: 120px;
+}
+body.story { --frame-h: 1920px; --pad-top: 420px; --pad-bottom: 400px; --s-display: 78px; --s-head: 66px; --s-lead: 36px; }
+
+html, body { overflow-x: clip; }
+body { width: var(--frame-w); height: var(--frame-h); margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-variant-numeric: tabular-nums; }
+.frame { position: relative; box-sizing: border-box; width: var(--frame-w); height: var(--frame-h); padding: var(--pad-top) var(--edge) var(--pad-bottom); display: flex; flex-direction: column; justify-content: center; gap: 40px; }
+.frame[hidden] { display: none; }
+.mark { position: absolute; top: 56px; left: var(--edge); right: var(--edge); display: flex; align-items: center; gap: 16px; font-size: var(--s-label); font-weight: 800; color: var(--color-ink); padding-bottom: 20px; border-bottom: var(--rule-bar) solid var(--color-ink); }
+body.story .mark { top: 280px; }
+.mark img { width: 48px; height: 48px; }
+.mark .page { margin-left: auto; font-weight: 500; color: var(--color-muted); }
+
+h1, h2 { margin: 0; font-weight: 800; letter-spacing: var(--tracking-display); line-height: 1.02; overflow-wrap: break-word; min-width: 0; }
+h1 { font-size: var(--s-display); }
+h2 { font-size: var(--s-head); }
+p { margin: 0; }
+.lede { font-size: var(--s-lead); line-height: 1.4; color: var(--color-ink-2); }
+.note { font-size: var(--s-label); font-weight: 500; color: var(--color-muted); }
+
+/* board: hours by area, amber figures on ink */
+.board { border: var(--rule-bar) solid var(--color-ink); background: var(--color-ink); color: var(--color-paper); }
+.board table { width: 100%; border-collapse: collapse; font-size: var(--s-row); }
+.board th { text-align: left; font-weight: 500; font-size: var(--s-label); color: var(--color-paper-2); padding: 18px 24px; border-bottom: var(--rule-bar) solid var(--color-paper); }
+.board td { padding: 18px 24px; border-bottom: var(--rule-hair) solid var(--color-ink-rule); font-weight: 500; }
+.board tr:last-child td { border-bottom: 0; }
+.board .num { text-align: right; }
+.board td.fig { font-weight: 800; color: var(--color-accent-2); font-size: var(--s-fig); line-height: 1; }
+.board tr.late td { background: var(--color-accent-2); color: var(--color-ink); }
+.board tr.late td.fig { color: var(--color-ink); }
+.board .cap { display: flex; justify-content: space-between; padding: 14px 24px; font-size: var(--s-label); color: var(--color-paper-2); border-top: var(--rule-bar) solid var(--color-paper); }
+.board .cap .live { color: var(--color-paper); }
+
+/* route: steps joined by a rule */
+.route { display: grid; gap: 0; }
+.stop { display: grid; grid-template-columns: 88px minmax(0, 1fr); align-items: center; gap: 28px; padding: 22px 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.stop .n { display: grid; place-items: center; width: 88px; height: 88px; border: var(--rule-bar) solid var(--color-ink); font-size: 40px; font-weight: 800; background: var(--color-paper-3); }
+.stop .w { font-size: var(--s-row); line-height: 1.3; }
+.stop .w b { font-weight: 800; }
+.stop.end .n { background: var(--color-ink); color: var(--color-accent-2); }
+
+/* two lists side by side */
+.cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
+.col { border: var(--rule-bar) solid var(--color-ink); }
+.col h3 { margin: 0; max-width: none; padding: 16px 24px; font-size: 34px; font-weight: 800; background: var(--color-ink); color: var(--color-paper); }
+.col ul { margin: 0; padding: 10px 24px 14px; list-style: none; }
+.col li { font-size: 28px; line-height: 1.35; padding: 10px 0; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.col li:last-child { border-bottom: 0; }
+
+/* run log */
+.log { border: var(--rule-bar) solid var(--color-ink); background: var(--color-paper-3); }
+.log .head { display: flex; justify-content: space-between; padding: 16px 24px; font-size: var(--s-label); font-weight: 500; border-bottom: var(--rule-bar) solid var(--color-ink); }
+.log .row { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 20px; padding: 18px 24px; font-size: var(--s-row); line-height: 1.3; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.log .row:last-child { border-bottom: 0; }
+.log .t { color: var(--color-accent); font-weight: 500; }
+.log .row.alert { background: var(--color-ink); color: var(--color-paper); }
+.log .row.alert .t { color: var(--color-accent-2); }
+
+/* a figure as a sign */
+.sign { border: var(--rule-bar) solid var(--color-ink); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.sign > div { padding: 28px 28px 24px; }
+.sign > div + div { border-left: var(--rule-bar) solid var(--color-ink); background: var(--color-ink); color: var(--color-paper); }
+.sign .big { font-size: var(--s-big); font-weight: 800; line-height: 1; letter-spacing: var(--tracking-display); }
+.sign > div + div .big { color: var(--color-accent-2); }
+.sign .unit { font-size: var(--s-lead); font-weight: 500; }
+.sign .when { font-size: var(--s-label); font-weight: 500; margin-top: 12px; }
+.formula { font-size: var(--s-row); font-weight: 500; }
+
+.btn { align-self: flex-start; display: inline-flex; align-items: center; padding: 26px 40px; border: var(--rule-bar) solid var(--color-accent); background: var(--color-accent); color: var(--color-accent-ink); font: 800 40px/1 var(--font-body); }
+.btn--ghost { background: transparent; color: var(--color-ink); border-color: var(--color-ink); }
+.btn:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 4px; }
+
+.cells { display: grid; grid-template-columns: minmax(0, 1fr); }
+.cells span { padding: 26px 28px; border: var(--rule-bar) solid var(--color-ink); margin-top: -2px; font-size: 34px; font-weight: 500; }
+.cells span.on { background: var(--color-ink); color: var(--color-paper); }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }

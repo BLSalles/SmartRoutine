@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-12",
+  "format": "carousel+stories",
+  "shape": "social sequence",
+  "theme": "wayfind",
+  "axes": "light/mono/cool",
+  "hero": "hook set large over a board",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "signature": "overtime board by area, amber figures on ink, read like a departure board on Monday",
+  "prompt": "Carrossel horas extras acompanhadas por área antes do fechamento da folha no RH",
+  "post": "posts/2026-12-12-horas-extras-por-area",
+  "mode": "build"
+ },
+ {
   "date": "2026-12-11",
   "format": "stories",
   "shape": "social sequence",

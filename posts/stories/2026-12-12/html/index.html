@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, stories de 12/12</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body class="story">
+
+<section class="frame" id="story1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h1>Horas extras descobertas apenas no fechamento da folha?</h1>
+  <p class="lede">Na nova publicação, mostramos como acompanhá-las por área, semana a semana.</p>
+  <div class="board">
+    <table>
+      <tr><th>Área</th><th class="num">Horas extras na semana</th></tr>
+      <tr class="late"><td>Expedição</td><td class="num fig">12 h</td></tr>
+      <tr><td>Atendimento</td><td class="num fig">6 h</td></tr>
+    </table>
+    <div class="cap"><span class="live">Atualizado segunda, 8h</span><span>exemplo</span></div>
+  </div>
+  <button class="btn btn--ghost">Veja a publicação no perfil</button>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2>Em sua empresa, quando as horas extras são conferidas?</h2>
+  <div class="cells">
+    <span>Toda semana, por área</span>
+    <span>Somente no fechamento da folha</span>
+    <span>Não há acompanhamento</span>
+  </div>
+  <p class="lede">Responda este story. Indicamos o que mapear primeiro, sem compromisso.</p>
+  <button class="btn">Responda este story</button>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

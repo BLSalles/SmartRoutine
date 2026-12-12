@@ -1,0 +1,11 @@
+Em muitas empresas, a hora extra só aparece quando a folha já está em cálculo. Nesse momento, ela já virou custo.
+
+O caminho típico é conhecido: no fim do mês, alguém exporta as marcações do sistema de ponto, consolida as planilhas de cada área à mão e confere tudo com a folha em andamento. O gestor descobre o excesso quando não há mais o que ajustar.
+
+Em um projeto de apuração de horas extras, primeiro mapeamos de onde vêm as marcações, as regras de jornada e de banco de horas e quem autoriza a hora extra. Depois, padronizamos: hora extra somente com autorização prévia registrada, uma regra única de cálculo e o centro de custo definido para cada colaborador. Em seguida, o robô importa as marcações todos os dias, aplica a regra, cruza as horas com as autorizações e avisa o gestor das exceções, com registro em log. Por fim, um painel mostra as horas extras por área toda segunda-feira, com o mesmo número para RH, gestores e diretoria.
+
+Na conta de exemplo, 12 h por semana em uma área somam 48 h no mês. Vistas na primeira semana, permitem ajustar a escala antes do fechamento.
+
+Comente DASH ou fale conosco pelo direct para um diagnóstico gratuito. Preço sob consulta, após o diagnóstico.
+
+#recursoshumanos #departamentopessoal #analisededados #dashboard #gestaodeprocessos #automacao #pme
