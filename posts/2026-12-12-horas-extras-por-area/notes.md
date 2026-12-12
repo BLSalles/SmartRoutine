@@ -12,3 +12,6 @@
 
 ## Legenda
 Veja caption.txt.
+
+## Publicação
+- Carrossel publicado em 12/12/2026, media id 18148835197612294.
