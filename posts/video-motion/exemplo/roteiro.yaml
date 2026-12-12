@@ -1,0 +1,33 @@
+name: compras-metodo
+duration: 15
+fps: 30
+bpm: 120
+cover: 14.5
+
+scenes:
+  - {id: gancho,       start: 0,  end: 3}
+  - {id: mapear,       start: 3,  end: 6}
+  - {id: padronizar,   start: 6,  end: 9}
+  - {id: automatizar,  start: 9,  end: 12}
+  - {id: cta,          start: 12, end: 15}
+
+events:
+  gancho_chips: [1.0, 1.5, 2.0]
+  mapear_lines: [4.0, 4.25, 4.5, 4.75, 5.0, 5.25, 5.5]
+  padrao_cards: [7.0, 7.5, 8.0, 8.5]
+  carimbos: [10.0, 10.625, 11.25]
+  trilha: 11.625
+  logo_in: 12.25
+  pill_in: 13.25
+
+words:
+  - {text: "Quem aprovou esta compra?", at: 0.25}
+  - {text: "Mapear", at: 3.0}
+  - {text: "Padronizar", at: 6.0}
+  - {text: "Automatizar", at: 9.0}
+  - {text: "Comente CSC", at: 13.25}
+
+data:
+  aviso: "Exemplo ilustrativo"
+
+numeros_ok: []

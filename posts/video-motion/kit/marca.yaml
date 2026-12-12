@@ -1,0 +1,59 @@
+nombre: SmartRoutine
+slug: smartroutine
+sitio: instagram.com/smartroutine_oficial
+idioma: pt-BR
+idiomas: [pt-BR]
+tagline:
+  pt-BR: "Mapear, padronizar e só depois automatizar."
+cta:
+  pt-BR: "Comente CSC"
+
+colores:
+  primario: "#22C3D6"
+  secundario: "#1E4FA8"
+  acento: "#22C3D6"
+  tinta: "#012352"
+  fondo_oscuro: "#0D3970"
+  fondo_oscuro_2: "#062F61"
+  fondo_claro: "#EEF6FD"
+  fondo_claro_2: "#DCEBF8"
+  degradado: ["#22C3D6", "#1E4FA8"]
+
+fuentes:
+  titulos:
+    familia: Chakra Petch
+    tracking: -0.012em
+    archivos: {600: fonts/chakra-petch-latin-600-normal.woff2}
+  texto:
+    familia: IBM Plex Sans
+    archivos: {400: fonts/ibm-plex-sans-latin-400-normal.woff2, 500: fonts/ibm-plex-sans-latin-500-normal.woff2}
+  editorial:
+    familia: IBM Plex Mono
+    archivos: {500: fonts/ibm-plex-mono-latin-500-normal.woff2}
+
+logo:
+  icono: assets/icone.png
+  icono_escala: 1.5
+  separacion: 0.14
+  palabra:
+    texto: SmartRoutine
+    peso: 600
+    tracking: -0.012em
+    color_oscuro: "#EEF6FD"
+    color_claro: "#012352"
+
+reglas:
+  prohibidas: [Lecom, Senior, Fleury, Pardini, AFIP, Join4, Hermes Pardini]
+  permitir_guiones: false
+  permitir_emoji: false
+  aviso_encenado:
+    pt-BR: "Exemplo ilustrativo"
+  hechos_verificados:
+    - "A SmartRoutine faz automação de processos e análise de dados."
+    - "Método: mapear o processo, padronizar e organizar, só depois automatizar."
+    - "Também faz dashboards e sistemas sob medida."
+  cuidado:
+    - "Nenhum número inventado: valores de exemplo ficam marcados como exemplo na tela."
+    - "Não falar de IA, não mostrar Lecom nem nomes de clientes."
+    - "CTA de comentário usa a palavra CSC."
+    - "Variar as áreas: RH, financeiro, contas a receber, cobrança, compras."
