@@ -9,3 +9,4 @@
 - Revisão: folha de contato e 5 quadros cheios; corrigidos "Acima de 60" para "Acima de 60 dias" e "Exceção ao financeiro" para "Exceção para o financeiro" (1 rodada).
 - CTA: Comente ROBÔ ou direct.
 - Legenda: caption.txt.
+- Publicado em 13/12/2026 (URL raw aceita): media id 18020063855992353.
