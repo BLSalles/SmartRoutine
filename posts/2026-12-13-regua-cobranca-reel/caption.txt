@@ -1,0 +1,7 @@
+Quanto do seu contas a receber já venceu e ainda não foi cobrado? Quando a cobrança depende de quem se lembra, o atraso aparece apenas no fechamento.
+
+Em um projeto de cobrança, primeiro mapeamos quem cobra, quando e por qual canal. Depois, padronizamos uma régua única. Em seguida, o robô envia os lembretes, confere a baixa antes de cada envio e registra tudo em log. Por fim, um painel mostra o atraso por faixa toda segunda-feira. A régua e o painel do vídeo são exemplos.
+
+Comente ROBÔ ou fale conosco pelo direct para um diagnóstico gratuito.
+
+#cobranca #contasareceber #automacao #financeiro #gestaodeprocessos #pme #reels

@@ -1,5 +1,15 @@
 [
  {
+  "theme": "cobalt",
+  "shape": "social sequence (2 stories 9:16)",
+  "format": "stories",
+  "signature": "aging do contas a receber como livro-razão com medidores de células",
+  "prompt": "Stories cobrança: quanto já venceu",
+  "post": "posts/stories/2026-12-13",
+  "mode": "build",
+  "date": "2026-12-13"
+ },
+ {
   "date": "2026-12-12",
   "format": "carousel+stories",
   "shape": "social sequence",
