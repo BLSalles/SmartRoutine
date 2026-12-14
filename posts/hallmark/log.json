@@ -1,5 +1,24 @@
 [
  {
+  "theme": "furrow",
+  "shape": "social sequence",
+  "format": "carrossel 4:5 + stories",
+  "signature": "extrato de comissão de um vendedor como registro pautado",
+  "prompt": "apuração de comissões de vendedores",
+  "sections": [
+   "capa",
+   "hoje",
+   "mapear-padronizar",
+   "robô",
+   "painel",
+   "ganho",
+   "cta"
+  ],
+  "imagery": "none",
+  "date": "2026-12-14",
+  "mode": "build"
+ },
+ {
   "theme": "cobalt",
   "shape": "social sequence (2 stories 9:16)",
   "format": "stories",

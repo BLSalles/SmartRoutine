@@ -1,0 +1,11 @@
+No fechamento do mês, quanto tempo o financeiro gasta conferindo a comissão de cada vendedor?
+
+Em muitas empresas, alguém exporta o faturamento e as baixas do ERP, cruza os dados em planilha, vendedor por vendedor, e ajusta devoluções e cancelamentos caso a caso. Quando um vendedor contesta o valor, a conferência recomeça do zero.
+
+Em um projeto de apuração de comissões, primeiro mapeamos de onde vêm pedidos, notas e baixas, quais regras estão em uso e quem aprova o pagamento. Depois, padronizamos: uma base única de cálculo (valor faturado ou valor recebido), uma regra escrita para devoluções e cancelamentos e uma tabela de percentuais com data de vigência. Em seguida, o robô importa os dados no primeiro dia útil, aplica a tabela vigente, estorna o que foi devolvido, gera o extrato de cada vendedor e separa as notas sem vendedor para análise, com registro em log. Por fim, um painel mostra a comissão a pagar, as vendas ainda não recebidas e as contestações abertas.
+
+O ganho está no controle: cada valor do extrato aponta a nota e a baixa de origem, e a contestação é respondida sem refazer a planilha. Na conta de exemplo, 12 vendedores com 2 h de conferência cada somam 24 h por mês.
+
+Comente ROBÔ ou fale conosco pelo direct para um diagnóstico gratuito. Preço sob consulta, após o diagnóstico.
+
+#automacao #comercial #financeiro #gestaodeprocessos #analisededados #rpa #pme
