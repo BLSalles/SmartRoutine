@@ -36,3 +36,65 @@ Fonte: ficha em concorrentes.md. Regra: aprender o padrão, não copiar texto, a
 1. "Antes de automatizar o CSC, monte o catálogo de serviços" (carrossel ou Reel; etapa: Padronizar). O que é um catálogo, o que cada serviço precisa ter (nome, dados obrigatórios, responsável, aprovações, SLA) e o sinal de que ele está inchado (solicitações genéricas, retrabalho por dados incompletos). Benefício: menos devolução, previsibilidade de prazo. CTA: comente ROBÔ ou fale conosco pelo direct.
 2. "Do pedido à baixa: um fluxo de aprovação no Lecom" (Reel ou carrossel; etapa: Automatizar, sobre base padronizada). Fluxo de atendimento de solicitação interna: recebimento → triagem → aprovação no Lecom integrada ao ERP → execução → retorno com SLA acompanhado. Benefício: prazo e responsável visíveis, rastreabilidade. CTA: diagnóstico gratuito.
 3. "Quem é o dono de cada serviço no CSC? E o que medir?" (carrossel ou post do LinkedIn; etapa: Medir). Governança do catálogo e os indicadores do CSC: volume por serviço, devolução por dados incompletos, tempo total, cumprimento de SLA, reaberturas. Benefício: a gestão passa a agir sobre causas, não só sobre cada solicitação. CTA: fale conosco pelo direct.
+
+## 11/12/2026 — Pesquisa ampliada: IHT, Thisplay, ARLA, P4Pro, MAASLO, RPA Plus e Join4
+Fonte: fichas em concorrentes.md. Regra: aprender padrões de formato, tema e gancho; não copiar textos, artes, números, clientes, plataformas ou posicionamento de IA dos concorrentes.
+
+### Leitura do nicho
+- O Instagram do nicho é, em geral, pequeno e irregular. IHT, Thisplay e ARLA têm poucos seguidores e publicações concentradas ou esporádicas; MAASLO e RPA Plus têm histórico, mas pouca atividade recente na amostra; P4Pro e Join4 são mais estabelecidas, porém também apresentam engajamento visível modesto. Constância, clareza e distribuição são oportunidades reais para a SmartRoutine.
+- Formato bonito ou checklist, isoladamente, não prova desempenho. Os posts educacionais da IHT retornaram zero curtidas e zero comentários. O carrossel de checagens deve ser tratado como formato útil para salvar e explicar, não como garantia de alcance.
+- Os sinais visíveis mais fortes da amostra vieram de pessoas, eventos, instituição e caso setorial: ARLA teve 26 curtidas no evento/caso contra 3 a 5 nos posts recentes genéricos; P4Pro teve 36 curtidas no carrossel de evento contra 5 no educacional comparável; Join4 teve 68 curtidas em publicação social/institucional contra 15 em tema técnico. A amostra é pequena, mas sugere alternar conteúdo técnico com presença real, bastidores e aprendizados de campo.
+- A tese mais repetida pelas empresas mais maduras é processo antes da tecnologia: mapear, estruturar, padronizar, governar e medir. Isso valida o método da SmartRoutine — Mapear → Padronizar → Automatizar → Medir — e deve aparecer como assinatura, não como slogan genérico.
+- Processo nomeado vence “transformação digital” genérica. Conciliação bancária, contas a pagar, emissão de notas, admissão, folha, cobrança, fechamento e relatórios permitem que o gestor reconheça a própria rotina. Cada peça deve vender um serviço concreto aplicado a um processo e a uma área.
+- Dor quantificada chama atenção, mas exige cuidado. Concorrentes usam horas semanais, percentuais e resultados de clientes. A SmartRoutine só deve quantificar com uma conta marcada como exemplo ou com os dados informados pelo prospecto, sem prometer economia.
+- Segmento de cliente é um eixo editorial importante. Thisplay nomeia processos financeiros, fiscais e de RH; ARLA usa caso de educação; KG fala com construção/engenharia; MAASLO fez sequência para agronegócio. Para a SmartRoutine, contabilidade, RH, financeiro, clínicas, comércio e prestadores de serviços devem receber exemplos próprios, sem citar empresas reais como clientes.
+- CTAs observados: comentar uma dúvida ou palavra, salvar checklist, acessar link da bio, falar com especialista, agendar reunião e solicitar diagnóstico. Para a SmartRoutine, manter CTA formal e único por peça: direct ou diagnóstico gratuito pelo link da bio. Pergunta de comentário só quando houver uma resposta simples e útil para o gestor.
+
+### Formatos para adaptar
+1. **Checklist de prontidão** — carrossel salvável com 5 a 7 verificações antes de automatizar: entrada padronizada, regra de decisão, responsável, exceções, sistema de origem, indicador e critério de conclusão. Fechar com o método e CTA de diagnóstico.
+2. **Comparativo manual × fluxo controlado** — tabela ou duas colunas mostrando digitação, conferência, espera e retrabalho de um lado; captura, validação, aprovação, registro e alerta de exceção do outro. Valores apenas como exemplo.
+3. **Antes e depois do processo** — não mostrar apenas “antes lento/depois rápido”; mostrar mudança de etapas, responsáveis, prazos, controles e indicadores.
+4. **Sinais de alerta numerados** — três a cinco sinais observáveis em uma rotina específica, cada um com causa provável no processo e próximo passo de mapeamento.
+5. **Evento, bastidor e aprendizado real** — quando houver participação, estudo, reunião ou entrega real que possa ser mostrada sem expor cliente, transformar em carrossel curto: contexto, problema, aprendizado, aplicação para PMEs. Nunca inventar bastidor, cliente ou depoimento.
+6. **Reels narrado de fluxo** — um processo por vídeo, com desenho das etapas na tela e narração formal explicando entrada, regra, aprovação, exceção, registro e indicador. É o formato que diferencia a SmartRoutine de posts estáticos genéricos.
+7. **Story de diagnóstico rápido** — pergunta única sobre uma rotina, seguida de mini-tabela ou fluxo e CTA para direct. Um tema por dia, sem repetir o assunto do Reel ou do carrossel da semana.
+
+### O que evitar
+- Liderar por IA, agentes, hiperautomação ou nome de plataforma. Traduzir o valor para processo, controle, prazo, rastreabilidade, exceção e indicador.
+- Arte escura com aparência gerada, robôs decorativos, gradientes e imagens de banco genéricas. Manter design claro, logo real, tabelas e fluxos desenhados.
+- Números de concorrentes, percentuais sem fonte, “elimina erros”, economia garantida e cases que não sejam da SmartRoutine.
+- Bio e posts apenas institucionais. A bio deve manter dor, público, método/benefício e próximo passo; cada publicação deve ter processo, área e benefício identificáveis.
+- Publicar em rajada e depois desaparecer. A cadência definida — 1 story por dia e 2 Reels por semana — deve ser protegida; carrossel entra como peça de autoridade e salvamento, preferencialmente 1 por semana, sem sacrificar os Reels narrados.
+
+### Ideias concretas para as próximas semanas
+Observação de calendário: custo do erro manual já foi publicado em story em 11/12/2026; carrossel de checagens está agendado para 16/12/2026; CSC, fluxo de aprovação em plataforma de BPM e contabilidade já foram temas recentes. As ideias abaixo evitam repetir essas peças com outro título.
+
+#### Stories — rotação diária
+1. **Financeiro:** “A conciliação bancária da sua empresa fecha no mesmo dia?” Mostrar extrato → regra de conciliação → divergência → responsável → indicador de itens pendentes. CTA: “Fale conosco pelo direct para mapear esse fluxo.”
+2. **RH:** “A admissão começa com documentos completos?” Checklist de documentos, validação, assinatura, cadastro e alerta de pendência. CTA para diagnóstico.
+3. **Contabilidade:** “O fechamento depende de planilhas paralelas?” Mostrar calendário de fechamento, responsáveis, conferências e trilha de alterações.
+4. **Contas a receber:** “A cobrança segue uma régua única?” Linha do tempo de vencimento, lembrete, negociação, baixa e exceção para análise humana.
+5. **Fiscal:** “Uma nota rejeitada entra em fila de exceção?” Mostrar rejeição, causa, correção, reenvio e registro, sem prometer aprovação automática.
+6. **Dados:** “De onde vem cada número do painel?” Origem, regra de cálculo, atualização, validação contra o sistema e responsável pelo indicador.
+7. **PME/operação:** “Quem aprova quando o responsável está ausente?” Fluxo com alçada, substituto, prazo e escalonamento.
+
+#### Carrosséis — autoridade e salvamento
+1. **“Cinco sinais de que um processo está pronto para automatizar”** — volume repetitivo, entrada padronizada, regra clara, exceções conhecidas e indicador definido. Etapa: Mapear/Padronizar. CTA: salvar e solicitar diagnóstico.
+2. **“Antes e depois da conciliação bancária”** — antes: extrato, digitação, conferência manual e divergência sem dono; depois: importação, regra de conciliação, fila de divergências, baixa registrada e indicador de pendências. Valores somente como exemplo.
+3. **“Quanto custa o retrabalho no fechamento contábil?”** — conta transparente com horas, pessoas e correções, marcada como exemplo; mostrar como reduzir retrabalho por padronização de entradas e calendário de responsabilidades.
+4. **“Automatizar um processo desorganizado apenas acelera a desorganização”** — exemplo de admissão ou contas a pagar com regras diferentes por pessoa; solução em Mapear → Padronizar → Automatizar → Medir.
+5. **“O que um painel precisa mostrar para ser confiável”** — origem do dado, definição do indicador, data de atualização, validação e ação esperada quando o número foge da meta.
+6. **“Exceções não são falhas do fluxo; são parte do desenho”** — documento incompleto, valor fora da alçada, nota rejeitada e cliente inadimplente; cada exceção com responsável, prazo e registro.
+
+#### Reels narrados — um processo por vídeo
+1. **“Da admissão ao cadastro sem retrabalho” (RH)** — solicitação, documentos obrigatórios, validação, assinatura, cadastro, acessos e indicador de prazo. Gancho: “A admissão atrasa antes mesmo do primeiro dia?”
+2. **“Conciliação bancária em quatro etapas” (financeiro)** — importar, conciliar por regra, tratar divergências e fechar com trilha de auditoria. Gancho: “A divergência bancária tem responsável e prazo?”
+3. **“Fechamento contábil sem planilha paralela” (contabilidade)** — calendário, entradas padronizadas, conferências, aprovações e painel de pendências. Gancho: “O fechamento depende de quem montou a planilha?”
+4. **“Cobrança com régua, registro e exceção humana” (contas a receber)** — vencimento, comunicação, promessa de pagamento, baixa e escalonamento. Gancho: “Cada cliente recebe a cobrança de um jeito?”
+5. **“Nota rejeitada não deve voltar para a caixa de entrada” (fiscal)** — captura da rejeição, classificação da causa, correção, reenvio e indicador de reincidência.
+6. **“Um painel só é útil quando o número tem origem” (dados/PME)** — sistema de origem, regra, validação, atualização e decisão gerencial.
+
+### Prioridade sugerida
+- Semana 1: Reel de conciliação bancária + carrossel “Cinco sinais de que um processo está pronto para automatizar” + stories de RH, cobrança e origem do número.
+- Semana 2: Reel de admissão + carrossel “Antes e depois da conciliação bancária” + stories de fechamento, nota rejeitada e aprovação com substituto.
+- Semana 3: Reel de fechamento contábil + carrossel de exceções + stories alternando financeiro, RH e dados, sempre com processo nomeado e CTA formal único.

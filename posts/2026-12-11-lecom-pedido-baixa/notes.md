@@ -154,3 +154,54 @@ Ver caption.txt.
   ferramenta e sem logo de ferramenta.
 - Não citar a Join4 como cliente ou empregador, nem copiar texto ou arte
   deles.
+
+## Publicação em 11/12/2026 — NÃO publicada (aprovação recusada)
+- Tentativa de publicação do Reels v3 (`reel_bpm_pedido_baixa_v3.mp4` + `cover_v3.jpg`, legenda de caption.txt) no feed do @smartroutine_oficial na manhã de 11/12/2026: o cartão de aprovação do sistema foi recusado (approval_denied). Nada foi publicado; conferido no feed (o Reels "Do pedido à baixa" não consta entre as publicações). Sem nova tentativa, conforme instrução. Aguardando orientação do Bruno para republicar.
+
+## Versão v4 narrada em 11/12/2026 — produzida, NÃO publicada
+- A pedido do Bruno em 11/12/2026 ("coloca áudio no vídeo, falando e
+  explicando"), produzida a versão narrada a partir das cenas da v3 (design
+  claro Hallmark Ink aprovado, mesmos textos visuais e logo real), com as
+  cenas retemporizadas para acompanhar cada trecho da narração.
+- Arquivos: `reel_bpm_pedido_baixa_v4_narrado.mp4` — 1080x1920, 30 fps,
+  H.264 + AAC (48 kHz, estéreo), 64,7 s, 1.635.013 bytes. Capa:
+  `cover_v4.jpg` (cópia da `cover_v3.jpg`, quadro da cena 1). Sem música de
+  fundo; apenas narração.
+- Voz: mesma do Reels narrado de CSC de 10/12/2026
+  (`avocado_v2:vdc_3756_pt_br`), português. A voz sintética em português pode
+  soar imperfeita em alguns trechos.
+- Tempos das cenas na v4: 1 Gancho 0–9,4 s; 2 Mapear 9,4–18,2 s;
+  3 Padronizar 18,2–26,6 s; 4 Automatizar 26,6–39,5 s; 5 Medir
+  39,5–48,2 s; 6 Ganho 48,2–58,8 s; 7 CTA 58,8–64,7 s.
+- Roteiro de narração (formal, zero menção a IA, nenhuma plataforma
+  específica nomeada, exemplo marcado como exemplo):
+  1. "Do pedido à baixa, sem procurar a aprovação no e-mail. É assim que uma
+     solicitação interna deve circular na empresa."
+  2. "Primeiro, mapeamos o fluxo completo: quem faz o pedido, quem aprova e
+     em qual ordem cada etapa acontece."
+  3. "Depois, padronizamos o processo, com um critério único de aprovação e
+     um responsável definido para cada etapa."
+  4. "Então, automatizamos o fluxo na plataforma de BPM, integrada ao ERP.
+     Cada aprovação fica registrada com responsável, data e hora, até a
+     baixa final."
+  5. "Por fim, medimos o tempo de ciclo e o cumprimento do prazo em um
+     painel de indicadores que se atualiza sozinho."
+  6. "Em um exemplo, vinte solicitações por semana, com trinta minutos
+     economizados em cada uma, representam dez horas economizadas na
+     semana."
+  7. "Fale conosco pelo direct e solicite um diagnóstico gratuito para a
+     sua empresa."
+- Verificação: ffprobe confirma 1080x1920, 30 fps, H.264 + AAC, 64,7 s.
+  Quadros extraídos do MP4 final em t=4, 33 e 61 s conferidos visualmente:
+  cena certa no tempo certo (gancho, Automatizar e CTA), textos legíveis,
+  logo real visível, sem cortes ou sobreposições, conteúdo dentro da área
+  segura. Volume médio medido em cada uma das 7 cenas (entre -20,7 dB e
+  -24,9 dB), confirmando narração presente em todas. Legenda: a mesma de
+  caption.txt, sem alteração.
+- NÃO publicado. Aguardando orientação do Bruno.
+
+## Publicação 11/12/2026
+
+- Reels narrado v4 (reel_bpm_pedido_baixa_v4_narrado.mp4, capa cover_v4.jpg) publicado no feed do @smartroutine_oficial em 11/12/2026, a pedido do Bruno ("Coloca áudio no vídeo, falando e explicando sobre").
+- Media ID: 17876046561645403.
+- A tentativa agendada das 9h11 com a v3 muda não publicou: o cartão de aprovação foi recusado. A v4 narrada foi publicada a partir do chat principal após nova aprovação.

@@ -1,0 +1,9 @@
+Antes de automatizar um processo, faça estas checagens.
+
+Automatizar sem preparo apenas acelera a desorganização. Antes de colocar um robô para executar uma rotina, vale responder a seis perguntas: o processo se repete com frequência? Existe um responsável definido? O passo a passo está documentado? As regras são claras e estáveis? Os dados chegam padronizados? É possível medir o resultado?
+
+Se alguma resposta for negativa, o caminho não é desistir da automação. É começar pelo método: mapeamos o fluxo, padronizamos regras e dados, automatizamos as tarefas repetitivas e acompanhamos tempo, volume, erros e prazos.
+
+Fale conosco pelo direct para um diagnóstico gratuito.
+
+#automacao #gestaodeprocessos #rpa #pme

@@ -1,0 +1,9 @@
+Quantas horas o seu escritório perde digitando notas fiscais e conferindo extratos?
+
+Na rotina de um escritório de contabilidade, primeiro mapeamos o caminho completo dos documentos: recebimento, notas fiscais em XML, lançamento no sistema contábil, conciliação bancária e prazos das obrigações. Depois, padronizamos arquivos, classificações e o tratamento das exceções. Em seguida, automatizamos as tarefas repetitivas com RPA: o robô lê as notas, lança os dados e concilia o extrato, registrando cada divergência para a equipe analisar. Por fim, medimos documentos processados, divergências e prazos em um painel, cliente por cliente.
+
+Em um exemplo, duas horas por cliente, em quarenta clientes, somam oitenta horas no mês. Os valores do vídeo são exemplos.
+
+Fale conosco pelo direct para um diagnóstico gratuito.
+
+#contabilidade #automacao #rpa #gestaodeprocessos #pme #reels

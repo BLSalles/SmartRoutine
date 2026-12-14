@@ -1,0 +1,11 @@
+Bastidores: apresentando um projeto de automação de processos.
+
+A necessidade era clara: extrair dados de uma planilha, preencher um formulário e enviar por e-mail, tarefa repetitiva que consumia tempo da equipe todos os dias.
+
+A solução proposta simplifica e automatiza esse processo: uma interface simples para a entrada dos dados, o preenchimento automático do formulário a partir da planilha e o envio por e-mail sem digitação manual.
+
+Antes de automatizar, o processo precisa estar mapeado e padronizado. É o método da SmartRoutine: Mapear, Padronizar, Automatizar e Medir.
+
+Fale conosco pelo direct para um diagnóstico gratuito.
+
+#automacao #rpa #gestaodeprocessos #pme #reels
