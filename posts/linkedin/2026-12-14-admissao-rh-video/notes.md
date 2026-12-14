@@ -10,3 +10,4 @@ Revisão: folha de contato + 3 quadros cheios; 1 rodada de correção (título d
 Valores e barras marcados "exemplo"/"Exemplo ilustrativo". Sem IA, sem Lecom, sem clientes.
 Legenda: caption.txt.
 Próximos: 16/12 (quarta) carrossel de CSC e fluxos de aprovação; 17/12 (quinta) vídeo de dados/dashboards (indicadores por área).
+Publicado em 14/12/2026: urn:li:ugcPost:7538196264853774337 (vídeo, URL raw aceita).

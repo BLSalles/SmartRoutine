@@ -2,7 +2,7 @@ A admissão de um colaborador costuma atrasar antes mesmo do primeiro dia de tra
 
 Os documentos chegam por e-mail, por mensagem e em papel. O RH confere item por item, cobra o que falta e digita o cadastro. A pendência costuma aparecer perto da data de início.
 
-Em um projeto de admissão, primeiro, mapeamos quem pede a contratação, quem envia cada documento e quem cadastra. Depois, padronizamos um checklist único: documentos obrigatórios, exame admissional, contrato assinado e cadastro na folha, cada etapa com responsável e prazo. Em seguida, automatizamos: o robô confere os documentos recebidos, avisa o RH das pendências e lança o cadastro no sistema de folha, com registro em log. Por fim, medimos os dias gastos em cada etapa, para que o gargalo apareça antes da data de início.
+Em um projeto de admissão, primeiro mapeamos quem pede a contratação, quem envia cada documento e quem cadastra. Depois, padronizamos um checklist único: documentos obrigatórios, exame admissional, contrato assinado e cadastro na folha, cada etapa com responsável e prazo. Em seguida, automatizamos: o robô confere os documentos recebidos, avisa o RH das pendências e lança o cadastro no sistema de folha, com registro em log. Por fim, medimos os dias gastos em cada etapa, para que o gargalo apareça antes da data de início.
 
 Um ponto prático para hoje: escreva a lista de documentos obrigatórios e defina quem cobra cada pendência. Sem esse padrão, nenhum sistema resolve o atraso.
 

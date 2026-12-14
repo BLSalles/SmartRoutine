@@ -98,3 +98,19 @@ Observação de calendário: custo do erro manual já foi publicado em story em 
 - Semana 1: Reel de conciliação bancária + carrossel “Cinco sinais de que um processo está pronto para automatizar” + stories de RH, cobrança e origem do número.
 - Semana 2: Reel de admissão + carrossel “Antes e depois da conciliação bancária” + stories de fechamento, nota rejeitada e aprovação com substituto.
 - Semana 3: Reel de fechamento contábil + carrossel de exceções + stories alternando financeiro, RH e dados, sempre com processo nomeado e CTA formal único.
+
+## Aprendizados de 14/12/2026 (pesquisa de segunda)
+- Copiar: explicar a regra de negócio que gera o erro (gatilho faturado x recebido, estorno de devolução; checklist de documentos da admissão). O gestor reconhece a própria rotina quando a regra aparece com nome.
+- Evitar: percentuais de redução sem metodologia (padrão da Gupy) e CTA de "demonstração" de produto. A SmartRoutine segue com conta marcada "exemplo" e diagnóstico gratuito.
+- Espaço livre: conteúdo de RH e de comissões no mercado é de fornecedor de software. Ninguém na amostra vende o mapeamento e a padronização antes da ferramenta, nem a automação sobre o ERP e o sistema de folha que a empresa já tem. Usar isso como diferencial: "trabalhamos sobre os sistemas que a sua empresa já usa".
+- Aplicado em 14/12: carrossel de comissões (comercial) no Instagram e vídeo de admissão (RH) no LinkedIn.
+
+### Plano da semana 14/12 a 20/12 (content-strategy)
+- Seg 14/12: IG carrossel comissões de vendedores (comercial, automação + painel, benefício controle) + stories; LI vídeo admissão (RH, automação, benefício prazo).
+- Ter 15/12: stories de conciliação bancária ("A divergência bancária tem responsável e prazo?") e reforço do carrossel de comissões.
+- Qua 16/12: IG Reel CSC (catálogo de serviços e SLA de um CSC; CTA Comente CSC); LI carrossel CSC e fluxos de aprovação ("o que é um CSC e como um fluxo de aprovação organiza as solicitações").
+- Qui 17/12: stories de RH (férias: solicitação e aprovação em fluxo); LI vídeo de dados (indicadores por área que o diretor acompanha toda segunda).
+- Sex 18/12: IG Reel de dados ("De onde vem cada número do painel?", fechamento mensal/financeiro) + resumo semanal.
+- Sáb 19/12: IG carrossel de visão de gestão (cinco sinais de que um processo está pronto para automatizar, exemplo de compras/recebimento) + stories.
+- Dom 20/12: IG Reel do método aplicado a cadastro de clientes e fornecedores + stories.
+- Observação: o carrossel "Checagens antes de automatizar" (pasta 2026-12-16, feito em 11/12) segue sem publicação; quarta é dia de Reel, então ele fica como opção para sábado se o Bruno não o publicar antes.

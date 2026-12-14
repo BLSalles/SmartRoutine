@@ -106,3 +106,19 @@ Fonte: https://www.instagram.com/join4_/
 
 ### Observação complementar fora das sete fichas
 - A KG Consulting (@kgconsulting.br) também foi observada: 48 seguidores e conteúdo esporádico, com uma publicação voltada a construção/engenharia em 10/12/2026 sem curtidas ou comentários retornados. O padrão útil é falar com um segmento de cliente nomeado; o padrão a evitar é liderar por produto/plataforma ou por IA. Fonte: https://www.instagram.com/kgconsulting.br/
+
+## Pesquisa de 14/12/2026 — RH (admissão) e comercial (comissões)
+
+### Gupy (plataforma de RH) — artigo "Como reduzir etapas manuais na admissão digital"
+Fonte: https://www.gupy.io/blog/automacao-admissao-assinatura (consultado em 14/12/2026)
+- Fato observado: lista como etapas manuais a redigitação de dados pessoais nos sistemas, contrato enviado por portador ou assinatura presencial, guarda de documentos físicos, exportação de planilha do recrutamento para a folha e agendamento manual do exame admissional.
+- Fato observado: benefícios destacados são menos erro de digitação e de inconsistência no eSocial, contratação mais rápida, menos custo com papel e logística, LGPD e experiência do candidato. Usa um percentual de redução de tempo sem metodologia.
+- Fato observado: CTA de produto ("solicitar demonstração", "falar com vendedor"); posicionamento 100% produto, sem consultoria; tabela comparativa com concorrentes de assinatura eletrônica.
+- Inferência: o mercado de RH fala de ferramenta pronta; ninguém na amostra vende o mapeamento e a padronização do checklist de admissão antes da ferramenta, nem a integração com o sistema de folha que a empresa já usa.
+
+### Omie (ERP) — artigo "Gestão de comissão via ERP"
+Fonte: https://www.omie.com.br/blog/gestao-de-comissao-via-erp-automatize-e-evite-erros/ (consultado em 14/12/2026)
+- Fato observado: aponta como erros comuns a planilha isolada, a redigitação entre vendas e financeiro, a conferência manual e a falta de rastreabilidade para auditoria.
+- Fato observado: explica o "gatilho" da comissão (na emissão da nota ou na liquidação do título) e o estorno proporcional de devoluções e cancelamentos.
+- Fato observado: benefícios: transparência para o vendedor, menos conferência no financeiro, registro auditável e escala ("o mesmo esforço com 1 ou 100 vendedores"). CTA: "Faça seu diagnóstico com a Omie" e teste grátis.
+- Inferência: o tema de comissão é tratado como recurso de ERP; para quem não usa esse ERP (ou usa planilha paralela ao ERP), sobra o espaço da consultoria que padroniza a regra e automatiza sobre o sistema existente.
