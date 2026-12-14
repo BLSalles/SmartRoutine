@@ -13,3 +13,4 @@
 - CTA: Comente ROBÔ ou direct.
 - Stories do dia: posts/stories/2026-12-14/ (gancho do post + "o que entregamos").
 - Legenda: caption.txt.
+- Publicado em 14/12/2026: media id 18105135335387378.
