@@ -6,3 +6,4 @@
 Hallmark: Coral (deal 1/3, seed stories-conciliacao-bancaria-divergencia-e6dc·34d410c3·2026-12-15·r0). Fonte: Instrument Sans no lugar de General Sans (indisponível offline) + Geist Mono.
 Assinatura: a conciliação como papelaria de algodão sobre a mesa, linhas resolvidas carimbadas "Conciliado" em coral e a única divergência com responsável e prazo.
 Comentários: nenhum nos últimos 30 dias. DMs: leitura continua bloqueada no Windsor (sem permissão de mensagens do Instagram).
+Publicados em 15/12/2026: story_01 media id 18070296254514719; story_02 media id 17965840790999612; story_03 media id 18092237504296962.
