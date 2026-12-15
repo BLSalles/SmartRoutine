@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, stories de 15/12</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <filter id="ink"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="4" result="n"/><feComponentTransfer in="n" result="m"><feFuncA type="discrete" tableValues="0 1 1 1 1 1"/></feComponentTransfer><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+</svg>
+
+<section class="frame" id="story1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h1>A divergência do extrato tem responsável e prazo?</h1>
+  <div class="stock sheet">
+    <div class="top"><span>Conciliação bancária de 14/12</span><span>exemplo</span></div>
+    <div class="line"><span>Tarifa bancária</span><span class="v">R$ 38,90</span><span class="st"><span class="press">Conciliado</span></span></div>
+    <div class="line"><span>Recebimento de boleto</span><span class="v">R$ 2.150,00</span><span class="st"><span class="press">Conciliado</span></span></div>
+    <div class="line open"><span>Crédito sem identificação</span><span class="v">R$ 1.200,00</span><span class="st"><span><b>Responsável:</b> contas a receber</span><span><b>Prazo:</b> 2 dias úteis</span></span></div>
+  </div>
+  <p class="lede">Quando a divergência fica sem responsável, ela reaparece no fechamento do mês.</p>
+  <p class="note">Responda este story: quem trata a divergência em sua empresa?</p>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2>Como estruturamos a conciliação bancária</h2>
+  <div class="steps">
+    <div class="step"><span class="n stock">1</span><span class="w"><b>Mapear</b> as contas, os extratos OFX e os lançamentos do ERP.</span></div>
+    <div class="step"><span class="n stock">2</span><span class="w"><b>Padronizar</b> a regra de correspondência e o responsável por cada divergência.</span></div>
+    <div class="step"><span class="n stock">3</span><span class="w"><b>Automatizar:</b> o robô cruza extrato e razão todos os dias e registra as exceções.</span></div>
+    <div class="step"><span class="n stock">4</span><span class="w"><b>Medir</b> as pendências por idade e por responsável.</span></div>
+  </div>
+  <p class="lede">O fechamento começa com as pendências já tratadas.</p>
+  <button class="btn">Fale conosco pelo direct</button>
+  <p class="note">Diagnóstico gratuito</p>
+</section>
+
+<section class="frame" id="story3" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2>Quem aprovou esta compra?</h2>
+  <div class="stock card">
+    <div class="row"><span>Solicitação de compra</span><span class="t">exemplo</span></div>
+    <div class="row"><span>Aberta por Compras</span><span class="t">09:12</span></div>
+    <div class="row"><span>Aprovada pelo gestor da área</span><span class="t">10:40</span></div>
+    <div class="row"><span>Aprovada pela diretoria</span><span class="t">15:05</span></div>
+    <div class="seal"><span class="press">Pedido emitido no ERP</span></div>
+  </div>
+  <p class="lede">Em um fluxo de aprovação, cada decisão fica registrada com responsável, data e hora.</p>
+  <p class="note">Veja o Reel no perfil</p>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

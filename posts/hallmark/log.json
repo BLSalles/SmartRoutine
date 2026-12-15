@@ -1,5 +1,15 @@
 [
  {
+  "theme": "coral",
+  "shape": "social sequence",
+  "format": "stories 3x 9:16",
+  "prompt": "stories conciliacao bancaria divergencia com responsavel e prazo",
+  "signature": "conciliação como papelaria de algodão, linhas carimbadas Conciliado em coral, divergência com responsável e prazo",
+  "axes": "light/grotesk-sans/warm",
+  "date": "2026-12-15",
+  "mode": "build"
+ },
+ {
   "theme": "furrow",
   "shape": "social sequence",
   "format": "carrossel 4:5 + stories",
