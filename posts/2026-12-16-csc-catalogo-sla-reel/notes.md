@@ -7,3 +7,4 @@ Assinatura: "Pedidos soltos" no centro do mapa das áreas, que vira catálogo co
 Cenas: gancho "Pedido sem dono e sem prazo?" (chips: reembolso por e-mail, férias por mensagem, compra na planilha) → Mapear → Padronizar (catálogo: reembolso 2 dias úteis, cadastro de fornecedor 1 dia útil, pagamento avulso 3, admissão 5; exemplo) → Automatizar (fila do CSC, exemplo) → Medir (barras por fila, exemplo) → CTA "Comente CSC" + "Diagnóstico online no link da bio".
 Revisão: folha de contato e 3 quadros cheios conferidos; sem Lecom, sem IA, linguagem formal, números marcados exemplo.
 Legenda: ver caption.txt.
+- Publicado em 16/12/2026 (URL raw aceita): media id 18107544179454943.
