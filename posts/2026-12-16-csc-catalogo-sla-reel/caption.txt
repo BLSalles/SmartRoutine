@@ -1,0 +1,7 @@
+Quando um pedido interno não tem responsável nem prazo, ninguém sabe quando ele será atendido.
+
+Em um CSC, primeiro mapeamos o que cada área pede e a quem. Depois, padronizamos um catálogo de serviços em que cada pedido tem responsável e prazo (SLA). Em seguida, as solicitações entram por um canal único e seguem a fila e o fluxo de aprovação, com cada etapa registrada. Por fim, medimos o prazo cumprido por fila, toda semana. Os prazos do vídeo são exemplos.
+
+Comente CSC ou fale conosco pelo direct para um diagnóstico gratuito. Faça o diagnóstico online pelo link da bio.
+
+#csc #centrodeservicoscompartilhados #bpm #gestaodeprocessos #pme #reels

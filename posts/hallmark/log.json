@@ -1,5 +1,18 @@
 [
  {
+  "theme": "console",
+  "shape": "social sequence",
+  "sections": [
+   "story1",
+   "story2"
+  ],
+  "signature": "diagnóstico online como leitura de instrumento",
+  "prompt": "Stories diagnóstico online e catálogo de serviços do CSC",
+  "imagery": "none",
+  "date": "2026-12-16",
+  "mode": "build"
+ },
+ {
   "theme": "coral",
   "shape": "social sequence",
   "format": "stories 3x 9:16",

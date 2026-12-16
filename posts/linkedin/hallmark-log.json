@@ -1,5 +1,23 @@
 [
  {
+  "theme": "dose",
+  "shape": "document carousel",
+  "sections": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6",
+   "p7"
+  ],
+  "signature": "solicitação como etiqueta, aprovação como carimbo com a hora",
+  "prompt": "Carrossel LinkedIn CSC e fluxo de aprovação",
+  "imagery": "none",
+  "date": "2026-12-16",
+  "mode": "build"
+ },
+ {
   "date": "2026-12-10",
   "format": "linkedin document carousel",
   "shape": "social sequence",

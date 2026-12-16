@@ -1,0 +1,13 @@
+Quem aprovou este pedido, e em que etapa ele está? Em muitas empresas, a resposta depende de procurar no e-mail, na conversa e na planilha.
+
+Um CSC (Centro de Serviços Compartilhados) reúne em uma unidade as atividades repetitivas de financeiro, RH, compras e fiscal. O que organiza esse atendimento é o fluxo de aprovação: toda solicitação entra por um canal único, segue para quem aprova e para quem executa, e cada etapa fica registrada com responsável, data e hora.
+
+Trabalhamos em quatro etapas. Mapeamos quem solicita, quem aprova e por onde o pedido passa. Padronizamos as alçadas, os campos obrigatórios do formulário e o prazo de cada serviço (SLA). Automatizamos o fluxo na plataforma de BPM, integrado ao ERP. Medimos volume, tempo de atendimento e prazo cumprido por fila.
+
+Um ponto prático para hoje: liste os cinco pedidos internos mais frequentes e anote quem aprova cada um e em quanto tempo. Onde a resposta não for clara, o processo ainda precisa ser padronizado.
+
+Na conta de exemplo do carrossel, 15 minutos para localizar cada solicitação, em 120 solicitações no mês, somam 30 horas.
+
+Deseja um diagnóstico gratuito? Faça o diagnóstico online em https://blsalles.github.io/SmartRoutine/diagnostico/ , envie uma mensagem para a página ou fale conosco pelo WhatsApp: https://wa.me/5511956996426. Preço sob consulta, após o diagnóstico.
+
+#csc #bpm #gestaodeprocessos #automacao #pme
