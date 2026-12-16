@@ -1,0 +1,38 @@
+# SmartRoutine
+
+> A SmartRoutine faz automação de processos, análise de dados e fluxos de aprovação para pequenas e médias empresas no Brasil. O trabalho segue um método em quatro etapas: mapear o processo, padronizá-lo, só então automatizá-lo e, por fim, medir os resultados com indicadores.
+
+A SmartRoutine foi fundada em 2025 por Bruno Salles, desenvolvedor de automação e de fluxos de aprovação, com MBA em Análise de Dados com BI e Big Data e formação de tecnólogo em Análise e Desenvolvimento de Sistemas. O cliente conversa diretamente com quem levanta o processo e constrói a solução.
+
+O primeiro passo de todo projeto é um diagnóstico gratuito, sem compromisso de contratação. O preço é sob consulta e informado após o diagnóstico.
+
+## Páginas principais
+
+- [Site da SmartRoutine](https://blsalles.github.io/SmartRoutine/): serviços, método, processos atendidos por área, Fluxi, quem conduz os projetos e contato.
+- [Diagnóstico online de automação](https://blsalles.github.io/SmartRoutine/diagnostico/): ferramenta gratuita em que o gestor escolhe a área, descreve uma tarefa repetitiva, responde seis perguntas sobre padronização e recebe as horas por mês que a tarefa consome e a etapa do método por onde começar. A ficha pode ser enviada pelo WhatsApp para agendar o diagnóstico gratuito.
+
+## Serviços
+
+- [Automação de processos](https://blsalles.github.io/SmartRoutine/#automacao): robôs e integrações que executam tarefas repetitivas, registram cada execução e avisam as exceções. Exemplos: conciliação bancária, lançamento de notas fiscais, cobrança, admissão de colaboradores. Tecnologia: Python, VBA e Excel, RPA, APIs de ERP, XML de NF-e, extrato OFX.
+- [Análise de dados e dashboards](https://blsalles.github.io/SmartRoutine/#bi): indicadores por área que se atualizam sozinhos, a partir de uma única fonte de dados. Exemplos: fluxo de caixa, inadimplência, vendas, horas extras, estoque. Tecnologia: Power BI, Looker Studio, Excel, SQL Server, MySQL, PostgreSQL.
+- [CSC e fluxos de aprovação](https://blsalles.github.io/SmartRoutine/#csc): solicitações por um canal único, com formulário, regras, aprovações, prazos e integração com o ERP. Exemplos: compras, reembolso, adiantamento, cadastros, férias. Também a estruturação de um Centro de Serviços Compartilhados, com catálogo de serviços, filas e SLA.
+- [Sistemas sob medida](https://blsalles.github.io/SmartRoutine/#integracao): aplicações e integrações para quando a planilha e a ferramenta pronta não resolvem.
+
+## Método
+
+- [Método SmartRoutine](https://blsalles.github.io/SmartRoutine/#metodo): (1) Mapear o processo como ele acontece, com entrega do fluxo atual e da lista de gargalos; (2) Padronizar regras, responsáveis, campos obrigatórios e exceções, com entrega do processo documentado; (3) Automatizar sobre o processo padronizado, com entrega da solução em produção, com log e alerta de exceções; (4) Medir tempo de ciclo, volume, exceções e retrabalho em um painel que se atualiza sozinho.
+
+## Áreas atendidas
+
+- [Processos por área](https://blsalles.github.io/SmartRoutine/#areas): financeiro (conciliação bancária, contas a pagar, fechamento mensal, boletos), cobrança (régua de cobrança, lembretes de vencimento, inadimplência), RH e departamento pessoal (admissão, ponto e horas extras, férias, folha), compras (aprovação, cotação, recebimento), comercial (propostas, pedidos, carteira, comissões) e CSC (canal único de solicitações, filas, prazos).
+
+## Produto próprio
+
+- [Fluxi](https://blsalles.github.io/SmartRoutine/#fluxi): extensão do Chrome da SmartRoutine que grava uma tarefa repetitiva feita no navegador, mostra o fluxo em um editor visual e repete o fluxo para cada linha de uma planilha. Demonstração sob pedido pelo WhatsApp.
+
+## Contato
+
+- [WhatsApp](https://wa.me/5511956996426): (11) 95699-6426.
+- [Instagram](https://www.instagram.com/smartroutine_oficial): @smartroutine_oficial.
+- [LinkedIn de Bruno Salles](https://www.linkedin.com/in/bruno-salles-b752b4187/): fundador da SmartRoutine.
+- [Formulário de contato](https://blsalles.github.io/SmartRoutine/#contato): para descrever o processo que se deseja organizar ou automatizar.
