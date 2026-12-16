@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diagnóstico de automação</title>
+<meta name="description" content="Descubra quantas horas uma tarefa repetitiva consome por mês e se o processo está pronto para ser automatizado. Diagnóstico online da SmartRoutine.">
+<meta property="og:title" content="Diagnóstico de automação da SmartRoutine">
+<meta property="og:description" content="Descubra quantas horas a tarefa repetitiva consome e por onde começar a automatizá-la.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://raw.githubusercontent.com/BLSalles/SmartRoutine/main/logo-icon-larger.png">
+<meta name="theme-color" content="#012352">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="band top">
+  <div class="wrap">
+    <nav class="nav" aria-label="Principal">
+      <a class="brand" href="https://www.instagram.com/smartroutine_oficial/" aria-label="SmartRoutine no Instagram"><img src="logo.png" alt="" width="36" height="29">SmartRoutine</a>
+      <a class="quiet" href="https://wa.me/5511956996426">Falar no WhatsApp</a>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1>Quanto tempo a tarefa repetitiva consome?</h1>
+        <p class="lead">Veja as horas que a tarefa consome e por onde começar.</p>
+        <a class="go" href="#diagnostico">Fazer o diagnóstico</a>
+        <p class="small">Seis perguntas, com resultado na hora e sem cadastro.</p>
+      </div>
+      <ol class="rail" aria-label="Método SmartRoutine">
+        <li><b><span class="k">1</span>Mapear</b><span>O processo como ele acontece hoje</span></li>
+        <li><b><span class="k">2</span>Padronizar</b><span>Uma regra única, com responsáveis</span></li>
+        <li><b><span class="k">3</span>Automatizar</b><span>O robô sobre o processo já organizado</span></li>
+        <li><b><span class="k">4</span>Medir</b><span>Indicadores que se atualizam sozinhos</span></li>
+      </ol>
+    </div>
+  </div>
+</header>
+
+<main class="band" id="diagnostico">
+  <div class="wrap tool">
+    <form id="f" novalidate>
+      <section class="panel" aria-labelledby="h-tarefa">
+        <div class="ph"><span class="k">1</span><h2 id="h-tarefa">A tarefa</h2><p>Escolha a área e descreva a rotina.</p></div>
+        <div class="example" id="ex"><span>Preenchido com um exemplo de cobrança. Substitua pelos dados da sua tarefa.</span><button type="button" class="link" id="clear">Limpar o exemplo</button></div>
+        <fieldset class="areas" id="areas"><legend>Área da empresa</legend></fieldset>
+        <div class="field"><label class="lab" for="nome">Nome da tarefa</label><input id="nome" name="nome" type="text" maxlength="90" autocomplete="off" placeholder="Ex.: conferir o extrato bancário"></div>
+        <div class="row">
+          <div class="field"><label class="lab" for="freq">Frequência</label>
+            <select id="freq" name="freq"><option value="dia">Todos os dias úteis</option><option value="semana">Toda semana</option><option value="mes">Todo mês</option></select></div>
+          <div class="field"><label class="lab" for="vezes">Vezes por período</label><input id="vezes" name="vezes" type="number" inputmode="decimal" min="0" step="1" placeholder="Ex.: 1"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label class="lab" for="min">Minutos por execução</label><input id="min" name="min" type="number" inputmode="decimal" min="0" step="5" placeholder="Ex.: 60"></div>
+          <div class="field"><label class="lab" for="pessoas">Pessoas que executam</label><input id="pessoas" name="pessoas" type="number" inputmode="numeric" min="1" step="1" placeholder="Ex.: 1"></div>
+        </div>
+        <div class="field"><label class="lab" for="valor">Custo por hora da equipe, em R$ (opcional)</label><input id="valor" name="valor" type="number" inputmode="decimal" min="0" step="1" placeholder="Ex.: 45">
+          <p class="hint">Considere salário e encargos. Sem esse valor, mostramos apenas as horas.</p></div>
+        <div class="field"><span class="lab" id="l-sist">Onde a tarefa acontece</span><div class="chips" id="sist" role="group" aria-labelledby="l-sist"></div></div>
+      </section>
+
+      <section class="panel" aria-labelledby="h-pad">
+        <div class="ph"><span class="k">2</span><h2 id="h-pad">O processo está padronizado?</h2><p>Sem um padrão único, não há o que automatizar.</p></div>
+        <div id="qs"></div>
+      </section>
+    </form>
+
+    <aside class="sheet" id="ficha" aria-labelledby="h-ficha">
+      <div class="hd"><h2 id="h-ficha">Seu diagnóstico</h2><span>atualizado a cada resposta</span></div>
+      <p class="task" id="rTask"></p>
+      <div class="hours" aria-live="polite"><span class="n" id="rH">0</span><span class="u">horas por mês</span></div>
+      <p class="sum" id="rCalc"></p>
+      <dl class="kv">
+        <dt>Horas por ano</dt><dd id="rAno"></dd>
+        <dt>Custo mensal</dt><dd id="rCusto"></dd>
+      </dl>
+      <div class="ready">
+        <p class="lab2">Prontidão para automatizar</p>
+        <div class="meter" id="rMeter" aria-hidden="true"></div>
+        <h3 id="rNivel"></h3>
+        <p id="rTexto"></p>
+      </div>
+      <ol class="steps" id="rSteps"></ol>
+      <div class="ind"><h3>Indicadores que passaríamos a medir</h3><ul id="rInd"></ul></div>
+      <div class="who">
+        <div class="row">
+          <div class="field"><label class="lab" for="pessoa">Seu nome (opcional)</label><input id="pessoa" name="pessoa" type="text" autocomplete="name" maxlength="60"></div>
+          <div class="field"><label class="lab" for="empresa">Empresa (opcional)</label><input id="empresa" name="empresa" type="text" autocomplete="organization" maxlength="80"></div>
+        </div>
+      </div>
+      <a class="cta" id="wa" href="https://wa.me/5511956996426" target="_blank" rel="noopener">Enviar a ficha pelo WhatsApp</a>
+      <button class="ghost" type="button" id="copy">Copiar resumo</button>
+      <p class="fine">Ao enviar a ficha, agendamos o diagnóstico gratuito. A estimativa usa os números informados, sem promessa de resultado. No diagnóstico, confirmamos os dados e o escopo. WhatsApp: (11) 95699-6426.</p>
+    </aside>
+  </div>
+</main>
+
+<section class="band next" aria-labelledby="h-next">
+  <div class="wrap">
+    <h2 id="h-next">O que acontece no diagnóstico gratuito</h2>
+    <p class="lead2">A conversa parte da ficha que você acabou de preencher. Não há compromisso de contratação.</p>
+    <ol class="how">
+      <li><span class="k">1</span><h3>Conversa sobre a tarefa</h3><p>Entendemos a rotina, os sistemas envolvidos e o que mais pesa para a equipe.</p></li>
+      <li><span class="k">2</span><h3>Análise do processo</h3><p>Avaliamos se a tarefa já pode ser automatizada ou se precisa ser mapeada e padronizada antes.</p></li>
+      <li><span class="k">3</span><h3>Proposta</h3><p>Apresentamos o escopo, as etapas e os entregáveis. O preço é informado após o diagnóstico.</p></li>
+    </ol>
+  </div>
+</section>
+
+<footer class="band foot">
+  <div class="wrap">
+    <span>SmartRoutine: automação de processos, análise de dados e fluxos de aprovação.</span>
+    <span><a href="https://www.instagram.com/smartroutine_oficial/">@smartroutine_oficial</a> e <a href="https://wa.me/5511956996426">WhatsApp (11) 95699-6426</a></span>
+  </div>
+</footer>
+
+<div class="bar" id="bar" aria-hidden="true"><span><b id="bH">0</b><small>horas por mês</small></span><a href="#ficha" tabindex="-1">Ver diagnóstico</a></div>
+
+<script>
+{
+const AREAS={
+  cob:{n:'Cobrança e contas a receber',t:'Enviar lembretes de vencimento aos clientes',ind:['Títulos vencidos por faixa de atraso','Taxa de recuperação','Prazo médio de recebimento']},
+  fin:{n:'Financeiro',t:'Conciliar o extrato bancário com o ERP',ind:['Pendências de conciliação por idade','Tempo de fechamento do mês','Pagamentos fora do prazo']},
+  rh:{n:'RH e departamento pessoal',t:'Conferir marcações de ponto e horas extras',ind:['Horas extras por área','Prazo de admissão','Absenteísmo']},
+  comp:{n:'Compras e suprimentos',t:'Aprovar solicitações de compra',ind:['Tempo de ciclo da aprovação','Compras fora do fluxo','Prazo de entrega dos fornecedores']},
+  com:{n:'Comercial',t:'Apurar comissões dos vendedores',ind:['Faturamento e ticket médio','Comissões contestadas','Carteira por vendedor']},
+  op:{n:'Operação e estoque',t:'Conferir pedidos e estoque',ind:['Giro de estoque','Ruptura','Prazo de entrega']},
+  csc:{n:'CSC e solicitações internas',t:'Triar solicitações recebidas por e-mail',ind:['Volume de solicitações por fila','Cumprimento do SLA','Retrabalho por solicitação incompleta']},
+  cad:{n:'Cadastros',t:'Cadastrar clientes e fornecedores no ERP',ind:['Cadastros por semana','Cadastros com erro ou duplicados','Tempo de liberação do cadastro']}
+};
+const SIST=['Planilhas','ERP','E-mail','Portal ou site','NF-e (XML ou PDF)','Extrato bancário','Papel'];
+const QS=[
+  'Existe uma regra única e escrita para executar a tarefa?',
+  'Todas as pessoas executam a tarefa da mesma forma?',
+  'Os dados chegam em formato padrão (planilha modelo, sistema, XML, extrato)?',
+  'As exceções são conhecidas e têm tratamento definido?',
+  'Há um responsável definido pelo processo?',
+  'É possível medir hoje o volume e o tempo da tarefa?'
+];
+const OPTS=[['2','Sim'],['1','Em parte'],['0','Não']];
+const LV=[
+  {min:10,n:'Pronto para automatizar',now:2,t:'O processo já segue um padrão. O próximo passo é validar as regras com dados reais e construir a automação, com registro e alerta de exceções.'},
+  {min:6,n:'Padronizar antes de automatizar',now:1,t:'Parte do processo segue um padrão. Antes do robô, definimos a regra única, os campos obrigatórios e o tratamento das exceções.'},
+  {min:0,n:'Mapear primeiro',now:0,t:'Hoje a execução depende de quem faz a tarefa. Começamos pelo levantamento do processo como ele acontece, com etapas, sistemas, esperas e retrabalho.'}
+];
+const STEPS=[['Mapear','Fluxo do processo atual e lista de gargalos'],['Padronizar','Regras, responsáveis e exceções documentados'],['Automatizar','Robô, integração ou fluxo de aprovação, com log e alerta de exceções'],['Medir','Painel com os indicadores do processo']];
+const FAT={dia:22,semana:4.33,mes:1};
+const $=id=>document.getElementById(id);
+const nf=(v,d=0)=>v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+
+$('areas').insertAdjacentHTML('beforeend',Object.entries(AREAS).map(([k,a])=>`<label class="opt"><input type="radio" name="area" id="a-${k}" value="${k}"><span>${a.n}</span></label>`).join(''));
+$('sist').innerHTML=SIST.map((s,i)=>`<label class="chip"><input type="checkbox" id="s${i}" name="sist" value="${s}"><span>${s}</span></label>`).join('');
+$('qs').innerHTML=QS.map((q,i)=>`<fieldset class="q"><legend>${q}</legend><div class="seg">${OPTS.map(([v,l])=>`<label class="opt"><input type="radio" name="q${i}" id="q${i}_${v}" value="${v}"><span>${l}</span></label>`).join('')}</div></fieldset>`).join('');
+$('rMeter').innerHTML='<i></i>'.repeat(12);
+
+function exemplo(){
+  $('a-cob').checked=true;$('nome').value=AREAS.cob.t;$('freq').value='dia';$('vezes').value=1;$('min').value=90;$('pessoas').value=1;$('valor').value='';
+  ['s0','s1','s2'].forEach(i=>$(i).checked=true);
+  [1,0,1,0,2,0].forEach((v,i)=>$(`q${i}_${v}`).checked=true);
+}
+exemplo();
+let nomeEditado=false,emExemplo=true;
+function sairDoExemplo(){if(emExemplo){emExemplo=false;$('ex').hidden=true}}
+$('clear').addEventListener('click',()=>{
+  $('nome').value='';$('vezes').value='';$('min').value='';$('pessoas').value='';$('valor').value='';
+  document.querySelectorAll('#sist input, #qs input').forEach(i=>i.checked=false);
+  nomeEditado=false;sairDoExemplo();render();$('a-cob').focus();
+});
+$('nome').addEventListener('input',()=>{nomeEditado=$('nome').value.trim()!==''});
+$('areas').addEventListener('change',()=>{const a=document.querySelector('input[name=area]:checked').value;if(!nomeEditado)$('nome').value=AREAS[a].t});
+
+let resumo='';
+function num(id){const v=parseFloat(String($(id).value).replace(',','.'));return isFinite(v)&&v>0?v:0}
+function render(){
+  const ak=(document.querySelector('input[name=area]:checked')||{}).value||'cob',a=AREAS[ak],f=$('freq').value;
+  const vezes=num('vezes'),min=num('min'),pes=num('pessoas')||1,val=num('valor');
+  const h=vezes*FAT[f]*min*pes/60;
+  const nome=$('nome').value.trim()||'tarefa sem nome';
+  const hTxt=nf(h,h>0&&h<10?1:0);
+  $('rTask').textContent=`${a.n}: ${nome}`;
+  $('rH').textContent=hTxt;$('bH').textContent=hTxt;
+  const per=f==='dia'?'22 dias úteis':f==='semana'?'4,33 semanas':'1 mês';
+  $('rCalc').textContent=h?`${nf(vezes,vezes%1?1:0)} × ${nf(min)} min × ${nf(pes)} ${pes>1?'pessoas':'pessoa'} × ${per} ÷ 60`:'Informe as vezes por período e os minutos por execução.';
+  $('rAno').textContent=`${nf(h*12)} h`;
+  const c=$('rCusto');
+  if(val&&h){c.textContent=`R$ ${nf(h*val,2)}`;c.className=''}else{c.textContent='informe o custo por hora';c.className='soft'}
+  let score=0,resp=0;
+  QS.forEach((_,i)=>{const r=document.querySelector(`input[name=q${i}]:checked`);if(r){score+=+r.value;resp++}});
+  const lv=LV.find(l=>score>=l.min);
+  document.querySelectorAll('#rMeter i').forEach((el,i)=>el.classList.toggle('on',i<score));
+  $('rNivel').textContent=resp<QS.length?`Responda as ${QS.length} perguntas`:lv.n;
+  $('rTexto').textContent=resp<QS.length?`Faltam ${QS.length-resp} respostas para indicar por onde começar.`:lv.t;
+  $('rSteps').innerHTML=STEPS.map(([s,d],i)=>{const now=resp===QS.length&&i===lv.now;return `<li class="${now?'now':''}"><span class="k">${i+1}</span><span><b>${s}${now?' <em>(comece aqui)</em>':''}</b>${d}</span></li>`}).join('');
+  $('rInd').innerHTML='';a.ind.forEach(x=>{const li=document.createElement('li');li.textContent=x;$('rInd').append(li)});
+  const sist=[...document.querySelectorAll('#sist input:checked')].map(i=>i.value);
+  const pessoa=$('pessoa').value.trim(),empresa=$('empresa').value.trim();
+  resumo=[
+    'Olá, SmartRoutine. Fiz o diagnóstico online e gostaria de agendar o diagnóstico gratuito.',
+    pessoa&&`Nome: ${pessoa}`, empresa&&`Empresa: ${empresa}`,
+    `Área: ${a.n}`,`Tarefa: ${nome}`,
+    `Frequência: ${nf(vezes,vezes%1?1:0)} vez(es) por ${f==='dia'?'dia útil':f==='semana'?'semana':'mês'}, ${nf(min)} min por execução, ${nf(pes)} pessoa(s)`,
+    `Estimativa: ${nf(h,1)} horas por mês`+(val&&h?` (R$ ${nf(h*val,2)} por mês)`:''),
+    `Sistemas: ${sist.length?sist.join(', '):'não informado'}`,
+    `Prontidão: ${resp<QS.length?'perguntas incompletas':lv.n} (${score} de 12)`
+  ].filter(Boolean).join('\n');
+  $('wa').href='https://wa.me/5511956996426?text='+encodeURIComponent(resumo);
+}
+$('f').addEventListener('input',e=>{if(e.isTrusted)sairDoExemplo();render()});
+$('f').addEventListener('change',render);
+$('f').addEventListener('submit',e=>e.preventDefault());
+['pessoa','empresa'].forEach(id=>$(id).addEventListener('input',render));
+$('copy').addEventListener('click',async()=>{
+  const b=$('copy');
+  try{await navigator.clipboard.writeText(resumo);b.textContent='Resumo copiado'}catch(e){b.textContent='Não foi possível copiar'}
+  setTimeout(()=>b.textContent='Copiar resumo',2500);
+});
+if('IntersectionObserver' in window){
+  const vis=new Map();
+  const io=new IntersectionObserver(es=>{es.forEach(e=>vis.set(e.target,e.isIntersecting));$('bar').classList.toggle('off',[...vis.values()].some(Boolean))},{threshold:0.15});
+  io.observe($('ficha'));io.observe(document.querySelector('.top'));
+}
+render();
+}
+</script>
+</body>
+</html>
