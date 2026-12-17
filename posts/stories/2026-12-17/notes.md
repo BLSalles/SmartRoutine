@@ -5,3 +5,4 @@
 Hallmark: Wayfind (deal 1/3, seed stories-controle-rias-indicadores-f779·34d410c3·2026-12-17·r0), colourway platform. Fonte Chivo Mono local.
 Assinatura: o controle de férias como painel de partidas, o período prestes a vencer numa placa âmbar.
 Comentários: nenhum nos últimos 7 dias. DMs: leitura continua bloqueada no Windsor (sem permissão de mensagens do Instagram).
+Publicados em 17/12/2026: story_01 media id 18134831971852814; story_02 media id 18096688058230638.

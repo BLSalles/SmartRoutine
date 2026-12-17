@@ -1,6 +1,6 @@
 Segunda-feira, 8h. A reunião começa e os números ainda estão sendo montados em quatro planilhas diferentes.
 
-O financeiro traz o caixa do ERP, o comercial traz o faturamento de uma planilha própria, a operação traz as entregas de outra e o RH, as horas extras do sistema de ponto. Cada área calcula do seu jeito, e parte da reunião é gasta para descobrir qual número está certo.
+Cada área traz o seu número de uma fonte diferente, calculado do seu jeito, e parte da reunião é gasta para descobrir qual está certo.
 
 Em um projeto de indicadores, primeiro mapeamos de onde vem cada número e quem o produz. Depois, padronizamos: cada indicador recebe uma fórmula escrita, uma origem definida e um responsável. Em seguida, automatizamos a carga: toda noite os dados do ERP, do banco e das planilhas são carregados em uma base única, com log e aviso quando um arquivo não chega. Por fim, o dashboard mostra um indicador por área, em percentual da meta, pronto antes da reunião.
 

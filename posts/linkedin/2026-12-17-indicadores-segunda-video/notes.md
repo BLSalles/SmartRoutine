@@ -9,3 +9,4 @@ Revisão: folha de contato + 3 quadros cheios (padronizar, automatizar, medir); 
 Barras e prazos marcados "exemplo"/"Exemplo ilustrativo". Sem IA, sem Lecom, sem clientes.
 Legenda: caption.txt.
 Próximos (sugestão, a confirmar na segunda 21/12): carrossel; linha automação ou mapeamento; área compras ou cobrança; CSC/fluxos entra até o 3º post da semana.
+Publicado em 17/12/2026: urn:li:ugcPost:7539281695838113793 (vídeo, URL raw aceita).
