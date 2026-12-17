@@ -1,5 +1,14 @@
 [
  {
+  "theme": "wayfind",
+  "shape": "social sequence",
+  "format": "stories 9:16",
+  "signature": "controle de férias como painel de partidas, prazo a vencer em placa âmbar",
+  "prompt": "stories RH controle de férias e indicadores com regra única",
+  "date": "2026-12-17",
+  "mode": "build"
+ },
+ {
   "theme": "console",
   "shape": "social sequence",
   "sections": [
