@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, stories de 18/12</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+
+<section class="frame" id="story1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h1>A nota foi paga antes da conferência?</h1>
+  <div class="reg">
+    <div class="cap"><span>Conferência da nota de compra</span><span class="tag">exemplo</span></div>
+    <table>
+      <tr><th>Campo</th><th>Pedido</th><th>Nota</th><th>Recebido</th></tr>
+      <tr><td>Qtd. item 1</td><td class="v">50 cx</td><td class="v">50 cx</td><td class="v">50 cx</td></tr>
+      <tr><td>Preço item 1</td><td class="v">R$ 12</td><td class="v">R$ 12</td><td class="v">R$ 12</td></tr>
+      <tr class="off"><td>Qtd. item 2</td><td class="v">40 un</td><td class="v">40 un</td><td class="v x">36 un</td></tr>
+    </table>
+    <div class="res">Título bloqueado e área de compras avisada</div>
+  </div>
+  <p class="lede">Cruzamos pedido, nota fiscal e recebimento antes de liberar o pagamento. O financeiro paga apenas o que foi conferido.</p>
+  <p class="ask">Veja o Reel no perfil.</p>
+  <p class="go">Faça o diagnóstico online pelo link da bio</p>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2>Qual item vai faltar na próxima semana?</h2>
+  <div class="run">
+    <div class="stage"><span class="n">01</span><span class="k">Mapear</span><span class="d">De onde vêm o saldo e o consumo</span></div>
+    <div class="stage"><span class="n">02</span><span class="k">Padronizar</span><span class="d">Cadastro único de item e unidade</span></div>
+    <div class="stage"><span class="n">03</span><span class="k">Automatizar</span><span class="d">Carga diária dos dados do ERP</span></div>
+    <div class="stage"><span class="n">04</span><span class="k">Medir</span><span class="d">Cobertura em dias e alerta de ruptura</span></div>
+  </div>
+  <p class="lede">Com a cobertura de cada item calculada todos os dias, compras recebe o alerta antes que o produto falte na expedição.</p>
+  <p class="ask">Fale conosco pelo direct.</p>
+  <p class="go">Faça o diagnóstico online pelo link da bio</p>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

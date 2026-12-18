@@ -1,0 +1,7 @@
+A sua empresa paga apenas o que recebeu?
+
+Quando a nota do fornecedor é conferida de olho, uma divergência de quantidade ou de preço só aparece depois do pagamento. Em um projeto de conferência de recebimento, primeiro mapeamos o caminho do pedido ao contas a pagar. Depois, padronizamos a referência de cada campo e a regra de bloqueio. Em seguida, o robô cruza pedido, nota fiscal e recebimento e libera o título somente após a conferência. Por fim, medimos as divergências por fornecedor.
+
+Comente ROBÔ ou fale conosco pelo direct. Faça o diagnóstico online pelo link da bio.
+
+#automacao #compras #suprimentos #gestaodeprocessos #pme #reels

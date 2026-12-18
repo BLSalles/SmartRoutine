@@ -1,5 +1,15 @@
 [
  {
+  "theme": "blueprint",
+  "shape": "social sequence",
+  "entry": "stories 2026-12-18",
+  "signature": "conferência da nota como folha de registro, célula divergente em dupla linha",
+  "prompt": "stories conferencia de recebimento e estoque",
+  "axes": "mid/geometric-sans/neutral",
+  "date": "2026-12-18",
+  "mode": "build"
+ },
+ {
   "theme": "wayfind",
   "shape": "social sequence",
   "format": "stories 9:16",
