@@ -9,3 +9,4 @@
 - Cenas: gancho "Pagou o que não chegou?" (chips: nota conferida de olho, divergência no e-mail, pagamento liberado) → Mapear → Padronizar (referência de cada campo; divergência bloqueia o título; exemplo) → Automatizar (conferência da nota, exemplo) → Medir (divergências por fornecedor, exemplo) → CTA "Comente ROBÔ" + "Diagnóstico online no link da bio".
 - Revisão: folha de contato e 4 quadros cheios; corrigido o título do CTA, que encostava nas bordas (96 px → 84 px). 1 rodada. Sem IA, sem Lecom, sem clientes, linguagem formal, dados marcados exemplo.
 - Legenda: caption.txt.
+- Publicado em 18/12/2026 (URL raw aceita): media id 17948509218128297.

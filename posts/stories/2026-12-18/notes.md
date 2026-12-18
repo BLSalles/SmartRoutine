@@ -5,3 +5,4 @@
 Hallmark: Blueprint (deal 2/3, seed stories-conferencia-recebimento-pedido-8bb3·34d410c3·2026-12-18·r0), folha cyanotype. Fontes do kit (Chakra Petch, IBM Plex Sans e Mono).
 Assinatura: a conferência da nota como folha de registro técnica, a única célula divergente em dupla linha.
 Comentários: nenhum nos últimos 7 dias. DMs: leitura continua bloqueada no Windsor (sem permissão de mensagens do Instagram).
+Publicados em 18/12/2026: story_01 media id 17970368004248296; story_02 media id 17918744346561649.
