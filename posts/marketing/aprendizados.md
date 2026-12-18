@@ -114,3 +114,9 @@ Observação de calendário: custo do erro manual já foi publicado em story em 
 - Sáb 19/12: IG carrossel de visão de gestão (cinco sinais de que um processo está pronto para automatizar, exemplo de compras/recebimento) + stories.
 - Dom 20/12: IG Reel do método aplicado a cadastro de clientes e fornecedores + stories.
 - Observação: o carrossel "Checagens antes de automatizar" (pasta 2026-12-16, feito em 11/12) segue sem publicação; quarta é dia de Reel, então ele fica como opção para sábado se o Bruno não o publicar antes.
+
+### Ajuste de 18/12/2026 (resumo semanal)
+- Sex 18/12 saiu com Reel de compras (conferência de recebimento: pedido x nota x recebido) em vez do Reel de dados, porque o Bruno publicou "Checagens antes de automatizar" em 16/12 e o sábado perdeu o tema planejado.
+- Próximos: Sáb 19/12 carrossel de dados no fechamento mensal ("De onde vem cada número do painel?", financeiro, CTA DASH); Dom 20/12 Reel do método aplicado ao cadastro de clientes e fornecedores (CTA ROBÔ).
+- LinkedIn da semana de 21/12: Seg 21 carrossel automação do fechamento mensal (financeiro); Qua 23 vídeo CSC e fluxo de solicitações de RH (férias e reembolso, CTA diagnóstico); Qui 24 carrossel de dados da carteira de clientes (comercial).
+- Alcance da semana segue baixo (7 a 20 por peça, nenhum salvamento ou comentário). O maior alcance dos 30 dias continua sendo o Reel de aprovação de compras (09/12, 119), com gancho de pergunta concreta ("Quem aprovou esta compra?"). Ganchos de pergunta com objeto concreto seguem como padrão.
