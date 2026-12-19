@@ -12,3 +12,4 @@
 - CTA: Comente DASH ou direct + diagnóstico online pelo link da bio.
 - Stories do dia: posts/stories/2026-12-19/ (gancho do carrossel + admissão no RH).
 - Legenda: caption.txt.
+- Publicado em 19/12/2026 (URL raw aceita): media id 18217273630366361.
