@@ -1,0 +1,9 @@
+Na reunião de fechamento, o comercial, o financeiro e a contabilidade trazem três valores diferentes para o faturamento do mês. Todos estão corretos dentro da própria regra, e a reunião termina sem decisão.
+
+Em um projeto de indicadores do fechamento, primeiro mapeamos o caminho de cada número: em qual sistema ele nasce, quem extrai, com qual filtro e onde entram ajustes manuais. Depois, padronizamos: cada indicador ganha uma ficha única com fórmula, origem, data de corte e responsável. Em seguida, a carga roda sozinha no primeiro dia útil, aplica as regras das fichas, confere o total com o relatório do ERP e avisa a controladoria quando há diferença acima do limite. Por fim, o painel mostra cada número com a sua origem e a data da última atualização.
+
+O ganho é uma única fonte da verdade para diretoria, financeiro e comercial. O tempo da reunião vai para a decisão. Os valores do carrossel são exemplos.
+
+Comente DASH ou fale conosco pelo direct para um diagnóstico gratuito dos seus dados. Faça o diagnóstico online pelo link da bio. Preço sob consulta, após o diagnóstico.
+
+#analisededados #dashboard #powerbi #businessintelligence #financeiro #fechamentomensal #pme

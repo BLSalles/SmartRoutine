@@ -1,5 +1,32 @@
 [
  {
+  "theme": "cobalt",
+  "shape": "social sequence",
+  "entry": "carrossel 2026-12-19 + stories 2026-12-19",
+  "axes": "light/grotesk-sans/cool",
+  "hero": "hook over one indicator and its origin sheet",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "photos": [],
+  "sections": [
+   "capa",
+   "problema",
+   "mapear",
+   "padronizar",
+   "automatizar",
+   "medir",
+   "cta"
+  ],
+  "signature": "each panel number with its origin sheet joined by a cobalt hairline",
+  "waived": [
+   "46a"
+  ],
+  "prompt": "De onde vem cada número do painel do fechamento (financeiro, dados)",
+  "date": "2026-12-19",
+  "mode": "build"
+ },
+ {
   "theme": "blueprint",
   "shape": "social sequence",
   "entry": "stories 2026-12-18",

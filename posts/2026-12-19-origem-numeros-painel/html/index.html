@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, carrossel de 19/12</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+
+<section class="frame" id="s1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">1/7</span></div>
+  <h1>De onde vem cada número do painel do fechamento?</h1>
+  <p class="lede">Como estruturamos os indicadores do fechamento mensal para que cada número tenha origem, regra e responsável.</p>
+  <div class="trace">
+    <div class="cut fig"><span class="k">Faturamento líquido de novembro (exemplo)</span><span class="v">R$ 1,21 mi</span></div>
+    <div class="elbow"></div>
+    <div class="cut sheet">
+      <div class="row"><span class="k">Origem</span><span class="v">Notas fiscais autorizadas no ERP</span></div>
+      <div class="row"><span class="k">Responsável</span><span class="v">Controladoria</span></div>
+      <div class="row"><span class="k">Atualização</span><span class="v mono">01/12, 06:00</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="frame" id="s2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">2/7</span></div>
+  <h2>Na reunião de fechamento, cada área traz um número</h2>
+  <div class="cut">
+    <table class="tbl">
+      <tr><th>Faturamento de novembro</th><th class="r">Valor</th></tr>
+      <tr><td>Relatório do comercial</td><td class="r mono">R$ 1,24 mi</td></tr>
+      <tr><td>Planilha do financeiro</td><td class="r mono">R$ 1,19 mi</td></tr>
+      <tr><td>Balancete da contabilidade</td><td class="r mono">R$ 1,21 mi</td></tr>
+    </table>
+  </div>
+  <p class="lede">Os três estão corretos dentro da própria regra: datas de corte diferentes, devoluções tratadas de formas diferentes. A reunião discute qual número vale, e a decisão fica para depois.</p>
+  <p class="note">Valores de exemplo</p>
+</section>
+
+<section class="frame" id="s3" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">3/7</span></div>
+  <h2>Primeiro, mapeamos o caminho de cada número</h2>
+  <div class="list">
+    <div class="item"><span class="n">1</span><p class="w">Em qual <b>sistema o dado nasce</b>: ERP, extrato bancário ou planilha</p></div>
+    <div class="item"><span class="n">2</span><p class="w"><b>Quem extrai</b>, quando e com qual filtro</p></div>
+    <div class="item"><span class="n">3</span><p class="w">Quais <b>ajustes manuais</b> são feitos no caminho</p></div>
+    <div class="item flag"><span class="n">4</span><p class="w">Em que ponto <b>dois relatórios passam a divergir</b></p></div>
+  </div>
+  <p class="note">Entregável: o mapa de origem dos indicadores</p>
+</section>
+
+<section class="frame" id="s4" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">4/7</span></div>
+  <h2>Depois, cada indicador ganha uma ficha única</h2>
+  <div class="cut sheet">
+    <div class="top"><span>Ficha do indicador</span><span class="x">exemplo</span></div>
+    <div class="row"><span class="k">Indicador</span><span class="v">Faturamento líquido do mês</span></div>
+    <div class="row"><span class="k">Fórmula</span><span class="v">Notas autorizadas, menos devoluções e cancelamentos</span></div>
+    <div class="row"><span class="k">Origem</span><span class="v">Tabela de notas fiscais do ERP</span></div>
+    <div class="row"><span class="k">Corte</span><span class="v">Data de emissão, até o último dia do mês</span></div>
+    <div class="row"><span class="k">Responsável</span><span class="v">Controladoria</span></div>
+  </div>
+  <p class="lede">Com a regra escrita, todas as áreas passam a calcular o mesmo número.</p>
+</section>
+
+<section class="frame" id="s5" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">5/7</span></div>
+  <h2>Em seguida, a carga dos dados roda sozinha</h2>
+  <div class="log">
+    <div class="top"><span>Carga do painel, 1º dia útil</span><span class="x">exemplo</span></div>
+    <div class="row"><span class="t">05:30</span><span>Extrai notas, baixas e extrato bancário</span></div>
+    <div class="row"><span class="t">05:45</span><span>Aplica as regras de cada ficha</span></div>
+    <div class="row"><span class="t">05:50</span><span>Confere o total com o relatório do ERP</span></div>
+    <div class="row alert"><span class="t">05:52</span><span>Diferença acima do limite: aviso à controladoria</span></div>
+    <div class="row"><span class="t">06:00</span><span>Painel atualizado, com data e hora da carga</span></div>
+  </div>
+  <p class="lede">Cada execução fica registrada em log. A divergência chega ao responsável antes da reunião.</p>
+</section>
+
+<section class="frame" id="s6" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">6/7</span></div>
+  <h2>A reunião de fechamento parte do mesmo número</h2>
+  <div class="tiles">
+    <div class="cut tile"><div><div class="k">Faturamento líquido</div><div class="o">Notas do ERP, corte na emissão</div></div><span class="v mono">R$ 1,21 mi</span></div>
+    <div class="cut tile"><div><div class="k">Prazo médio de recebimento</div><div class="o">Títulos baixados no mês</div></div><span class="v mono">38 dias</span></div>
+    <div class="cut tile"><div><div class="k">Vencido há mais de 30 dias</div><div class="o">Aging do contas a receber</div></div><span class="v mono">R$ 84 mil</span></div>
+  </div>
+  <p class="lede">Uma única fonte da verdade para diretoria, financeiro e comercial. O tempo da reunião vai para a decisão.</p>
+  <p class="note">Painel de exemplo</p>
+</section>
+
+<section class="frame" id="s7" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">7/7</span></div>
+  <h2>Os números do seu fechamento têm uma regra única?</h2>
+  <div class="method"><span>Mapear</span><span>Padronizar</span><span>Automatizar</span><span class="on">Medir</span></div>
+  <p class="lede">Entregamos o mapa de origem, as fichas dos indicadores, a carga automática com log e o painel que se atualiza sozinho.</p>
+  <button class="key">Comente DASH</button>
+  <div class="end">
+    <p>Ou fale conosco pelo direct para um diagnóstico gratuito dos seus dados.</p>
+    <p>Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>
