@@ -34,7 +34,7 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 #msg small{display:block;font-size:18px;opacity:.85;margin-top:4px}
 #ctrl{position:fixed;inset:0;display:none;pointer-events:none}
 .btn{position:absolute;pointer-events:auto;border-radius:50%;border:2px solid #ffffff55;background:#00000080;display:grid;place-items:center;padding:0;touch-action:none}
-.btn svg{width:46%;height:46%;fill:#fff}
+.btn svg{width:46%;height:46%;fill:#fff}.btn svg.bul{width:62%;height:62%;transform:rotate(35deg);filter:drop-shadow(0 2px 2px #0008)}
 #fire{width:88px;height:88px;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));background:#e5484dc0;border-color:#fff9}
 #fire2{width:76px;height:76px;left:max(18px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom));background:#e5484d90;border-color:#fff7}
 #reload{width:52px;height:52px;left:max(30px,calc(env(safe-area-inset-left) + 20px));bottom:max(110px,calc(env(safe-area-inset-bottom) + 100px))}
@@ -97,8 +97,8 @@ input::placeholder{color:#fff8}
 </div>
 
 <div id="ctrl">
-    <button class="btn" id="fire" aria-label="Atirar"><svg viewBox="0 0 24 24"><path d="M11 2h2v4.1A6 6 0 0 1 17.9 11H22v2h-4.1A6 6 0 0 1 13 17.9V22h-2v-4.1A6 6 0 0 1 6.1 13H2v-2h4.1A6 6 0 0 1 11 6.1zm1 6a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg></button>
-  <button class="btn" id="fire2" aria-label="Atirar"><svg viewBox="0 0 24 24"><path d="M11 2h2v4.1A6 6 0 0 1 17.9 11H22v2h-4.1A6 6 0 0 1 13 17.9V22h-2v-4.1A6 6 0 0 1 6.1 13H2v-2h4.1A6 6 0 0 1 11 6.1zm1 6a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg></button>
+    <button class="btn" id="fire" aria-label="Atirar"><svg class="bul" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="bc" x1="0" x2="1"><stop offset="0" stop-color="#9c6a1c"/><stop offset=".45" stop-color="#f6d27a"/><stop offset="1" stop-color="#a8761f"/></linearGradient><linearGradient id="bt" x1="0" x2="1"><stop offset="0" stop-color="#7a3d17"/><stop offset=".45" stop-color="#e09a5c"/><stop offset="1" stop-color="#83431a"/></linearGradient></defs><path d="M12 1.5c2.2 1.6 3.3 4.4 3.3 7.6H8.7c0-3.2 1.1-6 3.3-7.6z" fill="url(#bt)"/><rect x="8.7" y="9.1" width="6.6" height="11" rx=".6" fill="url(#bc)"/><rect x="8.2" y="20.1" width="7.6" height="2.2" rx=".5" fill="#c99a3a"/><rect x="8.7" y="18.6" width="6.6" height=".8" fill="#8a611b"/></svg></button>
+  <button class="btn" id="fire2" aria-label="Atirar"><svg class="bul" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="bc2" x1="0" x2="1"><stop offset="0" stop-color="#9c6a1c"/><stop offset=".45" stop-color="#f6d27a"/><stop offset="1" stop-color="#a8761f"/></linearGradient><linearGradient id="bt2" x1="0" x2="1"><stop offset="0" stop-color="#7a3d17"/><stop offset=".45" stop-color="#e09a5c"/><stop offset="1" stop-color="#83431a"/></linearGradient></defs><path d="M12 1.5c2.2 1.6 3.3 4.4 3.3 7.6H8.7c0-3.2 1.1-6 3.3-7.6z" fill="url(#bt2)"/><rect x="8.7" y="9.1" width="6.6" height="11" rx=".6" fill="url(#bc2)"/><rect x="8.2" y="20.1" width="7.6" height="2.2" rx=".5" fill="#c99a3a"/><rect x="8.7" y="18.6" width="6.6" height=".8" fill="#8a611b"/></svg></button>
   <button class="btn" id="reload" aria-label="Recarregar"><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 0 1 7.7 6h-2.1A6 6 0 1 0 18 14h2.1A8 8 0 1 1 12 4zm5-1 4 5h-6z"/></svg></button>
   <button class="btn" id="scope" aria-label="Luneta"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18zm0 2a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm-1 1h2v5h5v2h-5v5h-2v-5H6v-2h5z"/></svg></button>
   <button class="btn" id="insp" aria-label="Inspecionar arma"><svg viewBox="0 0 24 24"><path d="M12 5c5 0 9 4.5 10 7-1 2.5-5 7-10 7S3 14.5 2 12c1-2.5 5-7 10-7zm0 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm0 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg></button>
@@ -123,7 +123,7 @@ input::placeholder{color:#fff8}
     </div>
     <button class="big" id="go">ABRIR CÂMERA</button>
     <button class="ghost" id="demo">Testar sem câmera</button>
-    <p class="note">Glock-18: 20 balas no pente, 30 de dano no corpo e 120 na cabeça.</p>
+    <p class="note">Kimber 1911: 8 balas no pente, 34 de dano no corpo e 136 na cabeça. Modelos 3D: “Kimber 1911” por m.daneshyab e “Mão” por Moustache_Cat (Sketchfab), licença CC BY 4.0.</p>
   </div>
 </div>
 
@@ -150,7 +150,7 @@ addEventListener('resize',resize);resize();
 const store={get(k,d){try{const x=localStorage.getItem(k);return x==null?d:JSON.parse(x)}catch(e){return d}},set(k,x){try{localStorage.setItem(k,JSON.stringify(x))}catch(e){}}};
 
 /* armas: dano, pente, cadência e recarga com valores de referência do CS2 */
-const WEP=[{id:'gl',n:'Glock-18',dmg:30,arm:.47,mag:20,res:120,rate:.15,auto:false,rel:2.27,kick:.6,spr:.006,snd:[3200,.4,.18]}];
+const WEP=[{id:'k1911',n:'Kimber 1911',dmg:34,arm:.5,mag:8,res:64,rate:.17,auto:false,rel:2.2,kick:.8,spr:.006,snd:[2700,.5,.22]}];
 const ZONES=[[0,.17,4,'cabeça'],[.17,.44,1,'peito'],[.44,.6,1.25,'barriga'],[.6,1,.75,'pernas']];
 const S={mode:'start',maxhp:100,hp:100,armor:false,name:'Alvo',w:0,ammo:[],res:[],rel:0,cd:0,kick:0,flash:0,spray:0,shots:0,hits:0,heads:0,dmg:0,t:0,firing:false,facing:'environment',demo:false,shake:0,zoom:1,scoped:0,rescope:0,insp:0,deploy:0,onetap:true,col:store.get('ar_col','#4dff4d'),dyn:store.get('ar_dyn',0),lastShot:0};
 
