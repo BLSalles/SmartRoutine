@@ -1,5 +1,27 @@
 [
  {
+  "theme": "furrow",
+  "shape": "social sequence",
+  "entry": "stories 2026-12-20",
+  "axes": "light/grotesk-sans/warm",
+  "hero": "hook over a vacation request entry",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "photos": [],
+  "sections": [
+   "story1",
+   "story2"
+  ],
+  "signature": "vacation request as a notebook entry, green in date and tangerine for the open step",
+  "waived": [
+   "46a"
+  ],
+  "prompt": "Stories: férias em fluxo de aprovação (RH) e alteração bancária de fornecedor (cadastros)",
+  "date": "2026-12-20",
+  "mode": "build"
+ },
+ {
   "theme": "cobalt",
   "shape": "social sequence",
   "entry": "carrossel 2026-12-19 + stories 2026-12-19",

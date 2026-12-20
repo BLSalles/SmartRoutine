@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, stories de 20/12</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body class="story">
+
+<section class="frame" id="story1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h1>Férias pedidas por mensagem?</h1>
+  <div class="entry">
+    <div class="head"><span>Solicitação de férias</span><span class="num">jan/2027</span></div>
+    <table class="notebook">
+      <tr><th>Etapa</th><th>Situação</th></tr>
+      <tr class="ok"><td>Saldo do período</td><td class="st">Validado no formulário</td></tr>
+      <tr class="ok"><td>Gestor</td><td class="st">Aprovado</td></tr>
+      <tr class="ok"><td>Aviso ao colaborador</td><td class="st">30 dias antes</td></tr>
+      <tr class="ex"><td>Folha</td><td class="st">Aguardando o fechamento</td></tr>
+    </table>
+    <div class="foot"><span>Cada etapa fica registrada no histórico</span><span>exemplo</span></div>
+  </div>
+  <div class="close">
+    <p>Veja a publicação no perfil.</p>
+    <p>Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2>Quem pode alterar a conta bancária de um fornecedor?</h2>
+  <div class="route">
+    <div class="stop"><span class="n">1</span><p class="w"><b>Solicitação</b> com o comprovante bancário anexado.</p></div>
+    <div class="stop"><span class="n">2</span><p class="w"><b>Conferência por outra pessoa</b>, que não fez o pedido.</p></div>
+    <div class="stop"><span class="n">3</span><p class="w"><b>Confirmação com o fornecedor</b> pelo contato já cadastrado.</p></div>
+    <div class="stop end"><span class="n">4</span><p class="w"><b>Alteração registrada</b> com data e responsável.</p></div>
+  </div>
+  <p class="lede">Padronizamos a regra e a colocamos em um fluxo de aprovação. Cada alteração do cadastro deixa trilha de auditoria.</p>
+  <div class="close">
+    <p>Responda este story ou fale conosco pelo direct.</p>
+    <p>Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

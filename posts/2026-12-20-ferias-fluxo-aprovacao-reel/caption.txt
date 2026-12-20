@@ -1,0 +1,7 @@
+Férias pedidas por mensagem deixam dúvidas: qual é o saldo, quem aprovou e quando a folha foi avisada.
+
+Em um projeto de fluxo de aprovação para o RH, primeiro mapeamos o caminho do pedido: colaborador, gestor, RH e folha. Depois, padronizamos as regras: antecedência mínima, conferência do saldo, fracionamento em até três períodos e aviso com 30 dias. Em seguida, o pedido entra por um formulário único, com aprovação do gestor e envio dos dados à folha. Por fim, acompanhamos as férias a vencer por área.
+
+Comente CSC ou fale conosco pelo direct. Faça o diagnóstico online pelo link da bio.
+
+#recursoshumanos #departamentopessoal #bpm #csc #gestaodeprocessos #reels

@@ -1,0 +1,36 @@
+name: ferias-fluxo
+duration: 22
+fps: 30
+bpm: 120
+cover: 21.5
+
+scenes:
+  - {id: gancho,       start: 0,    end: 3.5}
+  - {id: mapear,       start: 3.5,  end: 7.5}
+  - {id: padronizar,   start: 7.5,  end: 11.5}
+  - {id: automatizar,  start: 11.5, end: 15.5}
+  - {id: medir,        start: 15.5, end: 19}
+  - {id: cta,          start: 19,   end: 22}
+
+events:
+  gancho_chips: [1.25, 1.75, 2.25]
+  mapear_lines: [4.5, 4.75, 5.0, 5.25]
+  padrao_cards: [8.5, 9.0, 9.5, 10.0]
+  carimbos: [12.5, 13.125, 13.75]
+  trilha: 14.25
+  barras: [16.5, 16.75, 17.0, 17.25]
+  logo_in: 19.25
+  pill_in: 20.25
+
+words:
+  - {text: "Férias pedidas por mensagem?", at: 0.25}
+  - {text: "Mapear", at: 3.5}
+  - {text: "Padronizar", at: 7.5}
+  - {text: "Automatizar", at: 11.5}
+  - {text: "Medir", at: 15.5}
+  - {text: "Comente CSC", at: 20.25}
+
+data:
+  aviso: "Exemplo ilustrativo"
+
+numeros_ok: []
