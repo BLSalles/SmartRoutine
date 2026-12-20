@@ -10,3 +10,4 @@
 - Cenas: gancho "Férias pedidas por mensagem?" (chips: pedido no WhatsApp, aprovação por e-mail, folha avisada no fim) → Mapear → Padronizar (antecedência, saldo, fracionamento, aviso) → Automatizar (solicitação de férias, exemplo) → Medir (férias a vencer por área, exemplo) → CTA "Comente CSC" + "Diagnóstico online no link da bio".
 - Revisão: folha de contato e 4 quadros cheios; nenhuma correção necessária. Sem IA, sem Lecom, sem clientes, linguagem formal.
 - Legenda: caption.txt.
+- Publicado em 20/12/2026 (URL raw aceita): media id 18141549682561706.
