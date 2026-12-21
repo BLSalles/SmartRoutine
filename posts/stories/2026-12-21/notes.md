@@ -4,3 +4,4 @@
 - story_02: "Quantas horas por mês uma tarefa consome?" + as 4 etapas do diagnóstico online (área, tarefa, seis perguntas, horas por mês e etapa inicial) + método. CTA "Faça o diagnóstico online pelo link da bio".
 Hallmark: Vantage (mesmo deal do carrossel).
 Comentários: nenhum nos últimos 30 dias. DMs: leitura continua bloqueada no Windsor (sem permissão de mensagens do Instagram).
+Publicados em 21/12/2026: story_01 media id 18142442887633041; story_02 media id 18124755061966635.

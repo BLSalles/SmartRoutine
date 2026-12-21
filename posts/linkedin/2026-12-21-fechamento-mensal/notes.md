@@ -10,3 +10,4 @@ Assinatura: o fechamento como trilha de auditoria, âmbar para a pessoa respons�
 Revisão: 1 rodada (coluna de dias da página 2 alargada; frase "e não digitando" trocada por "pelas exceções").
 Sem IA, sem Lecom, sem clientes. Legenda: caption.txt.
 Próximos: 23/12 (quarta) vídeo CSC/fluxo de reembolso de despesas (RH/financeiro); 24/12 (quinta) carrossel de dados da carteira de clientes (comercial).
+Publicado em 21/12/2026: urn:li:ugcPost:7540731010922139648 (document post, URL raw aceita).

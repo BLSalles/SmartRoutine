@@ -11,3 +11,4 @@
 - Revisão: 1 rodada (coluna de valores do slide 6 alargada: "R$ 312 mil" quebrava a linha).
 - CTA: Comente DASH ou direct + diagnóstico online pelo link da bio.
 - Legenda: caption.txt.
+- Publicado em 21/12/2026: media id 18057838907619369.
