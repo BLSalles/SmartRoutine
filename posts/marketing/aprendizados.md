@@ -120,3 +120,19 @@ Observação de calendário: custo do erro manual já foi publicado em story em 
 - Próximos: Sáb 19/12 carrossel de dados no fechamento mensal ("De onde vem cada número do painel?", financeiro, CTA DASH); Dom 20/12 Reel do método aplicado ao cadastro de clientes e fornecedores (CTA ROBÔ).
 - LinkedIn da semana de 21/12: Seg 21 carrossel automação do fechamento mensal (financeiro); Qua 23 vídeo CSC e fluxo de solicitações de RH (férias e reembolso, CTA diagnóstico); Qui 24 carrossel de dados da carteira de clientes (comercial).
 - Alcance da semana segue baixo (7 a 20 por peça, nenhum salvamento ou comentário). O maior alcance dos 30 dias continua sendo o Reel de aprovação de compras (09/12, 119), com gancho de pergunta concreta ("Quem aprovou esta compra?"). Ganchos de pergunta com objeto concreto seguem como padrão.
+
+## Aprendizados de 21/12/2026 (pesquisa de segunda)
+- Copiar: os modelos prontos de contas a receber listam indicadores com nome (a vencer, vencido, taxa de inadimplência, prazo médio de recebimento, faixas de 30 dias). Nomear o indicador e a faixa ajuda o gestor a se reconhecer.
+- Copiar com cuidado: o diagnóstico gratuito que separa "problema de sistema" de "problema de processo" (Oito Leme) é um bom gancho. A SmartRoutine já faz isso com o método e pode dizer na peça qual etapa resolve cada caso.
+- Evitar: prazo fechado de reestruturação ("90 dias") e selos de diretório. Seguimos com entregáveis por etapa e preço após o diagnóstico.
+- Espaço livre: a regra do aging (contagem, renegociação, baixa só com crédito) e o calendário de fechamento com dono e critério de conclusão não aparecem em ninguém. Aplicado em 21/12: carrossel de aging no Instagram e carrossel de fechamento mensal no LinkedIn.
+
+### Plano da semana 21/12 a 27/12 (content-strategy)
+- Seg 21/12: IG carrossel aging e inadimplência (cobrança, dados, benefício alerta cedo, CTA DASH) + stories (reforço + apresentação semanal do diagnóstico online); LI carrossel fechamento mensal (financeiro/controladoria, automação, benefício prazo e controle).
+- Ter 22/12: stories de RH (controle de ponto: marcações inconsistentes tratadas antes da folha) e de compras (cotação com três fornecedores registrada no fluxo).
+- Qua 23/12: IG Reel de cadastros (cadastro de clientes sem duplicidade: CNPJ validado, campos obrigatórios, aprovação; CTA ROBÔ); LI vídeo CSC e fluxo de reembolso de despesas (financeiro/RH, CTA diagnóstico).
+- Qui 24/12: stories de operação/estoque e de CSC; LI carrossel de dados da carteira de clientes (comercial: concentração, recorrência, clientes sem compra há 90 dias).
+- Sex 25/12: IG Reel de RH (admissão ou ponto, CTA ROBÔ) + resumo semanal.
+- Sáb 26/12: IG carrossel de visão de gestão (o que é um CSC e quando a empresa precisa de um, foco em catálogo e filas; CTA CSC) + stories.
+- Dom 27/12: IG Reel do método aplicado a compras (aprovação por alçada; CTA CSC) + stories.
+- Alcance segue baixo (3 a 42 por peça na última semana, nenhum comentário ou salvamento). O Reel de férias (20/12) teve 42, o maior da semana; o de aprovação de compras (09/12) segue o maior dos 30 dias (120). Reels com pergunta concreta no gancho seguem como padrão.

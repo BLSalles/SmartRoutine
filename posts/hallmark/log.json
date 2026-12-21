@@ -1,5 +1,32 @@
 [
  {
+  "theme": "vantage",
+  "shape": "social sequence",
+  "entry": "carrossel 2026-12-21 + stories 2026-12-21",
+  "axes": "dark/grotesk-sans/chromatic-lime",
+  "hero": "hook over one measured figure in corner ticks",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "photos": [],
+  "sections": [
+   "capa",
+   "problema",
+   "mapear",
+   "padronizar",
+   "automatizar",
+   "medir",
+   "cta"
+  ],
+  "signature": "receivables read as a survey, only what is past 60 days lit in lime",
+  "waived": [
+   "46a"
+  ],
+  "prompt": "Aging do contas a receber e inadimplência (cobrança, dados)",
+  "date": "2026-12-21",
+  "mode": "build"
+ },
+ {
   "theme": "furrow",
   "shape": "social sequence",
   "entry": "stories 2026-12-20",

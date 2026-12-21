@@ -1,0 +1,13 @@
+Em que dia útil o seu financeiro fecha o mês?
+
+Quando o fechamento depende de extratos lançados à mão e de provisões que chegam por e-mail, cada etapa espera a anterior, e a pendência só aparece na véspera da reunião de resultados.
+
+Em um projeto de fechamento mensal, mapeamos cada tarefa, quem a executa, em qual sistema e de quem ela depende. Padronizamos um calendário de fechamento, com prazo, responsável e critério de conclusão por tarefa. Automatizamos as importações e consolidações do primeiro dia útil, com log e divergências encaminhadas ao responsável. Medimos o fechamento em um painel de prazos, divergências e lançamentos devolvidos.
+
+Para dimensionar: 3 pessoas × 6 h por dia × 4 dias = 72 h por mês de conferência, digitação e montagem de relatório (exemplo). Parte desse tempo pode voltar para a análise do resultado.
+
+Um ponto prático para hoje: liste as tarefas do último fechamento e anote, ao lado de cada uma, o responsável e a tarefa da qual ela depende. As esperas aparecem na primeira leitura.
+
+Deseja um diagnóstico gratuito? Faça o diagnóstico online em https://blsalles.github.io/SmartRoutine/diagnostico/ , envie uma mensagem para a página ou fale conosco pelo WhatsApp: https://wa.me/5511956996426. Preço sob consulta, após o diagnóstico.
+
+#financeiro #automacao #gestaodeprocessos #controladoria #pme

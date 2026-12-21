@@ -1,5 +1,33 @@
 [
  {
+  "theme": "console",
+  "shape": "social sequence",
+  "entry": "linkedin 2026-12-21",
+  "axes": "dark/grotesk-sans/chromatic-amber",
+  "hero": "hook over one reading, the closing day",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "photos": [],
+  "sections": [
+   "capa",
+   "problema",
+   "mapear",
+   "padronizar",
+   "automatizar",
+   "conta",
+   "medir",
+   "cta"
+  ],
+  "signature": "month-end close as an audit trail, amber for the owner, cool for what the routine measured",
+  "waived": [
+   "46a"
+  ],
+  "prompt": "Fechamento mensal do financeiro (automação, método)",
+  "date": "2026-12-21",
+  "mode": "build"
+ },
+ {
   "theme": "dose",
   "shape": "document carousel",
   "sections": [

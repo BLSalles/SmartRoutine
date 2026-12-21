@@ -1,0 +1,13 @@
+Quanto do seu contas a receber está vencido há mais de 60 dias?
+
+Em muitas empresas, o atraso só aparece no fechamento: os títulos são exportados do ERP uma vez por mês e a planilha de cobrança é atualizada à mão. Quando o número aparece, o cliente já acumula duas ou três parcelas.
+
+Em um projeto de aging e inadimplência, primeiro mapeamos de onde vem cada título e cada baixa. Depois, padronizamos uma regra única de faixas (a vencer, 1 a 30, 31 a 60, 61 a 90 e acima de 90 dias), de contagem e de tratamento das renegociações. Em seguida, automatizamos a carga diária do ERP e do extrato, com log e aviso ao financeiro quando um cliente acumula títulos vencidos. Por fim, o painel mostra a carteira por faixa, o prazo médio de recebimento e o percentual vencido.
+
+Com isso, o atraso é visto no dia em que acontece, e as decisões de cobrança, limite de crédito e caixa partem do mesmo número.
+
+Entregamos o mapa do processo, a regra de aging documentada, a carga automática e o painel que se atualiza sozinho.
+
+Comente DASH ou fale conosco pelo direct para um diagnóstico gratuito dos seus dados. Faça o diagnóstico online pelo link da bio.
+
+#analisededados #dashboard #powerbi #contasareceber #cobranca #financeiro #pme

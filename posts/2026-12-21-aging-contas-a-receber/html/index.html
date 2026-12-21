@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, carrossel de 21/12</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+
+<section class="frame" id="s1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">1/7</span></div>
+  <h1>Quanto do seu contas a receber está vencido há mais de 60 dias?</h1>
+  <p class="lede">Como estruturamos o painel de aging e inadimplência para que o financeiro acompanhe a carteira toda semana.</p>
+  <div class="ticks measure">
+    <span class="k">Vencido há mais de 60 dias (exemplo)</span>
+    <span class="v">R$ 46 mil</span>
+    <span class="s">18 títulos de 7 clientes</span>
+  </div>
+</section>
+
+<section class="frame" id="s2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">2/7</span></div>
+  <h2>Em muitas empresas, o atraso só aparece no fechamento</h2>
+  <div class="list">
+    <div class="item"><span class="n">1</span><p class="w">O relatório de títulos é <b>exportado do ERP</b> uma vez por mês</p></div>
+    <div class="item"><span class="n">2</span><p class="w">A planilha de cobrança é <b>atualizada à mão</b>, por quem tiver tempo</p></div>
+    <div class="item"><span class="n">3</span><p class="w">Os acordos com clientes ficam <b>registrados no e-mail</b></p></div>
+  </div>
+  <p class="lede">Quando o vencido aparece, o cliente já acumula duas ou três parcelas, e a cobrança começa tarde.</p>
+</section>
+
+<section class="frame" id="s3" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">3/7</span></div>
+  <h2>Primeiro, mapeamos de onde vem cada título</h2>
+  <div class="list">
+    <div class="item"><span class="n">1</span><p class="w"><b>Títulos em aberto</b> no ERP, por cliente e vencimento</p></div>
+    <div class="item"><span class="n">2</span><p class="w"><b>Baixas</b> do extrato bancário e do retorno de boletos</p></div>
+    <div class="item found"><span class="n">3</span><p class="w"><b>Renegociações</b> registradas fora do sistema</p></div>
+    <div class="item"><span class="n">4</span><p class="w"><b>Quem cobra</b>, em que momento e por qual canal</p></div>
+  </div>
+  <p class="note">Entregável: o mapa do contas a receber e a lista de gargalos</p>
+</section>
+
+<section class="frame" id="s4" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">4/7</span></div>
+  <h2>Depois, definimos uma regra única de aging</h2>
+  <div class="panel">
+    <div class="top"><span>Regra do aging</span><span class="x">exemplo</span></div>
+    <div class="row"><span class="k">Faixas</span><span class="v">A vencer, 1 a 30, 31 a 60, 61 a 90 e acima de 90 dias</span></div>
+    <div class="row"><span class="k">Contagem</span><span class="v">Dias corridos desde o vencimento original</span></div>
+    <div class="row"><span class="k">Renegociação</span><span class="v">Novo título, com vínculo ao título de origem</span></div>
+    <div class="row"><span class="k">Baixa</span><span class="v">Somente com o crédito identificado no extrato</span></div>
+  </div>
+  <p class="lede">Com a regra documentada, o financeiro, o comercial e a diretoria leem o mesmo atraso.</p>
+</section>
+
+<section class="frame" id="s5" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">5/7</span></div>
+  <h2>Em seguida, o painel se atualiza sozinho</h2>
+  <div class="panel">
+    <div class="top"><span>Carga diária do painel</span><span class="x">exemplo</span></div>
+    <div class="row t"><span class="k">06:00</span><span class="v">Importa os títulos em aberto do ERP</span></div>
+    <div class="row t"><span class="k">06:05</span><span class="v">Importa o extrato e o retorno de boletos</span></div>
+    <div class="row t"><span class="k">06:10</span><span class="v">Confirma as baixas e recalcula as faixas</span></div>
+    <div class="row t alert"><span class="k">06:12</span><span class="v">Cliente com três títulos vencidos: aviso ao financeiro</span></div>
+    <div class="row t"><span class="k">06:15</span><span class="v">Painel publicado, com data e hora da carga</span></div>
+  </div>
+  <p class="lede">Cada execução fica registrada em log, e a exceção chega ao responsável no mesmo dia.</p>
+</section>
+
+<section class="frame" id="s6" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">6/7</span></div>
+  <h2>Toda segunda, a carteira inteira em uma tela</h2>
+  <div class="panel">
+    <div class="top"><span>Aging do contas a receber</span><span class="x">exemplo</span></div>
+    <div class="bars">
+      <div class="bar"><span class="k">A vencer</span><span class="track"><span class="fill" style="display:block;width:100%"></span></span><span class="v">R$ 312 mil</span></div>
+      <div class="bar"><span class="k">1 a 30</span><span class="track"><span class="fill" style="display:block;width:19%"></span></span><span class="v">R$ 58 mil</span></div>
+      <div class="bar"><span class="k">31 a 60</span><span class="track"><span class="fill" style="display:block;width:7%"></span></span><span class="v">R$ 21 mil</span></div>
+      <div class="bar found"><span class="k">61 a 90</span><span class="track"><span class="fill" style="display:block;width:6%"></span></span><span class="v">R$ 19 mil</span></div>
+      <div class="bar found"><span class="k">Acima de 90</span><span class="track"><span class="fill" style="display:block;width:9%"></span></span><span class="v">R$ 27 mil</span></div>
+    </div>
+    <div class="pair">
+      <div><span class="k">Prazo médio de recebimento</span><span class="v">41 dias</span></div>
+      <div><span class="k">Vencido há mais de 30 dias</span><span class="v">15%</span></div>
+    </div>
+  </div>
+  <p class="lede">A diretoria percebe o atraso cedo e decide cobrança, limite de crédito e caixa com o mesmo número.</p>
+</section>
+
+<section class="frame" id="s7" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">7/7</span></div>
+  <h2>A sua empresa sabe hoje quanto está vencido?</h2>
+  <div class="method"><span>Mapear</span><span>Padronizar</span><span>Automatizar</span><span class="on">Medir</span></div>
+  <p class="lede">Entregamos o mapa do processo, a regra de aging documentada, a carga automática com log e o painel que se atualiza sozinho.</p>
+  <button class="key">Comente DASH</button>
+  <div class="end">
+    <p>Ou fale conosco pelo direct para um diagnóstico gratuito dos seus dados.</p>
+    <p>Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

@@ -122,3 +122,20 @@ Fonte: https://www.omie.com.br/blog/gestao-de-comissao-via-erp-automatize-e-evit
 - Fato observado: explica o "gatilho" da comissão (na emissão da nota ou na liquidação do título) e o estorno proporcional de devoluções e cancelamentos.
 - Fato observado: benefícios: transparência para o vendedor, menos conferência no financeiro, registro auditável e escala ("o mesmo esforço com 1 ou 100 vendedores"). CTA: "Faça seu diagnóstico com a Omie" e teste grátis.
 - Inferência: o tema de comissão é tratado como recurso de ERP; para quem não usa esse ERP (ou usa planilha paralela ao ERP), sobra o espaço da consultoria que padroniza a regra e automatiza sobre o sistema existente.
+
+## Pesquisa de 21/12/2026 (segunda)
+
+### Kondado (relatório de contas a receber para Power BI, Conta Azul)
+Fonte: https://kondado.io/en/reports_pages/dashboard-conta-azul-power-bi-contas-a-receber.html
+- Observado: modelo pronto de contas a receber com total a receber, a vencer, vencido, taxa de inadimplência, prazo médio de recebimento e gráfico por faixa de tempo ("0-30 dias, 30-60 dias"); subpágina de inadimplência mensal. Promete configuração pronta após conectar os dados e conexão direta sem planilha intermediária. CTA: teste gratuito de 14 dias; planos a partir de US$ 19/mês.
+- Inferência: produto de autosserviço, preso a um ERP específico. Não trata a regra do aging (contagem, renegociação, baixa) nem o processo de cobrança por trás do número.
+
+### Oito Leme (consultoria financeira, anúncio no oHub)
+Fonte: https://www.ohub.com.br/anuncio/diagnastico-financeiro-gratuito-para-pme-83718
+- Observado: "diagnóstico financeiro gratuito" para PMEs B2B, que separa problema sistêmico (sistemas e integração) de problema de processo (pessoas e fluxo); depois, reestruturação de 90 dias com contas a pagar e a receber, conciliação diária e equipe. CTA: site e orçamento pelo oHub; "Você decide depois do diagnóstico se faz sentido seguir". Selo "Top 10" do diretório.
+- Inferência: posicionamento próximo ao da SmartRoutine (diagnóstico gratuito + processo), mas sem entregáveis descritos no diagnóstico e com prazo prometido.
+
+### Conteúdo de fechamento mensal (Omie, Jornal Contábil)
+Fontes: https://www.omie.com.br/blog/erp-integrado-como-acelerar-o-fechamento-contabil-mensal/ , https://jornalcontabil.com.br/noticia/automacao-de-processos-em-fechamentos-remotos/
+- Observado: o tema "acelerar o fechamento" aparece como argumento de venda de ERP (Omie) e como artigo genérico de automação.
+- Inferência: ninguém na amostra mostra um calendário de fechamento com responsáveis e critério de conclusão, nem o painel de prazos do próprio fechamento.
