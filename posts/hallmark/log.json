@@ -1,5 +1,15 @@
 [
  {
+  "theme": "console",
+  "shape": "social sequence",
+  "entry": "stories 2026-12-22",
+  "format": "stories 9:16",
+  "signature": "reembolso como registro de auditoria: âmbar para pessoa, azul para o fluxo",
+  "prompt": "stories: fluxo de aprovação de reembolso e roteiro de desligamento",
+  "date": "2026-12-22",
+  "mode": "build"
+ },
+ {
   "theme": "vantage",
   "shape": "social sequence",
   "entry": "carrossel 2026-12-21 + stories 2026-12-21",
@@ -294,21 +304,6 @@
   "signature": "loose spreadsheet sheets on felt beside a cotton answer card stamped atualizado às 7h in coral",
   "prompt": "Stories quanto você vendeu ontem + 4 sinais dashboard",
   "post": "posts/stories/2026-12-03",
-  "mode": "build"
- },
- {
-  "date": "2026-12-02",
-  "format": "reel+stories",
-  "shape": "social sequence",
-  "theme": "cobalt",
-  "axes": "light/grotesk-sans/cool",
-  "hero": "hook set large",
-  "nav": "wordmark only",
-  "footer": "none",
-  "imagery": "none",
-  "signature": "ASCII field of messy office data resolving into a ruled sheet, keycap tray pressing one task per scene",
-  "prompt": "Reel 5 tarefas de escritório que um robô faz por você",
-  "post": "posts/2026-12-02-5-tarefas-robo",
   "mode": "build"
  }
 ]
