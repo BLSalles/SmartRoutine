@@ -5,3 +5,4 @@
 Hallmark: Console (deal 1/3, seed stories-fluxo-aprova-reembolso-e26f·34d410c3·2026-12-22·r0), colourway graphite.
 Assinatura: o reembolso como registro de auditoria que se escreve sozinho, âmbar para cada pessoa e azul para cada etapa do fluxo.
 Comentários: nenhum nos últimos 30 dias. DMs: leitura continua bloqueada no Windsor (sem permissão instagram_business_manage_messages).
+Publicados em 22/12/2026: story_01 media id 18150777139588298; story_02 media id 18102856004553405.
