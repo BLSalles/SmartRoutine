@@ -1,5 +1,15 @@
 [
  {
+  "theme": "blueprint",
+  "shape": "social sequence",
+  "format": "stories 9:16",
+  "axes": "mid/geometric-sans/neutral",
+  "signature": "processo como prancha de registro com estágios numerados",
+  "prompt": "stories 23/12 cadastro de clientes e cotação de compras",
+  "date": "2026-12-23",
+  "mode": "build"
+ },
+ {
   "theme": "console",
   "shape": "social sequence",
   "entry": "stories 2026-12-22",
@@ -289,21 +299,6 @@
   "signature": "night instrument readout, each business question answered by one lit orange row, stamped atualizado 07:00 BRT",
   "prompt": "Reel perguntas que os dados da sua empresa já respondem",
   "post": "posts/2026-12-04-perguntas-dados",
-  "mode": "build"
- },
- {
-  "date": "2026-12-03",
-  "format": "stories",
-  "shape": "social sequence",
-  "theme": "coral",
-  "axes": "light/grotesk-sans/warm",
-  "hero": "question set large",
-  "nav": "wordmark only",
-  "footer": "none",
-  "imagery": "none",
-  "signature": "loose spreadsheet sheets on felt beside a cotton answer card stamped atualizado às 7h in coral",
-  "prompt": "Stories quanto você vendeu ontem + 4 sinais dashboard",
-  "post": "posts/stories/2026-12-03",
   "mode": "build"
  }
 ]

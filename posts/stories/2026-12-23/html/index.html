@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, stories de 23/12</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+
+<section class="frame" id="story1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h1>O mesmo cliente cadastrado duas vezes?</h1>
+  <div class="reg">
+    <div class="top"><span>Regra do cadastro de clientes</span><span class="tag">exemplo</span></div>
+    <div class="row"><span class="n">01</span><span class="r">CNPJ</span><span class="v">chave única</span></div>
+    <div class="row"><span class="n">02</span><span class="r">Campos</span><span class="v">obrigatórios</span></div>
+    <div class="row"><span class="n">03</span><span class="r">Endereço</span><span class="v">preenchido pelo CEP</span></div>
+    <div class="row"><span class="n">04</span><span class="r">Aprovação</span><span class="v">pelo financeiro</span></div>
+  </div>
+  <p class="lede">Primeiro, padronizamos a regra do cadastro. Depois, o robô confere CNPJ e duplicidade antes de gravar o cliente no ERP.</p>
+  <p class="note">Veja o Reel novo no perfil.</p>
+  <p class="note go">Faça o diagnóstico online pelo link da bio</p>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h1>A cotação de cada compra fica registrada?</h1>
+  <div class="reg">
+    <div class="top"><span>Cotação de compra</span><span class="tag">exemplo</span></div>
+    <div class="row"><span class="n">01</span><span class="r">Solicitação</span><span class="v">com especificação</span></div>
+    <div class="row"><span class="n">02</span><span class="r">Fornecedores</span><span class="v">três consultados</span></div>
+    <div class="row"><span class="n">03</span><span class="r">Mapa comparativo</span><span class="v">preço e prazo</span></div>
+    <div class="row"><span class="n">04</span><span class="r">Aprovação</span><span class="v">pela alçada</span></div>
+  </div>
+  <p class="lede">Padronizamos o número mínimo de cotações e o mapa comparativo. A escolha do fornecedor fica justificada e pronta para auditoria.</p>
+  <p class="note">Responda este story e conte como é a sua rotina de compras.</p>
+  <p class="note go">Faça o diagnóstico online pelo link da bio</p>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+O mesmo cliente aparece em dois cadastros? A duplicidade leva a boleto no cadastro errado e a relatório de vendas que não fecha.
+
+Em um projeto de cadastro de clientes, primeiro mapeamos por onde cada cadastro entra. Depois, padronizamos a regra: CNPJ como chave única, campos obrigatórios e aprovação pelo financeiro. Em seguida, o robô confere o CNPJ e a duplicidade antes de gravar no ERP, com log de cada inclusão. Por fim, medimos as duplicidades por origem. Os valores do vídeo são exemplos.
+
+Comente ROBÔ ou fale conosco pelo direct. Faça o diagnóstico online pelo link da bio.
+
+#automacao #cadastros #gestaodeprocessos #rpa #pme #reels
