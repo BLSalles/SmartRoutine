@@ -10,3 +10,4 @@ Cenas: gancho (comprovante no e-mail, limite conferido à mão, título digitado
 Revisão: 1 rodada (chip "Comprovante anexado" trocado por "Comprovante no e-mail", para deixar clara a dor). Sem IA, sem Lecom, sem clientes, linguagem formal.
 Legenda: caption.txt.
 Próximos: 24/12 (quinta) carrossel de dados da carteira de clientes (comercial).
+Publicado em 23/12/2026 (URL raw aceita): urn:li:ugcPost:7541459102682763266.
