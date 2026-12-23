@@ -9,3 +9,4 @@
 - Cenas: gancho (chips: CNPJ digitado à mão, duas grafias do nome, boleto no cadastro errado) → Mapear → Padronizar (CNPJ chave única, campos obrigatórios, endereço pelo CEP, aprovação pelo financeiro) → Automatizar (exemplo) → Medir (duplicidades por origem, exemplo) → CTA "Comente ROBÔ" + diagnóstico online no link da bio.
 - Revisão: 1 rodada (título do gancho encostava nas bordas: trocado por "em dois cadastros?" a 104 px; "Nenhuma" virou "Nenhuma encontrada"). Sem IA, sem Lecom, sem clientes, linguagem formal.
 - Legenda: caption.txt.
+- Publicado em 23/12/2026 (URL raw aceita): media id 17993098658879202.

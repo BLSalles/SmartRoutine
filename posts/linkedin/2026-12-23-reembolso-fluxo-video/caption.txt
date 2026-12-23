@@ -1,0 +1,13 @@
+O reembolso de despesas da sua empresa ainda chega por e-mail, com o comprovante anexado e a aprovação em uma resposta solta?
+
+Nesse formato, ninguém sabe em que etapa está cada pedido. O financeiro confere o limite da política à mão e digita o título no ERP, um pedido por vez.
+
+Em um projeto de fluxo de aprovação de reembolso, seguimos o método SmartRoutine. Primeiro, mapeamos o caminho real do pedido: colaborador, gestor, financeiro e ERP. Depois, padronizamos a política: comprovante obrigatório, centro de custo informado, limite por tipo de despesa e prazo de cada etapa definido em SLA. Em seguida, o pedido passa a entrar por um formulário único na plataforma de BPM: o formulário confere o limite, o gestor aprova no fluxo e o título é lançado no ERP sem redigitação. Por fim, medimos o tempo médio de cada etapa, toda semana.
+
+O ganho é controle. Cada pedido mostra quem pediu, quem aprovou e quando, e o tempo por etapa revela onde está o gargalo. Esse mesmo desenho é a base de um CSC, que reúne as solicitações de várias áreas em um canal único.
+
+Um ponto prático para hoje: registre o limite de cada tipo de despesa em uma única tabela. Sem ela, não há regra que o fluxo possa aplicar.
+
+Deseja um diagnóstico gratuito? Faça o diagnóstico online em https://blsalles.github.io/SmartRoutine/diagnostico/ , envie uma mensagem para a página ou fale conosco pelo WhatsApp: https://wa.me/5511956996426. Preço sob consulta, após o diagnóstico.
+
+#bpm #csc #gestaodeprocessos #financeiro #pme
