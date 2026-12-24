@@ -1,5 +1,29 @@
 [
  {
+  "shape": "social sequence",
+  "theme": "furrow",
+  "axes": "light/grotesk-sans/warm",
+  "hero": "hook over notebook card",
+  "nav": "wordmark",
+  "footer": "none",
+  "imagery": "none",
+  "photos": [],
+  "entry": "stories 2026-12-24",
+  "fingerprint": "furrow-notebook-card-stories",
+  "sections": [
+   "story1",
+   "story2"
+  ],
+  "signature": "cada processo como cartão de caderneta, laranja para o que pede ação e verde para o que está em dia",
+  "waived": [
+   "46a",
+   "26b"
+  ],
+  "prompt": "stories: contrato de experiência no RH e fluxo de caixa projetado no financeiro",
+  "date": "2026-12-24",
+  "mode": "build"
+ },
+ {
   "theme": "blueprint",
   "shape": "social sequence",
   "format": "stories 9:16",
@@ -284,21 +308,6 @@
   "signature": "scattered points settling into the rising bars of the SmartRoutine mark, the tallest crowned by a cyan check",
   "prompt": "Capa do LinkedIn da SmartRoutine",
   "post": "posts/linkedin/capa",
-  "mode": "build"
- },
- {
-  "date": "2026-12-04",
-  "format": "reel+stories",
-  "shape": "social sequence",
-  "theme": "rim",
-  "axes": "dark/grotesk-sans/warm",
-  "hero": "question set large",
-  "nav": "wordmark only",
-  "footer": "none",
-  "imagery": "none",
-  "signature": "night instrument readout, each business question answered by one lit orange row, stamped atualizado 07:00 BRT",
-  "prompt": "Reel perguntas que os dados da sua empresa já respondem",
-  "post": "posts/2026-12-04-perguntas-dados",
   "mode": "build"
  }
 ]
