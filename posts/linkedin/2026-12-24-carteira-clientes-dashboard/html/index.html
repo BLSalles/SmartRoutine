@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Carrossel da SmartRoutine sobre o painel da carteira de clientes para o comercial.">
+<title>SmartRoutine, carteira de clientes</title>
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+
+<section class="page cover" id="p1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h1>Quais clientes pararam de comprar sem que ninguém percebesse?</h1>
+  <p class="lede">Painel da carteira de clientes para o comercial, construído em quatro etapas.</p>
+</section>
+
+<section class="page" id="p2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div><span class="folio">2/8</span>
+  <h2>O afastamento aparece tarde</h2>
+  <div class="list">
+    <div class="it"><span class="k">Relatório</span><span class="v">Montado à mão no fim do mês, a partir de exportações do ERP</span></div>
+    <div class="it"><span class="k">Acompanhamento</span><span class="v">Cada vendedor mantém a própria lista, em planilhas diferentes</span></div>
+    <div class="it"><span class="k">Sinal</span><span class="v">O cliente que espaçou as compras só aparece quando o faturamento cai</span></div>
+  </div>
+  <p class="body">Nesse momento, ele pode já estar comprando de outro fornecedor.</p>
+</section>
+
+<section class="page" id="p3" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div><span class="folio">3/8</span>
+  <p class="step">Etapa 1, mapear</p>
+  <h2>De onde vem cada dado da carteira</h2>
+  <div class="list">
+    <div class="it"><span class="k">Pedidos e notas</span><span class="v">ERP, por cliente e por data de emissão</span></div>
+    <div class="it"><span class="k">Vendedor responsável</span><span class="v">Cadastro do cliente ou planilha do comercial</span></div>
+    <div class="it"><span class="k">Títulos em aberto</span><span class="v">Contas a receber, para separar atraso de afastamento</span></div>
+  </div>
+  <p class="body">Entregável: o mapa das fontes e das regras que cada área usa hoje.</p>
+</section>
+
+<section class="page" id="p4" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div><span class="folio">4/8</span>
+  <p class="step">Etapa 2, padronizar</p>
+  <h2>Uma definição única para toda a empresa</h2>
+  <div class="list">
+    <div class="it"><span class="k">Cliente ativo</span><span class="v">Comprou nos últimos 90 dias (exemplo)</span></div>
+    <div class="it"><span class="k">Ciclo de compra</span><span class="v">Intervalo médio entre os pedidos de cada cliente</span></div>
+    <div class="it"><span class="k">Responsável</span><span class="v">Um vendedor por cliente, registrado no cadastro</span></div>
+    <div class="it"><span class="k">Data de corte</span><span class="v">A mesma para o comercial e para a diretoria</span></div>
+  </div>
+</section>
+
+<section class="page" id="p5" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div><span class="folio">5/8</span>
+  <p class="step">Etapa 3, automatizar</p>
+  <h2>A carga roda sozinha toda manhã</h2>
+  <div class="list">
+    <div class="it"><span class="k">Carga diária</span><span class="v">Pedidos e notas do ERP, com registro em log</span></div>
+    <div class="it"><span class="k">Cálculo</span><span class="v">Dias desde a última compra, comparados ao ciclo do cliente</span></div>
+    <div class="it"><span class="k">Alerta</span><span class="v">Aviso ao vendedor quando o cliente passa de 1,5 vez o seu ciclo (exemplo)</span></div>
+  </div>
+</section>
+
+<section class="page" id="p6" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div><span class="folio">6/8</span>
+  <p class="step">Etapa 4, medir</p>
+  <h2>A carteira lida cliente por cliente</h2>
+  <div class="ticks">
+    <table class="log">
+      <caption>Carteira de clientes (exemplo)</caption>
+      <thead><tr><th>Cliente</th><th class="n">Ciclo</th><th class="n">Sem comprar</th><th class="n">Situação</th></tr></thead>
+      <tbody>
+        <tr><td>Cliente A</td><td class="n">30 <span class="u">dias</span></td><td class="n">52 <span class="u">dias</span></td><td class="n"><span class="found">Em alerta</span></td></tr>
+        <tr><td>Cliente B</td><td class="n">15 <span class="u">dias</span></td><td class="n">9 <span class="u">dias</span></td><td class="n"><span class="calm">No ciclo</span></td></tr>
+        <tr><td>Cliente C</td><td class="n">45 <span class="u">dias</span></td><td class="n">38 <span class="u">dias</span></td><td class="n"><span class="calm">No ciclo</span></td></tr>
+        <tr><td>Cliente D</td><td class="n">20 <span class="u">dias</span></td><td class="n">33 <span class="u">dias</span></td><td class="n"><span class="found">Em alerta</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="body">O painel também mostra clientes ativos, ticket médio e faturamento por vendedor.</p>
+</section>
+
+<section class="page" id="p7" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div><span class="folio">7/8</span>
+  <h2>O que a empresa ganha</h2>
+  <div class="ticks">
+    <p class="figure">60 <span class="u">h/mês</span></p>
+    <p class="calc">5 vendedores × 3 h por semana montando a lista de contatos × 4 semanas</p>
+    <p class="tag">exemplo</p>
+  </div>
+  <p class="body">O vendedor procura o cliente certo antes que ele se afaste, e o comercial e a diretoria discutem a carteira a partir do mesmo número.</p>
+</section>
+
+<section class="page" id="p8" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div><span class="folio">8/8</span>
+  <h2>Diagnóstico gratuito da sua carteira</h2>
+  <div class="contact">
+    <p><span class="k">Diagnóstico online</span><span class="v">blsalles.github.io/SmartRoutine/diagnostico</span></p>
+    <p><span class="k">WhatsApp</span><span class="v">wa.me/5511956996426</span></p>
+    <p><span class="k">Investimento</span><span class="v">Sob consulta, após o diagnóstico</span></p>
+  </div>
+  <div class="endmark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.page').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

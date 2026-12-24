@@ -1,0 +1,13 @@
+Quais clientes da sua carteira deixaram de comprar nos últimos 60 dias? Em muitas empresas, essa resposta só aparece quando o faturamento do mês já caiu.
+
+O motivo costuma ser o mesmo: o relatório é montado à mão no fim do mês, e cada vendedor acompanha a própria lista em uma planilha diferente. O cliente que espaçou as compras passa despercebido até que seja tarde.
+
+Em um projeto de painel da carteira de clientes, primeiro mapeamos de onde vem cada dado: pedidos e notas do ERP, vendedor responsável no cadastro e títulos em aberto no contas a receber, para separar atraso de afastamento. Depois, padronizamos as definições: o que é cliente ativo, qual é o ciclo de compra de cada cliente e qual é a data de corte. Em seguida, a carga roda toda manhã, compara os dias sem compra ao ciclo de cada cliente e avisa o vendedor quando o intervalo passa do limite, com registro em log. Por fim, o painel mostra a carteira cliente por cliente, além de clientes ativos, ticket médio e faturamento por vendedor.
+
+Um ponto prático para aplicar hoje: calcule o intervalo médio entre os pedidos dos seus 20 maiores clientes. Quem já passou de 1,5 vez esse intervalo merece um contato nesta semana.
+
+Na conta de exemplo, 5 vendedores que gastam 3 h por semana montando a lista de contatos somam 60 h no mês.
+
+Deseja um diagnóstico gratuito? Faça o diagnóstico online em https://blsalles.github.io/SmartRoutine/diagnostico/ , envie uma mensagem para a página ou fale conosco pelo WhatsApp: https://wa.me/5511956996426. Preço sob consulta, após o diagnóstico.
+
+#analisededados #powerbi #comercial #dashboard #pme

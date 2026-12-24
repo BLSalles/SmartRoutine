@@ -1,0 +1,62 @@
+/* Hallmark · shape: document carousel (8 pages 4:5) · genre: modern-minimal · theme: Vantage (deal 2/3, seed carrossel-linkedin-dashboard-carteira-c759·5b24ed80·2026-12-24·r0) · job: hire · draw: none (social format, no page draw)
+ * hero: the hook set light and large on the blue-black ground · nav: wordmark only · footer: wordmark and contact on the last page · imagery: none, the customer portfolio log and the measured figures built in HTML · signature: the customer portfolio read like a scan log, every customer a measured row, lime only on the customer the routine found drifting away · vantage: none/steel (no point cloud: a document page carries the log and the measured figure from the Range)
+ * axes: dark/grotesk-sans/chromatic-lime · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, the portfolio and the account are illustrative, so each page that shows them says "exemplo" */
+/* waive 46a: no figure is claimed as a result; every table and account is labelled "exemplo" */
+/* waive 26b: static document pages, no interactive controls */
+@import url("./tokens.css");
+@import url("./base.css");
+
+@font-face { font-family: "Geologica"; font-weight: 200; src: url("fonts/geologica-latin-200-normal.woff2") format("woff2"); }
+@font-face { font-family: "Geologica"; font-weight: 300; src: url("fonts/geologica-latin-300-normal.woff2") format("woff2"); }
+@font-face { font-family: "Geologica"; font-weight: 400; src: url("fonts/geologica-latin-400-normal.woff2") format("woff2"); }
+
+:root { --page-w: 1080px; --page-h: 1350px; --edge: 96px; --s-head: 78px; --s-cover: 96px; --s-lead: 36px; --s-body: 32px; --s-label: 26px; }
+
+html, body { overflow-x: clip; }
+body { margin: 0; width: var(--page-w); height: var(--page-h); background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-weight: 300; }
+.page { position: relative; box-sizing: border-box; width: var(--page-w); height: var(--page-h); padding: 152px var(--edge) 120px; display: flex; flex-direction: column; gap: var(--space-xl); background: var(--color-paper); }
+.page[hidden] { display: none; }
+.page > * { flex-shrink: 0; }
+.mark { position: absolute; top: 64px; left: var(--edge); display: flex; align-items: center; gap: var(--space-sm); font-size: var(--s-label); font-weight: 400; color: var(--color-ink-2); }
+.mark img { width: 44px; height: 44px; }
+.folio { position: absolute; top: 72px; right: var(--edge); font-size: var(--s-label); font-weight: 400; color: var(--color-muted); font-variant-numeric: tabular-nums; }
+h1, h2 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); line-height: 1.04; color: var(--color-ink); overflow-wrap: break-word; min-width: 0; }
+h1 { font-size: var(--s-cover); }
+h2 { font-size: var(--s-head); }
+p { margin: 0; }
+.lede { font-size: var(--s-lead); line-height: 1.45; color: var(--color-ink-2); max-width: 30ch; }
+.body { font-size: var(--s-body); line-height: 1.5; color: var(--color-ink-2); }
+.step { font-size: var(--s-label); font-weight: 400; color: var(--color-muted); }
+.cover { justify-content: flex-end; padding-bottom: 140px; }
+
+.list { border-top: var(--rule-hair) solid var(--color-rule-2); }
+.list .it { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: var(--space-lg); padding: var(--space-lg) 0; border-bottom: var(--rule-hair) solid var(--color-rule); font-size: var(--s-body); line-height: 1.35; }
+.list .k { font-weight: 400; color: var(--color-ink); }
+.list .v { color: var(--color-ink-2); }
+
+.ticks { position: relative; padding: var(--space-xl); }
+.ticks::before { content: ""; position: absolute; inset: 0; pointer-events: none; border: var(--rule-hair) solid var(--color-rule-2);
+  -webkit-mask: conic-gradient(at var(--tick) var(--tick), transparent 75%, var(--color-ink) 0) 0 0 / calc(100% - var(--tick)) calc(100% - var(--tick));
+  mask: conic-gradient(at var(--tick) var(--tick), transparent 75%, var(--color-ink) 0) 0 0 / calc(100% - var(--tick)) calc(100% - var(--tick)); --tick: 22px; }
+
+.log { width: 100%; border-collapse: collapse; font-size: 30px; }
+.log caption { caption-side: top; text-align: left; padding-bottom: var(--space-md); font-size: var(--s-label); font-weight: 400; color: var(--color-muted); }
+.log th { text-align: left; font-weight: 400; font-size: var(--s-label); color: var(--color-muted); padding: 0 0 var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule-2); }
+.log td { padding: var(--space-lg) 0; border-bottom: var(--rule-hair) solid var(--color-rule); color: var(--color-ink-2); }
+.log .n { text-align: right; font-variant-numeric: tabular-nums; font-weight: 400; color: var(--color-ink); }
+.log th.n { color: var(--color-muted); }
+.log .u { color: var(--color-muted); font-size: 0.75em; }
+.found { display: inline-block; padding: var(--space-xs) 20px; border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-ink); font-weight: 400; font-size: 26px; }
+.calm { color: var(--color-muted); font-size: 26px; }
+
+.figure { font-size: 168px; font-weight: 200; letter-spacing: -0.04em; line-height: 0.95; font-variant-numeric: tabular-nums; color: var(--color-ink); }
+.figure .u { font-size: 48px; font-weight: 300; letter-spacing: 0; color: var(--color-muted); }
+.calc { font-size: var(--s-body); color: var(--color-ink-2); font-variant-numeric: tabular-nums; }
+.tag { font-size: var(--s-label); color: var(--color-muted); }
+
+.contact { display: grid; gap: var(--space-md); font-size: var(--s-body); line-height: 1.4; }
+.contact .k { display: block; font-size: var(--s-label); color: var(--color-muted); font-weight: 400; }
+.contact .v { color: var(--color-ink); font-weight: 400; overflow-wrap: anywhere; }
+.endmark { display: flex; align-items: center; gap: var(--space-md); font-size: 40px; font-weight: 300; color: var(--color-ink); margin-top: auto; }
+.endmark img { width: 72px; height: 72px; }

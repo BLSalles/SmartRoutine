@@ -1,5 +1,35 @@
 [
  {
+  "shape": "document carousel",
+  "theme": "vantage",
+  "axes": "dark/grotesk-sans/chromatic-lime",
+  "hero": "hook on dark ground",
+  "nav": "wordmark",
+  "footer": "wordmark and contact",
+  "imagery": "none",
+  "photos": [],
+  "entry": "linkedin 2026-12-24",
+  "fingerprint": "vantage-portfolio-log",
+  "sections": [
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6",
+   "p7",
+   "p8"
+  ],
+  "signature": "carteira lida como registro de medições, limão só no cliente encontrado se afastando",
+  "waived": [
+   "46a",
+   "26b"
+  ],
+  "prompt": "carrossel linkedin: dashboard da carteira de clientes do comercial",
+  "date": "2026-12-24",
+  "mode": "build"
+ },
+ {
   "theme": "console",
   "shape": "social sequence",
   "entry": "linkedin 2026-12-21",
