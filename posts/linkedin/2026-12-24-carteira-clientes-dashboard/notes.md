@@ -12,3 +12,4 @@ Revisão: folha das 8 páginas + página 6 em tamanho cheio; contas conferidas (
 Legenda: caption.txt.
 Semana do LinkedIn: 21/12 automação/financeiro (carrossel), 23/12 CSC/financeiro e RH (vídeo), 24/12 dados/comercial (carrossel).
 Próximo (segunda 28/12): vídeo; linha automação ou mapeamento; área RH, compras ou operação; CSC/fluxos entra até o 3º post da semana.
+Publicado em 24/12/2026: urn:li:ugcPost:7541817885070114816 (documento, URL raw aceita).
