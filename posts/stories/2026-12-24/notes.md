@@ -6,3 +6,4 @@ Hallmark: Furrow (deal 1/3, seed stories-contrato-experi-ncia-c3be·34d410c3·20
 Assinatura: cada processo como cartão de caderneta com cabeçalho em tinta, datas em mono, laranja para o que pede ação e verde para o que está em dia.
 Revisão: 2 rodadas (cartão cortado pelo flex, corrigido; espaço do story 2 sob a marca; "antecipa a falta de caixa" trocado por "mostra a falta de caixa com antecedência", por ambiguidade). Sem IA, sem Lecom, sem clientes.
 Comentários: nenhum nos últimos 30 dias. DMs: leitura continua bloqueada no Windsor (sem permissão instagram_business_manage_messages).
+Publicados em 24/12/2026: story_01 media id 18023065700952152; story_02 media id 17963857443311759.
