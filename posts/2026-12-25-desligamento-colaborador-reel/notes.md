@@ -9,3 +9,4 @@
 - Cenas: gancho (chips: senha do ERP ativa, notebook sem devolução, rescisão perto do prazo) → Mapear → Padronizar (rescisão paga em até 10 dias, acessos bloqueados no último dia, devolução registrada, documentos conferidos pelo RH) → Automatizar (exemplo) → Medir (dias até concluir cada etapa por área, exemplo) → CTA "Comente ROBÔ" + diagnóstico online no link da bio.
 - Revisão: folha de contato + 3 quadros cheios; nada a corrigir. Sem IA, sem Lecom, sem clientes, linguagem formal.
 - Legenda: caption.txt.
+- Publicado em 25/12/2026 (URL raw aceita): media id 18066143564582998.

@@ -136,3 +136,15 @@ Observação de calendário: custo do erro manual já foi publicado em story em 
 - Sáb 26/12: IG carrossel de visão de gestão (o que é um CSC e quando a empresa precisa de um, foco em catálogo e filas; CTA CSC) + stories.
 - Dom 27/12: IG Reel do método aplicado a compras (aprovação por alçada; CTA CSC) + stories.
 - Alcance segue baixo (3 a 42 por peça na última semana, nenhum comentário ou salvamento). O Reel de férias (20/12) teve 42, o maior da semana; o de aprovação de compras (09/12) segue o maior dos 30 dias (120). Reels com pergunta concreta no gancho seguem como padrão.
+
+### Resumo de 25/12/2026 e plano da semana 28/12 a 03/01 (content-strategy)
+- Sex 25/12 saiu com Reel de RH sobre desligamento de colaborador (checklist com responsável por item, rescisão em até 10 dias, acessos bloqueados no último dia; CTA ROBÔ) + stories de desligamento e de ponto de pedido (operação/estoque).
+- Semana 19/12 a 24/12: Reel de férias (20/12) teve o maior alcance (45); carrosséis ficaram em 5 a 22. Nenhum comentário, salvamento ou compartilhamento. LinkedIn com 3 a 5 impressões por post, 18 seguidores. Reels com pergunta concreta seguem como formato principal.
+- Sáb 26/12: IG carrossel "O que é um CSC e quando a empresa precisa de um" (catálogo e filas, CTA CSC) + stories. Dom 27/12: IG Reel do método aplicado à aprovação de compras por alçada (CTA CSC) + stories.
+- Seg 28/12: IG carrossel fluxo de caixa projetado, de onde vem cada linha (financeiro, dados, CTA DASH); LI vídeo ponto de pedido e alerta de ruptura (operação/estoque, automação e dados).
+- Ter 29/12: stories de cobrança (régua após o vencimento) e de CSC (canal único de solicitações).
+- Qua 30/12: IG Reel de RH, painel de absenteísmo e horas extras por área (dados, CTA DASH); LI carrossel indicadores de um CSC (SLA por fila, retrabalho, volume).
+- Qui 31/12: stories; LI vídeo cotação de compras com três fornecedores registrada no fluxo (compras, fluxo de aprovação).
+- Sex 01/01: IG Reel do método aplicado ao fechamento anual (financeiro, visão de gestão, CTA ROBÔ) + resumo semanal.
+- Sáb 02/01: IG carrossel de visão de gestão, indicadores que o dono acompanha toda segunda (dados, CTA DASH). Dom 03/01: IG Reel CSC (fila de solicitações com responsável e prazo, CTA CSC).
+- Seg 04/01 é a primeira segunda do mês: revisão da oferta e dos CTAs com a skill offers.

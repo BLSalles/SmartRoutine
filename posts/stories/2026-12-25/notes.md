@@ -5,3 +5,4 @@
 Hallmark: Dose (deal 2/3, seed stories-desligamento-colaborador-com-58f6·34d410c3·2026-12-25·r0), fundo branco. Fontes Schibsted Grotesk 700, Instrument Sans 400/500 e DM Mono 500 locais.
 Assinatura: cada processo como rótulo de farmácia sobre bandeja de plástico colorido, números em mono, carimbo verde para o que está concluído e cinza para o pendente.
 Revisão: 2 rodadas (marca e CTA fora da área segura no story 2: título encurtado, espaçamentos reduzidos e as duas notas unidas). Sem IA, sem Lecom, sem clientes, linguagem formal.
+Publicados em 25/12/2026: story_01 media id 18132880628513328; story_02 media id 18128190506471456.
