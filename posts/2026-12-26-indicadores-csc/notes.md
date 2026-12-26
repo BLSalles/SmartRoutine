@@ -11,3 +11,4 @@
 - Revisão: 2 rodadas (unidade "dias úteis" quebrava a linha no slide 5 e foi para o rótulo; cabeçalho do quadro da capa explicitado; vírgula antes de "e" removida). sloplint: 0 FAIL.
 - CTA: Comente CSC ou direct + diagnóstico online pelo link da bio.
 - Legenda: caption.txt.
+- Publicado em 26/12/2026: media id 18138068750485157.
