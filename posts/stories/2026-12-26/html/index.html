@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, stories de 26/12</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body class="story">
+
+<section class="frame" id="story1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">Nova publicação no perfil</span></div>
+  <h2>A diretoria sabe qual fila do CSC está fora do prazo?</h2>
+  <div class="board">
+    <div class="top"><span>Recebidas e no prazo, por fila</span><span>exemplo</span></div>
+    <div class="row"><span class="k">Contas a pagar</span><span class="v">142</span><span class="v">96%</span></div>
+    <div class="row late"><span class="k">Reembolso</span><span class="v">64</span><span class="v sla">74%</span></div>
+    <div class="row"><span class="k">Admissão</span><span class="v">18</span><span class="v">92%</span></div>
+  </div>
+  <p class="lede">Volume, SLA, tempo de ciclo e retrabalho em um painel que se atualiza sozinho.</p>
+  <div class="end">
+    <p>Veja a publicação no perfil.</p>
+    <p>Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2>O pedido é liberado sem conferir o limite de crédito?</h2>
+  <div class="rules">
+    <div class="r"><span class="k">Limite</span><span class="v">Definido por cliente e revisado pelo financeiro</span></div>
+    <div class="r"><span class="k">Bloqueio</span><span class="v">Título vencido há mais de 5 dias retém o pedido (exemplo)</span></div>
+    <div class="r"><span class="k">Exceção</span><span class="v">Liberação acima do limite só com aprovação registrada</span></div>
+  </div>
+  <p class="lede">Com a regra padronizada, o robô confere o pedido antes do faturamento e avisa o financeiro.</p>
+  <div class="end">
+    <p>Responda este story.</p>
+    <p>Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

@@ -1,5 +1,36 @@
 [
  {
+  "shape": "social sequence",
+  "theme": "rim",
+  "axes": "dark/grotesk-sans/warm",
+  "hero": "hook over queue board",
+  "nav": "wordmark",
+  "footer": "none",
+  "imagery": "none",
+  "photos": [],
+  "entry": "static",
+  "fingerprint": "rim-station-csc-board",
+  "sections": [
+   "capa",
+   "problema",
+   "mapear-padronizar",
+   "sla-fila",
+   "ciclo-retrabalho",
+   "carga-medir",
+   "cta"
+  ],
+  "signature": "CSC como quadro de estação, fila fora do SLA acesa em âmbar",
+  "waived": [
+   "46a",
+   "24b"
+  ],
+  "prompt": "Carrossel indicadores de CSC + stories 26/12",
+  "post": "posts/2026-12-26-indicadores-csc",
+  "format": "carrossel 7 + 2 stories",
+  "date": "2026-12-26",
+  "mode": "build"
+ },
+ {
   "theme": "dose",
   "shape": "social sequence",
   "format": "stories 9:16",
@@ -287,21 +318,6 @@
   "signature": "spec sheet mapping each NF-e XML tag to the accounts payable field it fills",
   "prompt": "Carrossel lançamento de NF-e de entrada no contas a pagar sem digitar",
   "post": "posts/2026-12-07-nfe-contas-a-pagar",
-  "mode": "build"
- },
- {
-  "date": "2026-12-07",
-  "format": "linkedin logo 400x400",
-  "shape": "social avatar",
-  "theme": "vantage",
-  "axes": "dark/grotesk-sans/chromatic-cyan",
-  "hero": "official mark centred",
-  "nav": "none",
-  "footer": "none",
-  "imagery": "official logo",
-  "signature": "the official mark standing on a faint point floor matching the cover",
-  "prompt": "Logo do LinkedIn da SmartRoutine",
-  "post": "posts/linkedin/logo",
   "mode": "build"
  }
 ]
