@@ -10,3 +10,4 @@
 - Revisão: folha de contato + 3 quadros cheios; nada a corrigir. Sem IA, sem Lecom, sem clientes, linguagem formal.
 - Legenda: caption.txt.
 - Leitura do Windsor bloqueada nesta rodada (plano gratuito com 2 contas conectadas): comentários e DMs não foram lidos.
+- Publicado em 27/12/2026 (URL raw aceita): media id 17923635909491386.

@@ -5,3 +5,4 @@
 Hallmark: Wayfind, colourway platform (deal 2/3, seed stories-nota-fiscal-sem-c61a·34d410c3·2026-12-27·r0). Fonte Chivo Mono 400/500/800 local.
 Assinatura: cada processo como sinalização de estação, o caminho do documento em placas com borda de 2 px e a etapa final em placa de tinta.
 Revisão: 1 rodada, nada a corrigir. Área segura conferida (marca em y≈290, conteúdo termina em y≈1440). Sem IA, sem Lecom, linguagem formal.
+Publicados em 27/12/2026: story_01 media id 18024860792776237; story_02 media id 17976957186000497.
