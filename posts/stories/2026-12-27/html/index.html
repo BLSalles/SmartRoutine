@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, stories de 27/12</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+
+<section class="frame" id="story1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">Novo Reel no perfil</span></div>
+  <h2>A nota fiscal chegou antes do pedido aprovado?</h2>
+  <div class="route">
+    <div class="plate"><span class="n">1</span><span class="t">Pedido aprovado na alçada</span></div>
+    <div class="plate"><span class="n">2</span><span class="t">Entrega conferida no estoque</span></div>
+    <div class="plate"><span class="n">3</span><span class="t">Nota vinculada ao pedido</span></div>
+    <div class="plate stop"><span class="n">4</span><span class="t">Pagamento liberado</span></div>
+  </div>
+  <p class="lede">Sem pedido aprovado, a nota não segue para pagamento. A compra urgente entra no fluxo com justificativa registrada.</p>
+  <div class="end">
+    <p>Veja o Reel no perfil.</p>
+    <p class="cta">Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h2>O extrato ainda é conciliado linha por linha?</h2>
+  <div class="board">
+    <div class="top"><span>Conciliação do dia</span><span>exemplo</span></div>
+    <div class="row"><span>Extrato OFX importado</span><span class="v t">7h</span></div>
+    <div class="row"><span>Conciliados pela regra</span><span class="v">182</span></div>
+    <div class="row"><span>Exceções ao financeiro</span><span class="v">6</span></div>
+  </div>
+  <p class="lede">O robô importa o extrato toda manhã, aplica a mesma regra de valor, data e documento e aponta só as exceções. O fechamento do mês deixa de acumular pendências.</p>
+  <div class="end">
+    <p>Responda este story.</p>
+    <p class="cta">Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

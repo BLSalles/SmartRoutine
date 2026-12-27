@@ -1,0 +1,7 @@
+A nota fiscal chegou antes do pedido aprovado? Quando a compra é fechada por telefone, o pedido é aberto depois da nota e o pagamento sai sem passar pela alçada.
+
+Em um projeto de compras, mapeamos por onde a compra passa e padronizamos a regra: pedido aprovado antes da compra, alçada por valor, urgência com justificativa e nota vinculada ao pedido. Em seguida, o fluxo de aprovação confere a nota com o pedido e a entrega antes de liberar o pagamento. Por fim, medimos as compras sem pedido por área. A empresa ganha controle sobre o que paga e rastreabilidade de cada exceção. Os valores do vídeo são exemplos.
+
+Comente CSC ou fale conosco pelo direct. Faça o diagnóstico online pelo link da bio.
+
+#compras #gestaodeprocessos #bpm #csc #pme #reels
