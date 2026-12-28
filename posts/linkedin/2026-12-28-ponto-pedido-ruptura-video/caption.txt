@@ -1,0 +1,13 @@
+Quando o estoque acaba antes de a compra chegar, o custo aparece em venda perdida, frete urgente e produção parada.
+
+Em muitas empresas, a reposição depende de quem conhece o item: o saldo é conferido no ERP quando alguém lembra, e cada produto é reposto de um jeito. Sem uma regra única, não há o que automatizar.
+
+Por isso, mapeamos o consumo, quem pede a compra e o prazo real de cada fornecedor. Em seguida, padronizamos a regra de cada item: o ponto de pedido é o consumo médio por dia multiplicado pelo prazo do fornecedor, somado ao estoque de segurança. Em um exemplo, 20 unidades por dia × 7 dias + 60 = 200 unidades.
+
+Depois, automatizamos: todos os dias, o saldo é lido do ERP e comparado ao ponto de pedido; abaixo dele, o comprador recebe o alerta, com registro em log. Por fim, o painel mostra os itens abaixo do ponto de pedido por categoria.
+
+Um ponto prático para hoje: confira se os 20 itens que mais vendem têm prazo do fornecedor e estoque de segurança definidos.
+
+Deseja um diagnóstico gratuito? Faça o diagnóstico online em https://blsalles.github.io/SmartRoutine/diagnostico/ , envie uma mensagem para a página ou fale conosco pelo WhatsApp: https://wa.me/5511956996426. Preço sob consulta, após o diagnóstico.
+
+#automacao #gestaodeestoque #analisededados #gestaodeprocessos #pme

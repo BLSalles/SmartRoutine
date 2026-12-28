@@ -139,3 +139,11 @@ Fonte: https://www.ohub.com.br/anuncio/diagnastico-financeiro-gratuito-para-pme-
 Fontes: https://www.omie.com.br/blog/erp-integrado-como-acelerar-o-fechamento-contabil-mensal/ , https://jornalcontabil.com.br/noticia/automacao-de-processos-em-fechamentos-remotos/
 - Observado: o tema "acelerar o fechamento" aparece como argumento de venda de ERP (Omie) e como artigo genérico de automação.
 - Inferência: ninguém na amostra mostra um calendário de fechamento com responsáveis e critério de conclusão, nem o painel de prazos do próprio fechamento.
+
+## Pesquisa de 28/12/2026 (segunda) — fluxo de caixa projetado e alerta de estoque
+### Omie (ERP) — artigo "Fluxo de caixa projetado: antecipe os riscos em 4 ideias"
+- Fato observado: apresenta a projeção como passagem da gestão reativa para a preditiva; recomenda ajustar prazos com fornecedores, programar férias em meses de baixa demanda, readequar estoque e buscar crédito com antecedência. A fonte de dados citada é o próprio ERP no lugar de planilhas. CTA "Quero conhecer" e "Teste grátis". Sem números de resultado. Fonte: https://www.omie.com.br/blog/fluxo-de-caixa-projetado-antecipe-os-riscos-em-4-ideias/
+- Inferência: o conteúdo de caixa projetado no mercado é de fornecedor de ERP e pressupõe trocar de sistema; ninguém na amostra explica a regra de cada linha (saldo conciliado, atraso médio por cliente, itens fora do ERP).
+### Alerta de estoque baixo e ponto de pedido (busca de 28/12)
+- Fato observado: os resultados são de fornecedores de software (Omie, Senior, SAP, Shopify, Mercado Pago) e trabalhos acadêmicos; o aviso de estoque baixo é vendido como função do sistema. A página do Mercado Pago não abriu. Fontes: https://www.omie.com.br/blog/sistema-de-controle-de-estoque-guia-de-compra/ , https://www.senior.com.br/blog/sistema-de-gestao-de-estoque-logistica
+- Inferência: nenhuma consultoria na amostra fala do cálculo do ponto de pedido por item (consumo, prazo do fornecedor, estoque de segurança) feito sobre o ERP que a empresa já usa.

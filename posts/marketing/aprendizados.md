@@ -148,3 +148,8 @@ Observação de calendário: custo do erro manual já foi publicado em story em 
 - Sex 01/01: IG Reel do método aplicado ao fechamento anual (financeiro, visão de gestão, CTA ROBÔ) + resumo semanal.
 - Sáb 02/01: IG carrossel de visão de gestão, indicadores que o dono acompanha toda segunda (dados, CTA DASH). Dom 03/01: IG Reel CSC (fila de solicitações com responsável e prazo, CTA CSC).
 - Seg 04/01 é a primeira segunda do mês: revisão da oferta e dos CTAs com a skill offers.
+
+## Aprendizados de 28/12/2026 (pesquisa de segunda)
+- Copiar: o artigo da Omie lista decisões concretas que a projeção permite (ajustar prazo com fornecedor, antecipar crédito, programar férias). Nomear a decisão que o número muda ajuda o gestor a ver o ganho.
+- Evitar: a promessa implícita de que basta trocar de ERP. A SmartRoutine trabalha sobre o sistema que a empresa já tem e mostra a regra de cada linha.
+- Espaço livre: regra de origem de cada linha do caixa projetado e cálculo do ponto de pedido por item. Aplicado em 28/12: carrossel de fluxo de caixa projetado no Instagram e vídeo de ponto de pedido no LinkedIn.
