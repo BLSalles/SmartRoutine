@@ -1,5 +1,15 @@
 [
  {
+  "theme": "coral",
+  "shape": "social sequence",
+  "entry": "carrossel 7 slides + 2 stories",
+  "signature": "projeção de caixa como folha de algodão com a origem de cada linha, carimbo Conciliado em coral",
+  "prompt": "fluxo de caixa projetado",
+  "axes": "light/grotesk-sans/warm",
+  "date": "2026-12-28",
+  "mode": "build"
+ },
+ {
   "theme": "wayfind",
   "shape": "social sequence",
   "format": "stories 9:16",
@@ -297,21 +307,6 @@
   "signature": "purchase order routing slip receiving each approval as a keylined stamp with time and owner, measured end to end by a dimension string",
   "prompt": "Reel fluxo de aprovação de compras com trilha de auditoria",
   "post": "posts/2026-12-09-aprovacao-compras",
-  "mode": "build"
- },
- {
-  "date": "2026-12-08",
-  "format": "stories",
-  "shape": "social sequence",
-  "theme": "furrow",
-  "axes": "light/grotesk-sans/warm",
-  "hero": "claim set large",
-  "nav": "wordmark only",
-  "footer": "none",
-  "imagery": "none",
-  "signature": "contas a pagar drawn as a survey route, four pins in order, only Automatizar in tangerine",
-  "prompt": "Stories metodo mapear padronizar automatizar medir no contas a pagar",
-  "post": "posts/stories/2026-12-08",
   "mode": "build"
  }
 ]

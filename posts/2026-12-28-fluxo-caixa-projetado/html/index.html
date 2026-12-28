@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, carrossel de 28/12</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+
+<section class="frame" id="s1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">1/7</span></div>
+  <h1>De onde vem cada linha do seu fluxo de caixa projetado?</h1>
+  <p class="lede">Quando cada linha tem uma origem definida, a projeção se atualiza sozinha todos os dias.</p>
+  <div class="stock">
+    <div class="top"><span>Caixa projetado, em R$ mil</span><span>exemplo</span></div>
+    <div class="row row2"><span>Saldo inicial</span><span class="src">extrato conciliado</span></div>
+    <div class="row row2"><span>Recebimentos previstos</span><span class="src">títulos a receber do ERP</span></div>
+    <div class="row row2"><span>Pagamentos previstos</span><span class="src">títulos aprovados</span></div>
+    <div class="row row2"><span>Saldo projetado</span><span class="src">calculado por dia</span></div>
+  </div>
+</section>
+
+<section class="frame" id="s2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">2/7</span></div>
+  <h2>Montado à mão, o fluxo de caixa depende da memória de alguém</h2>
+  <div class="list">
+    <div class="item"><span class="n">1</span><p>O saldo é <b>copiado do internet banking</b> uma vez por semana</p></div>
+    <div class="item"><span class="n">2</span><p>Os recebimentos vêm de <b>um relatório do ERP exportado dias antes</b></p></div>
+    <div class="item"><span class="n">3</span><p>Os pagamentos são <b>somados a partir de e-mails de aprovação</b></p></div>
+  </div>
+  <p class="lede">A planilha fica pronta quando os números já mudaram, e a falta de caixa aparece tarde.</p>
+</section>
+
+<section class="frame" id="s3" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">3/7</span></div>
+  <h2>Primeiro, mapeamos e padronizamos a origem de cada linha</h2>
+  <div class="rules">
+    <div class="r"><span class="k">Saldo inicial</span><span class="v">Extrato bancário (OFX) conciliado no próprio dia</span></div>
+    <div class="r"><span class="k">Recebimentos</span><span class="v">Títulos em aberto no ERP, pela data de vencimento, com o atraso médio de cada cliente</span></div>
+    <div class="r"><span class="k">Pagamentos</span><span class="v">Títulos aprovados no contas a pagar, pela data programada</span></div>
+    <div class="r"><span class="k">Fora do ERP</span><span class="v">Folha, impostos e contratos fixos em calendário com responsável</span></div>
+  </div>
+  <p class="note">Entregável: mapa das fontes e regras da projeção documentados</p>
+</section>
+
+<section class="frame" id="s4" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">4/7</span></div>
+  <h2>Depois, automatizamos a carga diária</h2>
+  <div class="stock log">
+    <span class="press">Conciliado</span>
+    <div class="top"><span>Rotina das 7h, horário de Brasília</span><span>exemplo</span></div>
+    <div class="l"><span class="t">07:00</span><span class="w">Extratos OFX importados e conciliados</span></div>
+    <div class="l"><span class="t">07:03</span><span class="w">Títulos a receber e a pagar lidos do ERP</span></div>
+    <div class="l"><span class="t">07:05</span><span class="w">Saldo projetado recalculado para quatro semanas</span></div>
+    <div class="l ex"><span class="t">07:06</span><span class="w">Exceção: título sem vencimento enviado ao financeiro</span></div>
+  </div>
+  <p class="lede">Cada execução fica registrada em log, e nenhuma linha é digitada.</p>
+</section>
+
+<section class="frame" id="s5" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">5/7</span></div>
+  <h2>O painel mostra a semana que fica abaixo do caixa mínimo</h2>
+  <div class="stock">
+    <div class="top"><span>Saldo inicial 210, caixa mínimo 100, em R$ mil</span><span>exemplo</span></div>
+    <div class="row head"><span>Semana</span><span class="v">Entradas</span><span class="v">Saídas</span><span class="v">Saldo</span></div>
+    <div class="row"><span>1</span><span class="v">420</span><span class="v">380</span><span class="v end">250</span></div>
+    <div class="row"><span>2</span><span class="v">360</span><span class="v">410</span><span class="v end">200</span></div>
+    <div class="row low"><span>3</span><span class="v">290</span><span class="v">470</span><span class="v end">20</span></div>
+    <div class="row"><span>4</span><span class="v">450</span><span class="v">330</span><span class="v end">140</span></div>
+  </div>
+  <p class="lede">Com duas semanas de antecedência, o financeiro pode antecipar a cobrança, renegociar um prazo ou adiar uma compra.</p>
+</section>
+
+<section class="frame" id="s6" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">6/7</span></div>
+  <h2>O que a empresa ganha</h2>
+  <div class="figs">
+    <div class="fig"><span class="k">Horas no mês sem montar planilha (exemplo)</span><span class="v">16</span><span class="d">1 pessoa × 4 h por semana × 4 semanas</span></div>
+    <div class="fig"><span class="k">Versões do saldo projetado</span><span class="v">1</span><span class="d">Diretoria, financeiro e comercial leem o mesmo número</span></div>
+  </div>
+  <p class="lede">A decisão sobre caixa passa a ser tomada antes do aperto, com base no mesmo dado para todos.</p>
+  <div class="steps"><span>Mapear</span><span>Padronizar</span><span>Automatizar</span><span class="on">Medir</span></div>
+</section>
+
+<section class="frame" id="s7" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">7/7</span></div>
+  <h2>Diagnóstico gratuito do seu fluxo de caixa</h2>
+  <p class="lede">Entregamos o mapa das fontes, as regras da projeção, a carga diária automatizada e o painel que se atualiza sozinho.</p>
+  <button class="key">Comente DASH</button>
+  <div class="end">
+    <p>Ou fale conosco pelo direct.</p>
+    <p>Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<section class="frame" id="story1" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <span class="tag">Nova publicação no perfil</span>
+  <h1>De onde vem cada linha do seu fluxo de caixa projetado?</h1>
+  <div class="stock">
+    <div class="top"><span>Origem de cada linha</span><span>exemplo</span></div>
+    <div class="row row2"><span>Saldo inicial</span><span class="src">extrato conciliado</span></div>
+    <div class="row row2"><span>Recebimentos</span><span class="src">títulos do ERP</span></div>
+    <div class="row row2"><span>Pagamentos</span><span class="src">títulos aprovados</span></div>
+  </div>
+  <div class="end">
+    <p>Veja a publicação no perfil.</p>
+    <p>Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h1>Quantas horas por mês uma tarefa manual consome?</h1>
+  <p class="lede">O diagnóstico online calcula as horas e indica por qual etapa do método começar.</p>
+  <div class="stock">
+    <div class="top"><span>Como funciona</span><span>gratuito</span></div>
+    <div class="l2 row row2"><span>1. Escolha a área</span><span class="src">financeiro, RH, compras</span></div>
+    <div class="l2 row row2"><span>2. Descreva a tarefa</span><span class="src">o que se repete</span></div>
+    <div class="l2 row row2"><span>3. Seis perguntas</span><span class="src">sobre padronização</span></div>
+    <div class="l2 row row2"><span>4. Resultado</span><span class="src">horas e etapa inicial</span></div>
+  </div>
+  <div class="steps"><span>Mapear</span><span>Padronizar</span><span>Automatizar</span><span>Medir</span></div>
+  <div class="end"><p>Faça o diagnóstico online pelo link da bio.</p></div>
+</section>
+
+<script>
+function show(id, t) {
+  document.body.classList.toggle('story', id.startsWith('story'));
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

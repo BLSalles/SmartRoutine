@@ -1,0 +1,11 @@
+De onde vem cada linha do seu fluxo de caixa projetado?
+
+Em muitas empresas, a projeção de caixa é montada à mão: o saldo é copiado do internet banking, os recebimentos vêm de um relatório do ERP exportado dias antes e os pagamentos são somados a partir de e-mails de aprovação. Quando a planilha fica pronta, os números já mudaram.
+
+Nosso trabalho segue quatro etapas. Mapeamos a origem de cada linha. Padronizamos as regras: saldo inicial pelo extrato OFX conciliado, recebimentos pelos títulos em aberto no ERP com o atraso médio de cada cliente, pagamentos pelos títulos aprovados e itens fora do ERP em calendário com responsável. Automatizamos a carga diária, com log e aviso de exceção. Medimos, no painel, o saldo projetado por semana em relação ao caixa mínimo.
+
+O ganho para a empresa é decidir antes do aperto: antecipar a cobrança, renegociar um prazo ou adiar uma compra com semanas de antecedência, com o mesmo número para a diretoria, o financeiro e o comercial. Os valores do carrossel são um exemplo.
+
+Comente DASH ou fale conosco pelo direct para um diagnóstico gratuito dos seus dados. Faça o diagnóstico online pelo link da bio. Preço sob consulta, após o diagnóstico.
+
+#fluxodecaixa #financeiro #analisededados #dashboard #powerbi #businessintelligence #pme
