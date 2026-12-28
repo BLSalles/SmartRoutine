@@ -11,3 +11,4 @@ Cenas: gancho (compra feita de memória, saldo conferido à mão, venda perdida 
 Revisão: 1 rodada (título do gancho reduzido de 100 para 90 px, encostava nas bordas). Sem IA, sem Lecom, sem clientes, linguagem formal.
 Legenda: caption.txt.
 Próximos: 30/12 (quarta) carrossel indicadores de um CSC no LinkedIn (CSC/fluxos); 31/12 (quinta) vídeo de cotação de compras no fluxo de aprovação.
+Publicado em 28/12/2026 (URL raw aceita): urn:li:ugcPost:7543270133679550464.

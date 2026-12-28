@@ -10,3 +10,4 @@
 - Revisão: 1 rodada (concordância "documentados"; "duas semanas de antecedência"). Sem IA, sem Lecom, sem clientes, linguagem formal; números marcados exemplo.
 - Leitura do Windsor bloqueada nesta rodada (plano gratuito com 2 contas conectadas): métricas, comentários e DMs não foram lidos.
 - Legenda: caption.txt.
+- Publicado em 28/12/2026: media id 18589883731073252.

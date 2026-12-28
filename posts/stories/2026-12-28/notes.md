@@ -3,3 +3,4 @@
 - story_01: "Nova publicação no perfil" + "De onde vem cada linha do seu fluxo de caixa projetado?" + folha com a origem de cada linha (saldo inicial: extrato conciliado; recebimentos: títulos do ERP; pagamentos: títulos aprovados), exemplo. Etapa: mapear e padronizar. Benefício: decisão com número. CTA: veja a publicação no perfil + diagnóstico online pelo link da bio.
 - story_02: apresentação semanal do diagnóstico online: "Quantas horas por mês uma tarefa manual consome?" + as quatro perguntas do diagnóstico (área, tarefa, seis perguntas sobre padronização, resultado com horas e etapa inicial) + as quatro etapas do método. CTA: diagnóstico online pelo link da bio.
 Hallmark: Coral (mesmo sistema do carrossel do dia). Área segura conferida (marca em y≈290, conteúdo termina em y≈1440). Revisão: 1 rodada, nada a corrigir. Sem IA, sem Lecom, linguagem formal.
+Publicados em 28/12/2026: story_01 media id 18138285103766660; story_02 media id 18197175283408000.
