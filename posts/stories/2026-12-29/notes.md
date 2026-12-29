@@ -4,3 +4,4 @@
 - story_02: "As horas extras chegam à folha já conferidas?" + registro "Apuração do ponto" (exemplo, painel grafite): marcações importadas, jornada e banco de horas aplicados, divergências enviadas aos gestores, horas aprovadas enviadas à folha. Etapa: padronizar e automatizar. Benefício: tempo devolvido ao departamento pessoal, menos erro na folha. CTA direct + diagnóstico online. (Sem citar o app de ponto.)
 Hallmark: Cobalt (deal 3/3). Área segura conferida (marca em y≈270, conteúdo termina em y≈1520). sloplint 0 FAIL (24b e 26b dispensados: formato social estático). Revisão: 1 rodada, nada a corrigir. Sem IA, sem Lecom, linguagem formal.
 Windsor: leitura de dados pausada em 29/12 (plano Free com 2 contas conectadas); comentários e DMs não puderam ser lidos.
+Publicados em 29/12/2026: story_01 media id 18124737254000747; story_02 media id 18135214090838483.
