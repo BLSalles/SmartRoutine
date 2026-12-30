@@ -1,0 +1,13 @@
+O SLA do seu CSC é calculado da mesma forma por todas as áreas? Quando cada coordenador monta a própria planilha, a reunião de segunda começa pela discussão do número.
+
+As divergências costumam estar em três regras: quando o prazo começa (na abertura ou na triagem), se o relógio pausa enquanto o solicitante não responde e se a contagem é em dias corridos ou úteis. Duas planilhas podem mostrar valores diferentes para a mesma fila, e as duas estarem corretas pela própria regra.
+
+Em um projeto de indicadores de CSC, mapeamos as filas e escrevemos uma ficha para cada indicador: SLA por fila, tempo de ciclo, retrabalho e volume, com fórmula, início, pausa e calendário. Depois, uma carga diária lê as solicitações na plataforma de BPM, aplica as mesmas regras, atualiza o painel com registro em log e avisa o coordenador da fila que saiu do prazo.
+
+Um ponto prático para aplicar hoje: escreva em uma frase quando o prazo de cada fila começa e quando ele pausa. Se a resposta mudar de área para área, o indicador ainda não é comparável.
+
+Na conta de exemplo, 120 solicitações concluídas na semana, 108 no prazo, resultam em um SLA de 90%.
+
+Deseja um diagnóstico gratuito? Faça o diagnóstico online em https://blsalles.github.io/SmartRoutine/diagnostico/ , envie uma mensagem para a página ou fale conosco pelo WhatsApp: https://wa.me/5511956996426. Preço sob consulta, após o diagnóstico.
+
+#csc #gestaodeprocessos #bpm #analisededados #pme

@@ -1,5 +1,14 @@
 [
  {
+  "theme": "blueprint",
+  "shape": "social sequence",
+  "format": "stories 9:16",
+  "signature": "folha técnica: método como marcas numa linha de cota; prazo da proposta como cota",
+  "prompt": "stories absenteísmo RH e propostas comerciais",
+  "date": "2026-12-30",
+  "mode": "build"
+ },
+ {
   "date": "2026-12-29",
   "theme": "cobalt",
   "shape": "social sequence",
@@ -292,21 +301,6 @@
   "signature": "collection schedule as a spec sheet, one day of the title cycle per ruled row, first collection D+3 in rust",
   "prompt": "Stories régua de cobrança do contas a receber",
   "post": "posts/stories/2026-12-11",
-  "mode": "build"
- },
- {
-  "date": "2026-12-10",
-  "format": "instagram stories 1080x1920",
-  "shape": "social sequence",
-  "theme": "dose",
-  "axes": "light/grotesk-sans/chromatic-green",
-  "hero": "question set large over the admission checklist label",
-  "nav": "wordmark only",
-  "footer": "none",
-  "imagery": "none",
-  "signature": "admission checklist as a pharmacy-style label, received documents stamped green with the time, pending in grey",
-  "prompt": "Stories admissão de colaboradores no RH",
-  "post": "posts/stories/2026-12-10",
   "mode": "build"
  }
 ]

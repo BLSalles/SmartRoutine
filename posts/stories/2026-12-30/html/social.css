@@ -1,0 +1,69 @@
+/* Hallmark · shape: social sequence (2 stories 9:16) · genre: modern-minimal · theme: Blueprint (deal 1/3, seed stories-absente-smo-por-fc2f·34d410c3·2026-12-30·r0) · job: hire · draw: none (social format, no page draw)
+ * hero: the hook over a keylined drawing register · nav: wordmark only · footer: none · imagery: none, the method run and the proposal register built in HTML · signature: each story drawn as a spec sheet, the method as four ticks on one dimension string and the proposal deadline as a dimension string from sending to reply · blueprint: cyanotype
+ * axes: mid/geometric-sans/neutral · posture: drenched · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, the register values are illustrative, so each panel carries "exemplo" on screen */
+/* waive 46a: every figure is labelled "exemplo" on screen; no client, case or result is claimed */
+/* waive 24b: social frames are set to the 1080 px canvas in optical steps for phone legibility */
+/* waive 26b: static images for stories, no interactive controls */
+@import url("./tokens.css");
+@import url("./base.css");
+@font-face { font-family: "Chakra Petch"; font-weight: 600; src: url("fonts/chakra-petch-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD; }
+@font-face { font-family: "Chakra Petch"; font-weight: 600; src: url("fonts/chakra-petch-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 400; src: url("fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD; }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 400; src: url("fonts/ibm-plex-sans-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 500; src: url("fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD; }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 500; src: url("fonts/ibm-plex-sans-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 500; src: url("fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD; }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 500; src: url("fonts/ibm-plex-mono-latin-ext-500-normal.woff2") format("woff2"); unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+:root { --frame-w: 1080px; --frame-h: 1920px; --edge: 84px; --s-display: 76px; --s-lead: 34px; --s-label: 27px; --s-row: 31px; }
+html, body { overflow-x: clip; }
+body { width: var(--frame-w); height: var(--frame-h); margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); }
+.frame { position: relative; box-sizing: border-box; width: var(--frame-w); height: var(--frame-h); padding: 380px var(--edge) 420px; display: flex; flex-direction: column; justify-content: center; gap: var(--space-xl); background: var(--color-paper); }
+.frame[hidden] { display: none; }
+.frame::before { content: ""; position: absolute; inset: 40px; border: var(--rule-hair) solid var(--color-rule-2); pointer-events: none; }
+.mark { position: absolute; top: 270px; left: var(--edge); right: var(--edge); display: flex; align-items: center; gap: var(--space-md); font-family: var(--font-display); font-weight: 600; font-size: var(--s-label); color: var(--color-ink); padding-bottom: 18px; border-bottom: var(--rule-hair) solid var(--color-rule); }
+.mark img { width: 46px; height: 46px; }
+.mark .note { margin-left: auto; font-family: var(--font-body); font-weight: 500; color: var(--color-muted); }
+h1 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--s-display); line-height: 1.02; text-transform: uppercase; letter-spacing: var(--tracking-display); overflow-wrap: break-word; min-width: 0; color: var(--color-ink); }
+p { margin: 0; }
+.lede { font-size: var(--s-lead); line-height: 1.42; color: var(--color-ink-2); }
+
+.fig { position: relative; border: var(--rule-hair) solid var(--color-rule); padding: 30px 34px 26px; }
+.fig::after { content: ""; position: absolute; inset: 5px; border: var(--rule-hair) solid var(--color-rule-2); pointer-events: none; }
+.fig .top { display: flex; justify-content: space-between; font-weight: 500; font-size: var(--s-label); color: var(--color-muted); padding-bottom: 14px; border-bottom: var(--rule-heavy) solid var(--color-rule); }
+
+.run { position: relative; margin: 54px 6px 0; height: var(--rule-hair); background: var(--color-rule); }
+.run::before, .run::after { content: ""; position: absolute; top: calc(var(--tick) / -2); width: var(--rule-hair); height: var(--tick); background: var(--color-rule); transform: rotate(45deg); }
+.run::before { left: 0; } .run::after { right: 0; }
+.stages { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: calc(var(--space-xs) * -1); }
+.stage { border-left: var(--rule-hair) solid var(--color-rule-2); padding: var(--space-lg) var(--space-sm) var(--space-2xs); }
+.stage:first-child { border-left: 0; padding-left: 0; }
+.stage .n { font-family: var(--font-outlier); font-weight: 500; font-size: 26px; color: var(--color-muted); }
+.stage .t { display: block; font-family: var(--font-display); font-weight: 600; font-size: 32px; margin: var(--space-xs) 0 var(--space-xs); }
+.stage .d { font-size: 25px; line-height: 1.32; color: var(--color-ink-2); }
+
+.reg { width: 100%; border-collapse: collapse; font-size: var(--s-row); }
+.reg th { text-align: left; font-weight: 500; font-size: var(--s-label); color: var(--color-muted); padding: var(--space-md) 0 var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule-2); }
+.reg td { padding: 20px 0; border-bottom: var(--rule-hair) solid var(--color-rule-2); vertical-align: baseline; }
+.reg tr:last-child td { border-bottom: 0; }
+.reg .code { font-family: var(--font-outlier); font-weight: 500; font-size: 28px; }
+.reg .days { font-family: var(--font-outlier); font-weight: 500; font-size: 28px; white-space: nowrap; }
+.reg .act { color: var(--color-ink-2); font-size: 28px; }
+.reg tr.late td { color: var(--color-ink); }
+.reg tr.late .act { font-weight: 500; color: var(--color-ink); }
+.reg tr.ok td { color: var(--color-muted); }
+
+.dim { margin-top: 30px; }
+.dim .val { text-align: center; font-family: var(--font-outlier); font-weight: 500; font-size: 28px; margin-bottom: 14px; }
+.dim .line { position: relative; height: var(--rule-hair); background: var(--color-rule); margin: 0 6px; }
+.dim .line::before, .dim .line::after { content: ""; position: absolute; top: calc(var(--tick) / -2); width: var(--rule-hair); height: var(--tick); background: var(--color-rule); transform: rotate(45deg); }
+.dim .line::before { left: 0; } .dim .line::after { right: 0; }
+.dim .ends { display: flex; justify-content: space-between; margin-top: 14px; font-size: var(--s-label); color: var(--color-muted); }
+
+.end { display: grid; gap: var(--space-sm); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--s-lead); line-height: 1.35; }
+.end p:first-child { font-family: var(--font-display); font-weight: 600; color: var(--color-ink); }
+.end p + p { color: var(--color-ink-2); }
+.tight { gap: var(--space-lg); }
+.tight h1 { font-size: 66px; }
+.reg { margin-top: 18px; }

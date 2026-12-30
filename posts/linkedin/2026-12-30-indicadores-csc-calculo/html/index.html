@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Carrossel da SmartRoutine sobre a regra de cálculo dos indicadores de um CSC.">
+<title>SmartRoutine, indicadores de um CSC</title>
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+
+<section class="page" id="p1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h1>Como calculamos os indicadores de um CSC</h1>
+  <p class="lede">SLA por fila, tempo de ciclo, retrabalho e volume. Cada número com uma regra escrita, igual para todas as áreas.</p>
+  <table class="spec">
+    <tr><td class="c">IND-01</td><td class="k">SLA por fila</td><td class="v">Concluídas no prazo</td></tr>
+    <tr><td class="c">IND-02</td><td class="k">Tempo de ciclo</td><td class="v">Da abertura à conclusão</td></tr>
+    <tr><td class="c">IND-03</td><td class="k">Retrabalho</td><td class="v">Devolvidas ao solicitante</td></tr>
+    <tr><td class="c">IND-04</td><td class="k">Volume</td><td class="v">Abertas por fila e por área</td></tr>
+  </table>
+</section>
+
+<section class="page" id="p2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div><span class="folio">2/7</span>
+  <h2>Quando cada área calcula de um jeito, a reunião discute o número</h2>
+  <table class="spec">
+    <tr><th colspan="2">Pergunta sem resposta única</th></tr>
+    <tr><td class="k">Início do prazo</td><td class="v">Na abertura da solicitação ou na triagem?</td></tr>
+    <tr><td class="k">Pausa</td><td class="v">O relógio para enquanto o solicitante não responde?</td></tr>
+    <tr><td class="k">Calendário</td><td class="v">Dias corridos ou dias úteis?</td></tr>
+  </table>
+  <p class="body">Duas planilhas podem mostrar valores diferentes para a mesma fila, e as duas estarem corretas pela própria regra.</p>
+</section>
+
+<section class="page" id="p3" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div><span class="folio">3/7</span>
+  <p class="step">Etapas 1 e 2, mapear e padronizar</p>
+  <h2>Uma ficha para cada indicador</h2>
+  <div class="card">
+    <div class="hd"><span class="code">IND-01</span><span>Ficha do indicador</span></div>
+    <div class="name">SLA por fila</div>
+    <div class="formula">concluídas no prazo ÷ concluídas no período</div>
+    <div class="rules">
+      <p>O prazo começa na abertura da solicitação.</p>
+      <p>O relógio pausa no status "aguardando solicitante".</p>
+      <p>Contagem em dias úteis, com o calendário da empresa.</p>
+    </div>
+  </div>
+  <p class="body">Exemplo: 120 concluídas na semana, 108 no prazo. SLA de 90%.</p>
+</section>
+
+<section class="page" id="p4" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div><span class="folio">4/7</span>
+  <p class="step">Etapa 2, padronizar</p>
+  <h2>As outras três fichas</h2>
+  <table class="spec">
+    <tr><td class="c">IND-02</td><td class="k">Tempo de ciclo</td><td class="v">Conclusão menos abertura, em dias úteis, pela mediana de cada fila</td></tr>
+    <tr><td class="c">IND-03</td><td class="k">Retrabalho</td><td class="v">Solicitações devolvidas ao menos uma vez, divididas pelas abertas no período</td></tr>
+    <tr><td class="c">IND-04</td><td class="k">Volume</td><td class="v">Solicitações abertas por semana, por fila e por área solicitante</td></tr>
+  </table>
+  <p class="body">Entregável: o dicionário de indicadores, aprovado pela diretoria e pelos coordenadores das filas.</p>
+</section>
+
+<section class="page" id="p5" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div><span class="folio">5/7</span>
+  <p class="step">Etapa 3, automatizar</p>
+  <h2>A carga diária aplica a mesma regra</h2>
+  <table class="spec">
+    <tr><th>Rotina diária</th><th>exemplo</th></tr>
+    <tr><td class="c">06:00</td><td class="v">Leitura das solicitações na plataforma de BPM</td></tr>
+    <tr><td class="c">06:05</td><td class="v">Regras de início, pausa e calendário aplicadas</td></tr>
+    <tr><td class="c">06:10</td><td class="v">Painel atualizado, com registro em log</td></tr>
+    <tr><td class="c">06:10</td><td class="v">Fila fora do SLA avisada ao coordenador</td></tr>
+  </table>
+  <p class="body">Ninguém recalcula o indicador à mão, e o histórico fica guardado para auditoria.</p>
+</section>
+
+<section class="page" id="p6" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div><span class="folio">6/7</span>
+  <p class="step">Etapa 4, medir</p>
+  <h2>A reunião de segunda trata da fila</h2>
+  <table class="spec">
+    <tr><th>Fila do CSC</th><th class="n">SLA, exemplo</th></tr>
+    <tr><td class="k">Contas a pagar</td><td class="n">93%</td></tr>
+    <tr class="off"><td class="k">Reembolso de despesas</td><td class="n">78%</td></tr>
+    <tr><td class="k">Admissão</td><td class="n">90%</td></tr>
+    <tr><td class="k">Cadastro de fornecedores</td><td class="n">97%</td></tr>
+  </table>
+  <p class="body">Com uma regra única, a diretoria e os coordenadores olham o mesmo número e decidem sobre a fila de reembolso, que está abaixo da meta.</p>
+</section>
+
+<section class="page cta" id="p7" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div><span class="folio">7/7</span>
+  <h2>Deseja um diagnóstico gratuito?</h2>
+  <p class="lede">Mapeamos as filas, escrevemos a regra de cada indicador e entregamos o painel atualizado todos os dias. Preço sob consulta, após o diagnóstico.</p>
+  <div class="contact">
+    <div><span class="k">Diagnóstico online</span><span class="v">blsalles.github.io/<br>SmartRoutine/diagnostico</span></div>
+    <div><span class="k">WhatsApp</span><span class="v">wa.me/5511956996426</span></div>
+    <div><span class="k">LinkedIn</span><span class="v">Mensagem para a página</span></div>
+  </div>
+  <div class="sign"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.page').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>

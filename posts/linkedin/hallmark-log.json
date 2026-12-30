@@ -1,5 +1,14 @@
 [
  {
+  "theme": "terrazzo",
+  "shape": "document carousel",
+  "format": "carrossel PDF 4:5",
+  "signature": "cada indicador do CSC como ficha de amostra, ferrugem só na fila fora do SLA",
+  "prompt": "carrossel linkedin indicadores de um CSC",
+  "date": "2026-12-30",
+  "mode": "build"
+ },
+ {
   "shape": "document carousel",
   "theme": "vantage",
   "axes": "dark/grotesk-sans/chromatic-lime",
