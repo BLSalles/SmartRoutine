@@ -9,3 +9,4 @@
 - Revisão: 1 rodada (título do gancho reduzido de 96 para 84 px, encostava nas bordas). Sem IA, sem Lecom, sem clientes, sem app de ponto, linguagem formal.
 - Windsor: leitura de dados pausada em 30/12 (plano Free com 2 contas conectadas); métricas, comentários e DMs não puderam ser lidos.
 - Legenda: caption.txt.
+- Publicado em 30/12/2026 (URL raw aceita): media id 17978903463190856.

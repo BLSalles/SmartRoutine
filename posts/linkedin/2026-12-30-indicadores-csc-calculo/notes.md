@@ -11,3 +11,4 @@ Assinatura: cada indicador arquivado como uma ficha de amostra (código em mono,
 Revisão: 1 rodada (cabeçalhos da tabela, quebra da URL). sloplint 0 FAIL. Sem Lecom (palavra, logo, tela), sem IA, sem clientes, linguagem formal.
 Legenda: caption.txt.
 Próximo: 31/12 (quinta) vídeo de cotação de compras com três fornecedores registrada no fluxo de aprovação.
+Publicado em 30/12/2026: urn:li:ugcPost:7543994194533539840.

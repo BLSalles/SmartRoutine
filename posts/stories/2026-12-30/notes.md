@@ -6,3 +6,4 @@ Hallmark: Blueprint, folha cyanotype (deal 1/3, seed stories-absente-smo-por-fc2
 Assinatura: cada story como uma folha técnica; o método como quatro marcas numa linha de cota e o prazo da proposta como uma cota do envio ao acompanhamento.
 Revisão: 1 rodada (story 2: título encostava no traço da marca; reduzido e espaçamento ajustado). sloplint 0 FAIL. Área segura conferida (marca em y≈270, conteúdo termina em y≈1510). Sem IA, sem Lecom, linguagem formal.
 Windsor: leitura de dados pausada em 30/12 (plano Free com 2 contas conectadas).
+Publicados em 30/12/2026: story_01 media id 18119393347875332; story_02 media id 18111596522460975.
