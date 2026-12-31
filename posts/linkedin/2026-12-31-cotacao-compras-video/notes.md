@@ -10,3 +10,4 @@ Cenas: gancho (propostas soltas no e-mail, planilha montada à mão, escolha sem
 Revisão: 1 rodada (título do gancho reduzido de 96 para 84 px, encostava nas bordas). Sem IA, sem Lecom, sem clientes, linguagem formal.
 Legenda: caption.txt.
 Próximo LinkedIn: segunda 04/01/2027, carrossel; linha dados/dashboards ou CSC; área cobrança/contas a receber ou RH (evitar compras).
+Publicado em 31/12/2026 (URL raw aceita): urn:li:ugcPost:7544355647278997506.

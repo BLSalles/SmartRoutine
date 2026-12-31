@@ -6,3 +6,4 @@ Hallmark: Dusk, dials slate/periwinkle-apricot/glass, sem fotografia (deal 1/3, 
 Assinatura: cada processo como uma lista de contas em vidro fumê, periwinkle para o que a rotina já fez e damasco para o que está em aberto.
 Revisão: 1 rodada, nada a corrigir. Área segura conferida (marca em y≈290, conteúdo termina em y≈1515). Sem IA, sem Lecom, linguagem formal.
 Windsor: leitura de dados pausada em 31/12 (plano Free com 2 contas conectadas); comentários e DMs não puderam ser lidos.
+Publicados em 31/12/2026: story_01 media id 17896879917456610; story_02 media id 18477574438190137.
