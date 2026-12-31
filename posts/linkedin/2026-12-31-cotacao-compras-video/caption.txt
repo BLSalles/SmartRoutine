@@ -1,0 +1,13 @@
+Quando cada comprador cota de um jeito, a empresa paga mais do que precisa e não sabe explicar por que escolheu um fornecedor.
+
+Em muitas empresas, as propostas chegam soltas no e-mail, a comparação é montada à mão em uma planilha e a escolha final fica sem registro. Na auditoria, ninguém encontra as três cotações daquela compra.
+
+Por isso, mapeamos o caminho da requisição ao pedido: quem pede, quem cota, quem aprova e em qual sistema cada etapa acontece. Em seguida, padronizamos a regra: no mínimo três fornecedores, comparação pelo custo total (preço somado ao frete e às condições), alçada de aprovação por valor e justificativa obrigatória quando a escolha não for a de menor custo. Em um exemplo, R$ 4.200 + R$ 180 de frete = R$ 4.380 de custo total.
+
+Depois, automatizamos: o robô consolida as propostas em um mapa comparativo, aplica a regra e gera o pedido no ERP após a aprovação, com registro de cada etapa. Por fim, o painel mostra o percentual de compras com três cotações por categoria.
+
+Um ponto prático para hoje: escolha as dez últimas compras acima da sua alçada e verifique se as cotações e o motivo da escolha estão guardados em um lugar só.
+
+Deseja um diagnóstico gratuito? Faça o diagnóstico online em https://blsalles.github.io/SmartRoutine/diagnostico/ , envie uma mensagem para a página ou fale conosco pelo WhatsApp: https://wa.me/5511956996426. Preço sob consulta, após o diagnóstico.
+
+#automacao #compras #gestaodeprocessos #suprimentos #pme

@@ -1,5 +1,30 @@
 [
  {
+  "theme": "dusk",
+  "shape": "social sequence",
+  "axes": "dark/grotesk-sans/cool",
+  "hero": "hook over glass pane",
+  "nav": "wordmark only",
+  "footer": "none",
+  "imagery": "none",
+  "photos": [],
+  "entry": "stories 2026-12-31",
+  "fingerprint": "dusk-stories-cobranca-csc",
+  "sections": [
+   "story1",
+   "story2"
+  ],
+  "signature": "processo como lista de contas em vidro fumê",
+  "waived": [
+   "46a",
+   "24b",
+   "26b"
+  ],
+  "prompt": "stories régua de cobrança e canal único de CSC",
+  "date": "2026-12-31",
+  "mode": "build"
+ },
+ {
   "theme": "blueprint",
   "shape": "social sequence",
   "format": "stories 9:16",
@@ -286,21 +311,6 @@
   "signature": "overtime board by area, amber figures on ink, read like a departure board on Monday",
   "prompt": "Carrossel horas extras acompanhadas por área antes do fechamento da folha no RH",
   "post": "posts/2026-12-12-horas-extras-por-area",
-  "mode": "build"
- },
- {
-  "date": "2026-12-11",
-  "format": "stories",
-  "shape": "social sequence",
-  "theme": "terrazzo",
-  "axes": "light/geometric-sans/warm",
-  "hero": "question set large",
-  "nav": "wordmark only",
-  "footer": "none",
-  "imagery": "none",
-  "signature": "collection schedule as a spec sheet, one day of the title cycle per ruled row, first collection D+3 in rust",
-  "prompt": "Stories régua de cobrança do contas a receber",
-  "post": "posts/stories/2026-12-11",
   "mode": "build"
  }
 ]

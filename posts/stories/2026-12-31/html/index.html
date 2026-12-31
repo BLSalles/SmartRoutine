@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, stories de 31/12</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+
+<section class="frame" id="story1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="note">Contas a receber</span></div>
+  <h1>A cobrança começa só depois do atraso?</h1>
+  <div class="glass">
+    <div class="top"><span>Régua de cobrança de um título</span><span>exemplo</span></div>
+    <div class="row"><span class="when">D-3</span><span class="what">Lembrete com o boleto<small>E-mail ao cliente</small></span><span class="st">Enviado</span></div>
+    <div class="row"><span class="when">D0</span><span class="what">Aviso de vencimento<small>E-mail e WhatsApp</small></span><span class="st">Enviado</span></div>
+    <div class="row"><span class="when">D+3</span><span class="what">Segunda via do boleto<small>E-mail ao cliente</small></span><span class="st">Enviado</span></div>
+    <div class="row open"><span class="when">D+10</span><span class="what">Contato do financeiro<small>Responsável definido</small></span><span class="st">Em aberto</span></div>
+  </div>
+  <p class="lede">Padronizamos a régua: cada contato com prazo, canal e responsável. Todos os dias, o robô lê os títulos do ERP e envia cada aviso na data certa.</p>
+  <div class="end">
+    <p>Responda este story ou fale conosco pelo direct.</p>
+    <p>Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="note">CSC</span></div>
+  <h1>Por onde chegam os pedidos ao financeiro e ao RH?</h1>
+  <div class="glass">
+    <div class="top"><span>Canal único de solicitações</span><span>exemplo</span></div>
+    <div class="row"><span class="when">01</span><span class="what">Reembolso de despesa<small>Fila do financeiro, prazo de 2 dias</small></span><span class="st">No prazo</span></div>
+    <div class="row"><span class="when">02</span><span class="what">Admissão<small>Fila do RH, prazo de 5 dias</small></span><span class="st">No prazo</span></div>
+    <div class="row"><span class="when">03</span><span class="what">Cadastro de fornecedor<small>Fila de cadastros, prazo de 1 dia</small></span><span class="st">Concluído</span></div>
+    <div class="row open"><span class="when">04</span><span class="what">Pagamento fora do calendário<small>Aguarda a alçada do diretor</small></span><span class="st">Em aprovação</span></div>
+  </div>
+  <p class="lede">Em um CSC, toda solicitação entra por um formulário único, segue para a fila certa e tem o prazo acompanhado, com registro de quem pediu e de quem aprovou.</p>
+  <div class="end">
+    <p>Responda este story com a palavra CSC.</p>
+    <p>Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<script>
+function show(id, t) {
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>
