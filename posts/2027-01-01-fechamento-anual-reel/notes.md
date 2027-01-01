@@ -9,3 +9,4 @@
 - Revisão: folha de contato + 3 quadros cheios, nada a corrigir. Sem IA, sem Lecom, sem clientes, linguagem formal.
 - Windsor: leitura de dados pausada em 01/01 (plano Free com 2 contas conectadas); métricas, comentários e DMs não puderam ser lidos.
 - Legenda: caption.txt.
+- Publicado em 01/01/2027 (URL raw aceita): media id 18420949351091683.

@@ -1,5 +1,15 @@
 [
  {
+  "theme": "console",
+  "shape": "social sequence",
+  "entry": "stories 2027-01-01",
+  "signature": "cada processo como trilha de auditoria: pessoa em âmbar, conferência do robô em azul",
+  "prompt": "stories fechamento anual e admissão RH",
+  "imagery": "none",
+  "mode": "build",
+  "date": "2027-01-01"
+ },
+ {
   "theme": "dusk",
   "shape": "social sequence",
   "axes": "dark/grotesk-sans/cool",
@@ -297,20 +307,5 @@
   "post": "posts/stories/2026-12-13",
   "mode": "build",
   "date": "2026-12-13"
- },
- {
-  "date": "2026-12-12",
-  "format": "carousel+stories",
-  "shape": "social sequence",
-  "theme": "wayfind",
-  "axes": "light/mono/cool",
-  "hero": "hook set large over a board",
-  "nav": "wordmark only",
-  "footer": "none",
-  "imagery": "none",
-  "signature": "overtime board by area, amber figures on ink, read like a departure board on Monday",
-  "prompt": "Carrossel horas extras acompanhadas por área antes do fechamento da folha no RH",
-  "post": "posts/2026-12-12-horas-extras-por-area",
-  "mode": "build"
  }
 ]

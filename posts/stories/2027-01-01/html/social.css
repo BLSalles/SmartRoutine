@@ -1,0 +1,40 @@
+/* Hallmark · shape: social sequence (2 stories 9:16) · genre: modern-minimal · theme: Console (deal 2/3, seed stories-fechamento-anual-financeiro-c253·34d410c3·2027-01-01·r0) · job: hire · draw: none (social format, no page draw)
+ * hero: the hook over one hairline trail panel · nav: wordmark only · footer: none · imagery: none, the closing routine and the admission built in HTML · signature: each process as an audit trail on a spine, the person who acts in amber and what the routine checked in cool blue · console: graphite
+ * axes: dark/grotesk-sans/chromatic-amber · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, the panel values are illustrative, so each panel carries "exemplo" on screen */
+/* waive 46a: every item is labelled "exemplo" on screen; no client, case or result is claimed */
+/* waive 24b: social frames are set to the 1080 px canvas in optical steps for phone legibility */
+/* waive 26b: static images for stories, no interactive controls */
+@import url("./tokens.css");
+@import url("./base.css");
+@font-face { font-family: "Host Grotesk"; font-weight: 400; src: url("fonts/host-grotesk/files/host-grotesk-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Host Grotesk"; font-weight: 500; src: url("fonts/host-grotesk/files/host-grotesk-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible Mono"; font-weight: 400; src: url("fonts/atkinson-hyperlegible-mono/files/atkinson-hyperlegible-mono-latin-400-normal.woff2") format("woff2"); }
+
+:root { --frame-w: 1080px; --frame-h: 1920px; --edge: 84px; --s-display: 76px; --s-lead: 33px; --s-label: 27px; --s-row: 32px; --s-small: 26px; }
+html, body { overflow-x: clip; }
+body { width: var(--frame-w); height: var(--frame-h); margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); }
+.frame { position: relative; box-sizing: border-box; width: var(--frame-w); height: var(--frame-h); padding: 380px var(--edge) 420px; display: flex; flex-direction: column; justify-content: center; gap: var(--space-xl); background: var(--color-paper); }
+.frame[hidden] { display: none; }
+.mark { position: absolute; top: 280px; left: var(--edge); right: var(--edge); display: flex; align-items: center; gap: var(--space-md); font-family: var(--font-display); font-weight: 500; font-size: var(--s-label); color: var(--color-ink); }
+.mark img { width: 46px; height: 46px; }
+.mark .note { margin-left: auto; font-weight: 500; color: var(--color-muted); }
+h1 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--s-display); line-height: 1.05; letter-spacing: var(--tracking-display); overflow-wrap: break-word; min-width: 0; color: var(--color-ink); }
+p { margin: 0; }
+.lede { font-size: var(--s-lead); line-height: 1.45; color: var(--color-ink-2); }
+.panel { background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); padding: 28px 36px 14px; }
+.panel .top { display: flex; justify-content: space-between; font-weight: 500; font-size: var(--s-label); color: var(--color-muted); padding-bottom: 14px; }
+.panel .top .ex { border: var(--rule-hair) solid var(--color-rule-2); border-radius: 4px; padding: 0 12px; }
+.trail { position: relative; }
+.trail::before { content: ""; position: absolute; left: 11px; top: 26px; bottom: 30px; width: 1px; background: var(--color-rule-2); }
+.row { position: relative; display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; align-items: center; gap: 24px; padding: 18px 0; font-size: var(--s-row); }
+.row + .row { border-top: var(--rule-hair) solid var(--color-rule); }
+.row .pin { width: 23px; height: 23px; border-radius: 50%; background: var(--color-cool-soft); border: 2px solid var(--color-cool); box-sizing: border-box; }
+.row .what { color: var(--color-ink); line-height: 1.25; }
+.row .what small { display: block; font-size: var(--s-small); color: var(--color-muted); margin-top: 4px; }
+.row .st { font-size: var(--s-small); font-weight: 500; color: var(--color-cool); border: var(--rule-hair) solid var(--color-cool); background: var(--color-cool-soft); border-radius: 4px; padding: 2px 12px; }
+.row.person .pin { background: var(--color-accent-soft); border-color: var(--color-accent); }
+.row.person .st { color: var(--color-accent); border-color: var(--color-accent); background: var(--color-accent-soft); }
+.end { display: flex; flex-direction: column; gap: 10px; font-size: var(--s-lead); line-height: 1.4; }
+.end p:first-child { color: var(--color-accent); font-weight: 500; }
+.end p + p { color: var(--color-ink-2); }
