@@ -6,3 +6,4 @@ Hallmark: Console, graphite (deal 2/3, seed stories-fechamento-anual-financeiro-
 Assinatura: cada processo como trilha de auditoria em uma linha vertical, âmbar para a pessoa que age e azul para o que a rotina conferiu.
 Revisão: 1 rodada, nada a corrigir. Área segura conferida. Sem IA, sem Lecom, linguagem formal.
 Windsor: leitura de dados pausada em 01/01 (plano Free com 2 contas conectadas).
+Publicados em 01/01/2027: story_01 media id 18355777933248367; story_02 media id 18138400804667790.

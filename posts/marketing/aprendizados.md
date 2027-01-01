@@ -153,3 +153,12 @@ Observação de calendário: custo do erro manual já foi publicado em story em 
 - Copiar: o artigo da Omie lista decisões concretas que a projeção permite (ajustar prazo com fornecedor, antecipar crédito, programar férias). Nomear a decisão que o número muda ajuda o gestor a ver o ganho.
 - Evitar: a promessa implícita de que basta trocar de ERP. A SmartRoutine trabalha sobre o sistema que a empresa já tem e mostra a regra de cada linha.
 - Espaço livre: regra de origem de cada linha do caixa projetado e cálculo do ponto de pedido por item. Aplicado em 28/12: carrossel de fluxo de caixa projetado no Instagram e vídeo de ponto de pedido no LinkedIn.
+
+### Resumo de 01/01/2027 e plano da semana 02/01 a 10/01 (content-strategy)
+- Semana 26/12 a 01/01 publicada: IG carrossel CSC (26/12), Reel aprovação de compras por alçada (27/12), carrossel fluxo de caixa projetado (28/12), Reel absenteísmo por área (30/12), Reel fechamento anual (01/01); 14 stories; LI vídeo ponto de pedido (28/12), carrossel indicadores de CSC (30/12), vídeo cotação de compras (31/12). CSC/fluxos de aprovação em 4 de 8 peças de feed e LinkedIn.
+- Métricas, comentários e DMs não lidos desde 26/12: leitura do Windsor pausada (plano Free com 2 contas conectadas). Sem dados para comparar formatos nesta semana.
+- Sáb 02/01: IG carrossel indicadores que o dono acompanha toda segunda (dados, CTA DASH). Dom 03/01: IG Reel CSC, fila de solicitações com responsável e prazo (CTA CSC).
+- Seg 04/01: revisão da oferta (offers) e pesquisa de concorrência; IG carrossel contas a receber, baixa automática de recebimentos pelo arquivo de retorno do banco (automação, CTA ROBÔ); LI carrossel comercial, painel de carteira de clientes e ticket médio (dados).
+- Ter 05/01: stories (cobrança e RH). Qua 06/01: IG Reel RH, conferência de benefícios antes da folha (automação, CTA ROBÔ); LI vídeo CSC, solicitações de reembolso em canal único com alçada e prazo.
+- Qui 07/01: stories; LI carrossel cobrança, prazo médio de recebimento e inadimplência por cliente (dados). Sex 08/01: IG Reel compras, aprovação de pedido por alçada integrada ao ERP evitando repetir o de 27/12 (usar requisição interna e cotação) ou operação/estoque.
+- Sáb 09/01: IG carrossel de visão de gestão, sinais de que um processo ainda não está pronto para automatizar. Dom 10/01: IG Reel CSC, catálogo de serviços do RH.
