@@ -1,5 +1,15 @@
 [
  {
+  "theme": "cobalt",
+  "shape": "social sequence",
+  "post": "posts/2027-01-02-indicadores-segunda-dono",
+  "format": "carrossel 7 + 2 stories",
+  "signature": "painel de segunda como tabela de especificação, linhas acima do limite na faixa cobalto",
+  "date": "2027-01-02",
+  "prompt": "indicadores que o dono acompanha toda segunda",
+  "mode": "build"
+ },
+ {
   "theme": "console",
   "shape": "social sequence",
   "entry": "stories 2027-01-01",
@@ -297,15 +307,5 @@
   "imagery": "none",
   "date": "2026-12-14",
   "mode": "build"
- },
- {
-  "theme": "cobalt",
-  "shape": "social sequence (2 stories 9:16)",
-  "format": "stories",
-  "signature": "aging do contas a receber como livro-razão com medidores de células",
-  "prompt": "Stories cobrança: quanto já venceu",
-  "post": "posts/stories/2026-12-13",
-  "mode": "build",
-  "date": "2026-12-13"
  }
 ]

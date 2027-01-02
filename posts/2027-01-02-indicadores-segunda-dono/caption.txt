@@ -1,0 +1,11 @@
+Quais números o dono deveria ver toda segunda-feira às 8h?
+
+Em muitas empresas, a reunião de segunda começa com cada área trazendo o seu próprio número. O saldo de caixa chega em uma planilha enviada na terça, o faturamento segue um critério próprio do comercial e as horas extras só aparecem no fechamento da folha. A reunião discute qual número está certo, e a decisão fica para a semana seguinte.
+
+Nosso trabalho segue quatro etapas. Mapeamos de onde vem cada número. Padronizamos a regra de cinco indicadores, um por área: menor saldo de caixa projetado em quatro semanas, títulos vencidos há mais de 30 dias, faturamento da semana em relação à meta, horas extras por área e solicitações fora do prazo. Automatizamos a carga de toda segunda-feira, com log e aviso de exceção. Medimos cada indicador em relação ao seu limite, no mesmo painel.
+
+O ganho para a empresa é uma única versão de cada número e uma reunião que começa pelos itens que pedem ação. No exemplo do carrossel, três áreas deixam de montar relatórios por 2 h por semana: 24 h no mês.
+
+Comente DASH ou fale conosco pelo direct para um diagnóstico gratuito dos seus dados. Faça o diagnóstico online pelo link da bio. Preço sob consulta, após o diagnóstico.
+
+#indicadores #gestao #analisededados #dashboard #powerbi #businessintelligence #pme

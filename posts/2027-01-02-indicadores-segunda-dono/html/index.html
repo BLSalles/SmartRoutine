@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SmartRoutine, carrossel e stories de 02/01</title>
+<link rel="stylesheet" href="social.css">
+</head>
+<body>
+
+<section class="frame" id="s1">
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">1/7</span></div>
+  <h1>Quais números o dono deveria ver toda segunda às 8h?</h1>
+  <p class="lede">Cinco indicadores, um por área, em um painel que se atualiza sem que alguém monte o relatório.</p>
+  <div class="panel">
+    <div class="top"><span>Painel da diretoria</span><span>exemplo</span></div>
+    <div class="b b2"><span>Caixa projetado</span><span class="src">financeiro</span></div>
+    <div class="b b2"><span>Vencidos há mais de 30 dias</span><span class="src">cobrança</span></div>
+    <div class="b b2"><span>Faturamento da semana</span><span class="src">comercial</span></div>
+    <div class="b b2"><span>Horas extras por área</span><span class="src">RH</span></div>
+    <div class="b b2"><span>Solicitações fora do prazo</span><span class="src">CSC</span></div>
+  </div>
+</section>
+
+<section class="frame" id="s2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">2/7</span></div>
+  <h2>Na reunião de segunda, cada área traz um número diferente</h2>
+  <div class="list">
+    <div class="item"><span class="n">1</span><p>O saldo de caixa chega em <b>uma planilha enviada na terça-feira</b></p></div>
+    <div class="item"><span class="n">2</span><p>O faturamento é apresentado com <b>um critério próprio do comercial</b></p></div>
+    <div class="item"><span class="n">3</span><p>As horas extras só aparecem <b>no fechamento da folha</b></p></div>
+  </div>
+  <p class="lede">A reunião discute qual número está certo, e a decisão fica para a semana seguinte.</p>
+</section>
+
+<section class="frame" id="s3" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">3/7</span></div>
+  <h2>Primeiro, mapeamos e padronizamos a regra de cada indicador</h2>
+  <div>
+    <div class="r"><span class="k">Caixa projetado</span><span class="v">Menor saldo das próximas quatro semanas, pelo extrato conciliado e pelos títulos do ERP</span></div>
+    <div class="r"><span class="k">Inadimplência</span><span class="v">Títulos vencidos há mais de 30 dias, em percentual da carteira a receber</span></div>
+    <div class="r"><span class="k">Faturamento</span><span class="v">Notas emitidas na semana, comparadas com a meta</span></div>
+    <div class="r"><span class="k">Horas extras</span><span class="v">Horas aprovadas no controle de ponto, por área</span></div>
+    <div class="r"><span class="k">Atendimento</span><span class="v">Solicitações abertas fora do prazo acordado (SLA)</span></div>
+  </div>
+  <p class="note">Entregável: dicionário de indicadores, com a regra, a fonte e o responsável de cada um</p>
+</section>
+
+<section class="frame" id="s4" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">4/7</span></div>
+  <h2>Depois, automatizamos a carga de toda segunda-feira</h2>
+  <div class="graphite">
+    <div class="top"><span>Rotina de segunda-feira</span><span>exemplo</span></div>
+    <div class="log"><span class="t">06:00</span><span class="w">Extratos, ERP, ponto e fila de solicitações lidos</span></div>
+    <div class="log"><span class="t">06:08</span><span class="w">Cinco indicadores recalculados com a mesma regra</span></div>
+    <div class="log ex"><span class="t">06:09</span><span class="w">Exceção: filial sem notas da semana avisada ao fiscal</span></div>
+    <div class="log"><span class="t">08:00</span><span class="w">Painel disponível para a diretoria</span></div>
+  </div>
+  <p class="lede">Cada execução fica registrada em log, e nenhuma área precisa enviar planilha.</p>
+</section>
+
+<section class="frame" id="s5" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">5/7</span></div>
+  <h2>O painel mostra o que passou do limite</h2>
+  <div class="panel">
+    <div class="top"><span>Semana de 04/01, valores em R$ mil</span><span>exemplo</span></div>
+    <div class="b head"><span>Indicador</span><span class="v">Semana</span><span class="l">Limite</span></div>
+    <div class="b hit"><span>Menor caixa em 4 semanas</span><span class="v">80</span><span class="l">mín. 100</span></div>
+    <div class="b hit"><span>Vencidos há mais de 30 dias</span><span class="v">4,2%</span><span class="l">máx. 3%</span></div>
+    <div class="b"><span>Faturamento da semana</span><span class="v">310</span><span class="l">meta 300</span></div>
+    <div class="b"><span>Horas extras</span><span class="v">126 h</span><span class="l">máx. 150 h</span></div>
+    <div class="b"><span>Solicitações fora do prazo</span><span class="v">3</span><span class="l">máx. 5</span></div>
+  </div>
+  <p class="lede">A reunião começa pelos dois itens que pedem ação: antecipar a cobrança e rever a programação de pagamentos.</p>
+</section>
+
+<section class="frame" id="s6" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">6/7</span></div>
+  <h2>O que a empresa ganha</h2>
+  <div class="figs">
+    <div class="fig"><span class="k">Horas no mês sem montar relatórios (exemplo)</span><span class="v">24</span><span class="d">3 áreas × 2 h por semana × 4 semanas</span></div>
+    <div class="fig"><span class="k">Versões de cada número</span><span class="v">1</span><span class="d">Diretoria e gestores leem o mesmo dado</span></div>
+  </div>
+  <p class="lede">A reunião passa a tratar de decisões, e o problema aparece na semana em que começa.</p>
+  <div class="steps"><span>Mapear</span><span>Padronizar</span><span>Automatizar</span><span class="on">Medir</span></div>
+</section>
+
+<section class="frame" id="s7" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine<span class="page">7/7</span></div>
+  <h2>Diagnóstico gratuito do seu painel de segunda-feira</h2>
+  <p class="lede">Entregamos o dicionário de indicadores, a carga automática com log e o painel que se atualiza sozinho.</p>
+  <button class="key">Comente DASH</button>
+  <div class="end">
+    <p>Ou fale conosco pelo direct.</p>
+    <p>Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<section class="frame" id="story1" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <p class="note">Nova publicação no perfil</p>
+  <h1>Quais números o dono deveria ver toda segunda às 8h?</h1>
+  <div class="panel">
+    <div class="top"><span>Painel da diretoria</span><span>exemplo</span></div>
+    <div class="b head"><span>Indicador</span><span class="v">Semana</span><span class="l">Limite</span></div>
+    <div class="b hit"><span>Vencidos há mais de 30 dias</span><span class="v">4,2%</span><span class="l">máx. 3%</span></div>
+    <div class="b"><span>Horas extras</span><span class="v">126 h</span><span class="l">máx. 150 h</span></div>
+    <div class="b"><span>Fora do prazo</span><span class="v">3</span><span class="l">máx. 5</span></div>
+  </div>
+  <div class="end">
+    <p>Veja a publicação no perfil.</p>
+    <p>Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<section class="frame" id="story2" hidden>
+  <div class="mark"><img src="logo-icon-larger.png" alt="">SmartRoutine</div>
+  <h1>Quantas propostas aguardam retorno há mais de 7 dias?</h1>
+  <div class="graphite">
+    <div class="top"><span>Acompanhamento de propostas</span><span>exemplo</span></div>
+    <div class="log"><span class="t">08:00</span><span class="w">Propostas em aberto lidas do sistema comercial</span></div>
+    <div class="log"><span class="t">08:01</span><span class="w">Regra aplicada: sem retorno há mais de 7 dias</span></div>
+    <div class="log ex"><span class="t">08:02</span><span class="w">Lista enviada a cada vendedor responsável</span></div>
+    <div class="log"><span class="t">08:03</span><span class="w">Resumo da carteira enviado ao gerente comercial</span></div>
+  </div>
+  <p class="lede">Padronizamos o status de cada proposta antes de automatizar. Nenhuma oportunidade fica esquecida na caixa de e-mail.</p>
+  <div class="end">
+    <p>Responda este story ou fale conosco pelo direct.</p>
+    <p>Faça o diagnóstico online pelo link da bio.</p>
+  </div>
+</section>
+
+<script>
+function show(id, t) {
+  document.body.classList.toggle('story', id.startsWith('story'));
+  document.querySelectorAll('.frame').forEach((f) => (f.hidden = f.id !== id));
+}
+</script>
+</body>
+</html>
