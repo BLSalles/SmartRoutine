@@ -10,3 +10,4 @@
 - Revisão: 1 rodada (alinhamento dos números do slide 6). Sem IA, sem Lecom, sem clientes, linguagem formal; números marcados exemplo.
 - Windsor: leitura de dados pausada em 02/01 (plano Free com 2 contas conectadas); métricas, comentários e DMs não puderam ser lidos.
 - Legenda: caption.txt.
+- Publicado em 02/01/2027: media id 18668153242001457.
